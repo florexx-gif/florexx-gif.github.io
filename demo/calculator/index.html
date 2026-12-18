@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор сметы — учебный пример | Ксения</title>
+  <meta name="description" content="Учебный интерактивный калькулятор сметы на jQuery из портфолио Ксении: выбери задачу, объём и допы — стоимость пересчитается сразу.">
+  <meta name="theme-color" content="#070b12">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+
+    <div class="topbar">
+      <div class="topbar__inner">
+        <a class="logo" href="../../index.html">смета<span>()</span></a>
+        <span class="topbar__badge">учебный пример</span>
+        <a class="topbar__back" href="../../index.html#examples">← в портфолио</a>
+      </div>
+    </div>
+
+    <div class="layout">
+
+      <div class="intro">
+        <p class="eyebrow">demo 02 · интерактив</p>
+        <h1 class="intro__title">Смета за минуту. <span>Без звонка и менеджера.</span></h1>
+        <p class="intro__lead">Отметь, что нужно сделать, — калькулятор сразу пересчитает ориентировочную стоимость и срок. Это демо, а не оферта: цены и цифры условные.</p>
+
+        <div class="intro__notes">
+          <div class="note">
+            <span class="note__num">01</span>
+            <p><strong>Без перезагрузки.</strong> Выбрала другой объём — сумма и срок обновились мгновенно.</p>
+          </div>
+          <div class="note">
+            <span class="note__num">02</span>
+            <p><strong>Понятная логика.</strong> Базовая задача × количество + допы. Все цены и сроки лежат в <code>data-*</code> атрибутах.</p>
+          </div>
+          <div class="note">
+            <span class="note__num">03</span>
+            <p><strong>Можно проверить.</strong> Нажми «Сбросить» и собери смету заново. Исходники открыты в GitHub.</p>
+          </div>
+        </div>
+
+        <div class="stack-note">
+          <span class="stack-note__label">под капотом</span>
+          <p>HTML, CSS, jQuery, нативные поля и один обработчик на <code>input change</code>. Без фреймворков и сборки.</p>
+        </div>
+      </div>
+
+      <div class="calculator">
+        <form class="estimate" id="estimate-form" action="#" method="get" novalidate>
+
+          <fieldset class="step">
+            <legend class="step__legend"><span class="step__num">01</span> Что нужно сделать?</legend>
+            <div class="options options--two">
+              <label class="option">
+                <input type="radio" name="service" value="page" data-title="Собрать страницу" data-price="18000" data-days="3" checked>
+                <span class="option__body">
+                  <span class="option__title">Собрать страницу</span>
+                  <span class="option__text">новая страница или лендинг</span>
+                  <span class="option__price">от 18 000 ₽</span>
+                </span>
+              </label>
+              <label class="option">
+                <input type="radio" name="service" value="template" data-title="Шаблон для Битрикса" data-price="28000" data-days="5">
+                <span class="option__body">
+                  <span class="option__title">Шаблон для Битрикса</span>
+                  <span class="option__text">вывод через свойства, без хардкода</span>
+                  <span class="option__price">от 28 000 ₽</span>
+                </span>
+              </label>
+              <label class="option">
+                <input type="radio" name="service" value="block" data-title="Доработать блок" data-price="7000" data-days="1">
+                <span class="option__body">
+                  <span class="option__title">Доработать блок</span>
+                  <span class="option__text">правка на готовой странице</span>
+                  <span class="option__price">от 7 000 ₽</span>
+                </span>
+              </label>
+              <label class="option">
+                <input type="radio" name="service" value="bug" data-title="Поймать баг" data-price="5000" data-days="1">
+                <span class="option__body">
+                  <span class="option__title">Поймать баг</span>
+                  <span class="option__text">найти причину и починить</span>
+                  <span class="option__price">от 5 000 ₽</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend class="step__legend"><span class="step__num">02</span> Сколько единиц работы?</legend>
+            <div class="range">
+              <input class="range__input" type="range" id="quantity" name="quantity" min="1" max="5" step="1" value="1" aria-describedby="quantity-hint">
+              <output class="range__output" id="quantity-value" for="quantity">1</output>
+            </div>
+            <p class="step__hint" id="quantity-hint">Одна единица — один блок, страница, шаблон или баг. Сдвинь ползунок, если работы больше.</p>
+          </fieldset>
+
+          <fieldset class="step step--last">
+            <legend class="step__legend"><span class="step__num">03</span> Что добавить?</legend>
+            <div class="options options--two">
+              <label class="check">
+                <input type="checkbox" name="extra" value="adaptive" data-title="Адаптив 320–1200 px" data-price="4500" data-days="1">
+                <span class="check__body">
+                  <span class="check__title">Адаптив 320–1200 px</span>
+                  <span class="check__price">+4 500 ₽ · +1 день</span>
+                </span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="extra" value="form" data-title="Форма с валидацией" data-price="5500" data-days="1">
+                <span class="check__body">
+                  <span class="check__title">Форма с валидацией</span>
+                  <span class="check__price">+5 500 ₽ · +1 день</span>
+                </span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="extra" value="metrics" data-title="Метрика и цели" data-price="3500" data-days="1">
+                <span class="check__body">
+                  <span class="check__title">Метрика и цели</span>
+                  <span class="check__price">+3 500 ₽ · +1 день</span>
+                </span>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="extra" value="speed" data-title="Ускорить загрузку" data-price="6500" data-days="1">
+                <span class="check__body">
+                  <span class="check__title">Ускорить загрузку</span>
+                  <span class="check__price">+6 500 ₽ · +1 день</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+        </form>
+
+        <div class="summary">
+          <div class="summary__top">
+            <span class="summary__label">итого за демо-проект</span>
+            <div class="summary__total" id="total" aria-live="polite">18 000 ₽</div>
+            <div class="summary__days" id="days" aria-live="polite">3 рабочих дня</div>
+          </div>
+          <ul class="summary__list" id="breakdown" aria-label="Состав сметы"></ul>
+          <div class="summary__foot">
+            <p class="summary__note">Цены, сроки и состав — учебные. Это не коммерческое предложение, а демонстрация вёрстки и логики.</p>
+            <div class="summary__actions">
+              <button class="btn btn--ghost" type="button" id="reset-estimate">Сбросить</button>
+              <a class="btn btn--primary" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">Обсудить задачу <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <span>Учебный пример · вымышленная студия · цифры условные</span>
+      <div class="footer__links">
+        <a href="https://github.com/florexx-gif/florexx-gif.github.io/tree/main/demo/calculator" target="_blank" rel="noopener noreferrer">Исходники на GitHub ↗</a>
+        <a href="../../index.html#examples">Все примеры</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="vendor/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
