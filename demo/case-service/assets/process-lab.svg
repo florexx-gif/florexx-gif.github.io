@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="processLabTitle processLabDesc">
+  <title id="processLabTitle">Демонстрационный отчёт лаборатории «Проба»</title>
+  <desc id="processLabDesc">Страница отчёта с результатами анализа воды: показатели, график и итоговый статус. Все данные вымышлены.</desc>
+  <defs>
+    <linearGradient id="processBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DCEFFF"/>
+      <stop offset="0.55" stop-color="#EAF5FF"/>
+      <stop offset="1" stop-color="#F6FBFF"/>
+    </linearGradient>
+    <linearGradient id="processBar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2E90EA"/>
+      <stop offset="1" stop-color="#73C6FF"/>
+    </linearGradient>
+    <linearGradient id="processGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF9F2"/>
+      <stop offset="1" stop-color="#D4F2E4"/>
+    </linearGradient>
+    <filter id="processShadow" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#1C4B7C" flood-opacity="0.16"/>
+    </filter>
+    <filter id="processShadowSm" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#173F68" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="640" rx="46" fill="url(#processBg)"/>
+  <circle cx="864" cy="112" r="120" fill="#FAFDFF" opacity="0.65"/>
+  <circle cx="82" cy="566" r="128" fill="#C8E3FC" opacity="0.62"/>
+  <g stroke="#87B9E8" stroke-width="2" fill="none" opacity="0.55">
+    <circle cx="860" cy="108" r="64" stroke-dasharray="4 10"/>
+    <path d="M68 76H104M86 58V94" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#processShadow)">
+    <rect x="132" y="40" width="696" height="560" rx="28" fill="#FFFFFF"/>
+    <rect x="132" y="40" width="696" height="10" rx="5" fill="#2E90EA"/>
+    <rect x="168" y="76" width="196" height="30" rx="15" fill="#EAF5FF" stroke="#D1E6FB"/>
+    <text x="266" y="97" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8" fill="#1E6FB9">ПРОТОКОЛ ИСПЫТАНИЙ</text>
+    <text x="792" y="97" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6A839C">№ 042-26</text>
+    <text x="168" y="159" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.8" fill="#0F2238">Результаты анализа</text>
+    <text x="168" y="189" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#688098">Образец: вода питьевая · поступил 18.12.2026</text>
+
+    <rect x="168" y="213" width="624" height="108" rx="18" fill="#F3F8FD" stroke="#E1EEFA"/>
+    <text x="194" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#71889F">pH</text>
+    <text x="194" y="290" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0F2238">7,2</text>
+    <rect x="272" y="229" width="1" height="76" fill="#DCE9F6"/>
+    <text x="300" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#71889F">Мутность</text>
+    <text x="300" y="290" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0F2238">0,8 <tspan font-size="17" font-weight="400" fill="#688098">ЕМФ</tspan></text>
+    <rect x="512" y="229" width="1" height="76" fill="#DCE9F6"/>
+    <text x="540" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#71889F">Жёсткость</text>
+    <text x="540" y="290" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0F2238">3,1 <tspan font-size="17" font-weight="400" fill="#688098">°Ж</tspan></text>
+
+    <rect x="168" y="343" width="404" height="190" rx="18" fill="#FFFFFF" stroke="#E1ECF8"/>
+    <text x="192" y="375" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#17324D">Показатели за период</text>
+    <path d="M192 408H552M192 444H552M192 480H552" stroke="#EAF1F8" stroke-width="1.5"/>
+    <rect x="214" y="448" width="36" height="54" rx="9" fill="url(#processBar)"/>
+    <rect x="282" y="426" width="36" height="76" rx="9" fill="url(#processBar)"/>
+    <rect x="350" y="460" width="36" height="42" rx="9" fill="url(#processBar)"/>
+    <rect x="418" y="416" width="36" height="86" rx="9" fill="url(#processBar)"/>
+    <rect x="486" y="438" width="36" height="64" rx="9" fill="url(#processBar)"/>
+    <text x="232" y="521" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7B91A8">мар</text>
+    <text x="300" y="521" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7B91A8">апр</text>
+    <text x="368" y="521" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7B91A8">май</text>
+    <text x="436" y="521" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7B91A8">июн</text>
+    <text x="504" y="521" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7B91A8">июл</text>
+
+    <rect x="592" y="343" width="200" height="190" rx="18" fill="url(#processGreen)" stroke="#C5EBD8"/>
+    <circle cx="692" cy="401" r="29" fill="#28A878"/>
+    <path d="M678 401L688 412L707 391" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="692" y="463" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#145A3C">Всё в норме</text>
+    <text x="692" y="489" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#3D7A61">отклонений не найдено</text>
+    <text x="692" y="511" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#4F8C73">рекомендаций нет</text>
+
+    <path d="M168 558H792" stroke="#E7EEF6" stroke-width="2"/>
+    <circle cx="178" cy="577" r="5" fill="#2E90EA"/>
+    <text x="193" y="581" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#70859B">Лаборатория «Проба» · демонстрационный отчёт · данные вымышлены</text>
+  </g>
+
+  <g filter="url(#processShadowSm)" transform="translate(88 474) rotate(-9)">
+    <rect x="0" y="0" width="52" height="135" rx="26" fill="#FFFFFF" stroke="#173F68" stroke-width="3.5"/>
+    <path d="M2 74H50V109A24 24 0 0 1 2 109Z" fill="#50AEF5" opacity="0.92"/>
+    <rect x="-5" y="-11" width="62" height="22" rx="10" fill="#2E90EA"/>
+    <path d="M14 27V47" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="28" cy="108" r="4" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+
+  <g filter="url(#processShadowSm)" transform="translate(842 520) rotate(11)">
+    <rect x="0" y="0" width="44" height="104" rx="22" fill="#FFFFFF" stroke="#173F68" stroke-width="3.2"/>
+    <path d="M2 61H42V82A20 20 0 0 1 2 82Z" fill="#6FE0B2" opacity="0.9"/>
+    <rect x="-4" y="-10" width="52" height="20" rx="9" fill="#28A878"/>
+    <path d="M12 22V42" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/>
+  </g>
+
+  <g filter="url(#processShadowSm)" transform="rotate(-3 120 30)">
+    <rect x="52" y="10" width="138" height="38" rx="19" fill="#FFFFFF" opacity="0.97"/>
+    <circle cx="75" cy="29" r="5" fill="#28A878"/>
+    <text x="88" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#173F68">вода · грунт · воздух</text>
+  </g>
+</svg>

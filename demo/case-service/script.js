@@ -1,0 +1,230 @@
+(function ($) {
+  'use strict';
+
+  $(function () {
+    var $header = $('#site-header');
+    var $navToggle = $('[data-nav-toggle]');
+    var $form = $('#request-form');
+    var $success = $('#request-success');
+    var $service = $('#request-service');
+    var $name = $('#request-name');
+    var $phone = $('#request-phone');
+    var $telegram = $('#request-telegram');
+    var $email = $('#request-email');
+    var $consent = $('#request-consent');
+    var $contactFields = $phone.add($telegram).add($email);
+    var highlightTimer = null;
+
+    function setMenu(open) {
+      $header.toggleClass('is-open', open);
+      $navToggle.attr('aria-expanded', open ? 'true' : 'false');
+    }
+
+    $navToggle.on('click', function () {
+      setMenu(!$header.hasClass('is-open'));
+    });
+
+    $header.on('click', '[data-nav] a', function () {
+      setMenu(false);
+    });
+
+    $(document).on('keydown', function (event) {
+      if (event.key === 'Escape' || event.key === 'Esc' || event.which === 27) {
+        setMenu(false);
+      }
+    });
+
+    $('[data-toggle="rows"]').each(function () {
+      var $button = $(this);
+
+      $button.on('click', function () {
+        var container = document.getElementById($button.attr('aria-controls'));
+        if (!container) {
+          return;
+        }
+
+        var $rows = $(container).find('[data-row-index]');
+        var expanded = $button.attr('aria-expanded') === 'true';
+
+        if (!expanded) {
+          $rows.removeClass('is-hidden');
+          $button
+            .attr('aria-expanded', 'true')
+            .text($button.attr('data-label-less') || 'Свернуть');
+        } else {
+          var visibleCount = parseInt($(container).attr('data-visible-count'), 10) || 0;
+          $rows.filter(function () {
+            return parseInt($(this).attr('data-row-index'), 10) >= visibleCount;
+          }).addClass('is-hidden');
+          $button
+            .attr('aria-expanded', 'false')
+            .text($button.attr('data-label-more') || 'Показать ещё');
+        }
+      });
+    });
+
+    function errorFor(key) {
+      return $form.find('[data-error-for="' + key + '"]');
+    }
+
+    function hideError(key) {
+      errorFor(key).prop('hidden', true);
+      if (key === 'contact') {
+        $contactFields.removeAttr('aria-invalid');
+      } else if (key === 'name') {
+        $name.removeAttr('aria-invalid');
+      } else if (key === 'service') {
+        $service.removeAttr('aria-invalid');
+      } else if (key === 'consent') {
+        $consent.removeAttr('aria-invalid');
+      }
+    }
+
+    function clearValidation() {
+      $form.find('.field-error').prop('hidden', true);
+      $form.find('[aria-invalid]').removeAttr('aria-invalid');
+    }
+
+    function getInvalidContactFields() {
+      var phone = String($phone.val() || '').trim();
+      var telegram = String($telegram.val() || '').trim();
+      var email = String($email.val() || '').trim();
+
+      if (!phone && !telegram && !email) {
+        return $contactFields;
+      }
+
+      var $invalid = $();
+
+      if (phone && phone.replace(/\D/g, '').length < 6) {
+        $invalid = $invalid.add($phone);
+      }
+      if (telegram && !/^@?[\w.]{3,}$/.test(telegram)) {
+        $invalid = $invalid.add($telegram);
+      }
+      if (email && !/^\S+@\S+\.\S+$/.test(email)) {
+        $invalid = $invalid.add($email);
+      }
+
+      return $invalid;
+    }
+
+    function applyContactState(show) {
+      var $invalid = getInvalidContactFields();
+
+      $contactFields.removeAttr('aria-invalid');
+      if (show) {
+        $invalid.attr('aria-invalid', 'true');
+      }
+      errorFor('contact').prop('hidden', !show);
+
+      return $invalid;
+    }
+
+    $name.on('input change', function () {
+      if (String($name.val() || '').trim().length >= 2) {
+        hideError('name');
+      } else if (!errorFor('name').prop('hidden')) {
+        $name.attr('aria-invalid', 'true');
+      }
+    });
+
+    $contactFields.on('input change', function () {
+      if (errorFor('contact').prop('hidden')) {
+        return;
+      }
+
+      if (applyContactState(true).length === 0) {
+        hideError('contact');
+      }
+    });
+
+    $service.on('change', function () {
+      if (String($service.val() || '') !== '') {
+        hideError('service');
+      }
+    });
+
+    $consent.on('change', function () {
+      if ($consent.is(':checked')) {
+        hideError('consent');
+      }
+    });
+
+    $form.on('submit', function (event) {
+      event.preventDefault();
+
+      clearValidation();
+
+      var $firstInvalid = $();
+
+      if (String($name.val() || '').trim().length < 2) {
+        $name.attr('aria-invalid', 'true');
+        errorFor('name').prop('hidden', false);
+        $firstInvalid = $firstInvalid.add($name);
+      }
+
+      var $invalidContacts = applyContactState(true);
+      if ($invalidContacts.length > 0) {
+        $firstInvalid = $firstInvalid.add($invalidContacts);
+      } else {
+        hideError('contact');
+      }
+
+      if (String($service.val() || '') === '') {
+        $service.attr('aria-invalid', 'true');
+        errorFor('service').prop('hidden', false);
+        $firstInvalid = $firstInvalid.add($service);
+      }
+
+      if (!$consent.is(':checked')) {
+        $consent.attr('aria-invalid', 'true');
+        errorFor('consent').prop('hidden', false);
+        $firstInvalid = $firstInvalid.add($consent);
+      }
+
+      if ($firstInvalid.length > 0) {
+        $firstInvalid[0].focus();
+        return;
+      }
+
+      $form.prop('hidden', true);
+      $success.prop('hidden', false);
+      if ($success.length && typeof $success[0].scrollIntoView === 'function') {
+        $success[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
+
+    $(document).on('click', '[data-order]', function () {
+      var value = String($(this).attr('data-order') || '');
+      if (!value) {
+        return;
+      }
+
+      var exists = $service.find('option').filter(function () {
+        return $(this).text().trim() === value;
+      }).length > 0;
+
+      if (!exists) {
+        $service.append($('<option>').text(value));
+      }
+
+      $service.val(value);
+      hideError('service');
+
+      var requestSection = document.getElementById('request');
+      if (requestSection && typeof requestSection.scrollIntoView === 'function') {
+        requestSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      window.clearTimeout(highlightTimer);
+      $service.removeClass('is-highlighted');
+      // Перезапуск подсветки при повторном клике по той же услуге.
+      void $service[0].offsetWidth;
+      $service.addClass('is-highlighted');
+      highlightTimer = window.setTimeout(function () {
+        $service.removeClass('is-highlighted');
+      }, 1600);
+    });
+  });
+}(jQuery));

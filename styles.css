@@ -1086,6 +1086,54 @@ a {
   transform: translateX(4px);
 }
 
+.example-card--featured {
+  flex-direction: row;
+  grid-column: 1 / -1;
+  gap: 26px;
+  border-color: rgba(201, 255, 90, 0.22);
+  background:
+    radial-gradient(circle at 86% 8%, rgba(201, 255, 90, 0.12), transparent 42%),
+    linear-gradient(160deg, #141a10, #0c0f16 62%);
+}
+
+.example-card--featured:hover {
+  border-color: rgba(201, 255, 90, 0.5);
+  background-color: rgba(201, 255, 90, 0.02);
+}
+
+.example-card__featured-body {
+  display: flex;
+  flex: 1 1 60%;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.example-card--featured .example-card__title {
+  margin-top: 18px;
+  font-size: 22px;
+}
+
+.example-card__featured-preview {
+  display: flex;
+  flex: 0 1 36%;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(201, 255, 90, 0.08), transparent 55%),
+    #0d1210;
+}
+
+.example-card__featured-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
 /* =========================
    Учебный проект
    ========================= */
@@ -1369,6 +1417,15 @@ a {
 
   .examples-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .example-card--featured {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .example-card__featured-preview {
+    flex: 0 0 auto;
   }
 
   .status__long {
