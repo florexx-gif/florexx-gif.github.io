@@ -25,8 +25,8 @@
         <a class="logo" href="#top">ksenia<span class="logo__mark">()</span></a>
         <div class="site-nav">
           <a href="#skills">что я делаю</a>
-          <a href="#examples">примеры</a>
           <a href="#experience">опыт</a>
+          <a href="#examples">примеры</a>
           <a href="#contact">контакты</a>
         </div>
         <a class="status" href="#contact">
@@ -118,7 +118,7 @@
         <div class="service-card">
           <span class="service-card__num">01</span>
           <h3 class="service-card__title">Шаблоны компонентов</h3>
-          <p class="service-card__text">Настраиваю вывод через свойства инфоблоков и <code class="inline-code">result_modifier</code>. Контент меняется в админке, а не в файлах шаблона.</p>
+          <p class="service-card__text">Настраиваю свойства инфоблоков и управляемые шаблоны: тексты, изображения и блоки меняются в админке, а не в коде.</p>
           <div class="service-card__tags">
             <span>Bitrix</span>
             <span>PHP</span>
@@ -172,61 +172,166 @@
     </div>
 
     <div class="section experience" id="experience">
-      <div class="experience__panel">
-        <div class="experience__copy">
-          <span class="section-label">02 / опыт</span>
+      <div class="experience__head">
+        <div>
+          <span class="section-label">02 / опыт под NDA</span>
           <h2 class="section-title">Коммерческие проекты — <span class="section-title__muted">под NDA</span></h2>
-          <p class="experience__text">Не показываю ссылки, логотипы и скриншоты: работы шли по договорам с обязательствами конфиденциальности. Зато без загадок расскажу, какие задачи решала и как думаю.</p>
+        </div>
+        <div class="experience__aside">
+          <p class="experience__text">Часть проектов я выполняла по договорам с обязательствами конфиденциальности. Поэтому названий заказчиков, ссылок, логотипов и скриншотов здесь нет — только обезличенное описание задач, моего вклада и технологий.</p>
           <div class="experience__note">
             <span class="experience__note-mark">!</span>
-            <p>Вместо закрытых проектов — учебные примеры, этот сайт, обезличенные ответы о задачах и тестовое задание.</p>
+            <p>Публичные учебные примеры, которые можно открыть и посмотреть в исходниках, — в следующем разделе.</p>
           </div>
         </div>
-        <div class="experience__rows">
-          <div class="experience-row">
-            <span class="experience-row__num">01</span>
-            <div>
-              <h3 class="experience-row__title">Шаблоны и компоненты</h3>
-              <p class="experience-row__text">Вывод контента через свойства инфоблоков, <code class="inline-code">result_modifier</code>, управляемые шаблоны.</p>
-            </div>
+      </div>
+
+      <div class="nda-grid">
+        <article class="nda-card">
+          <div class="nda-card__top">
+            <span class="nda-card__badge">NDA · сайт услуг</span>
+            <span class="nda-card__num">01</span>
           </div>
-          <div class="experience-row">
-            <span class="experience-row__num">02</span>
-            <div>
-              <h3 class="experience-row__title">Вёрстка и интеграция</h3>
-              <p class="experience-row__text">Адаптив на Flex и Grid, перенос макетов Figma, доработка существующих страниц.</p>
-            </div>
+          <h3 class="nda-card__title">Новые страницы услуг на 1С-Битрикс</h3>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Задача</span>
+            <p class="nda-card__text">Действующий сайт развивался: нужно было регулярно добавлять страницы новых услуг — в одном стиле и так, чтобы контент можно было менять без разработчика.</p>
           </div>
-          <div class="experience-row">
-            <span class="experience-row__num">03</span>
-            <div>
-              <h3 class="experience-row__title">Легаси и поддержка</h3>
-              <p class="experience-row__text">Разбор чужого кода, исправление ошибок, перенос логики из статики в шаблоны, оптимизация загрузки.</p>
-            </div>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Что я сделала</span>
+            <ul class="nda-card__list">
+              <li>Собирала адаптивную вёрстку по макетам из Figma и встраивала её в существующие шаблоны сайта.</li>
+              <li>Настраивала свойства инфоблоков и управляемые шаблоны: заголовки, тексты, изображения и блоки менялись из админки.</li>
+              <li>Следила за тем, чтобы новая вёрстка не конфликтовала с существующими стилями и компонентами.</li>
+            </ul>
           </div>
-        </div>
+          <div class="nda-card__result">
+            <span class="nda-card__label">Результат</span>
+            <p class="nda-card__text">Новые услуги публикуются через админку, а не через правку кода. Страницы выглядят согласованно и корректно работают на десктопе и в мобильных.</p>
+          </div>
+          <ul class="nda-card__tags">
+            <li>1С-Битрикс</li>
+            <li>PHP</li>
+            <li>HTML/CSS</li>
+            <li>Figma</li>
+            <li>адаптив</li>
+          </ul>
+        </article>
+
+        <article class="nda-card">
+          <div class="nda-card__top">
+            <span class="nda-card__badge">NDA · вёрстка и интеграция</span>
+            <span class="nda-card__num">02</span>
+          </div>
+          <h3 class="nda-card__title">Вёрстка из Figma и её интеграция в Битрикс</h3>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Задача</span>
+            <p class="nda-card__text">Нужно было переносить макеты в рабочий сайт: точно по дизайну, с адаптивом и без конфликтов с уже существующими шаблонами.</p>
+          </div>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Что я сделала</span>
+            <ul class="nda-card__list">
+              <li>Переносила макеты в адаптивную вёрстку на HTML и CSS: от широких экранов до мобильных.</li>
+              <li>Собирала интерактивные элементы и формы на JavaScript и jQuery.</li>
+              <li>Встраивала готовый фронтенд в шаблоны 1С-Битрикс и проверяла результат на реальных страницах.</li>
+            </ul>
+          </div>
+          <div class="nda-card__result">
+            <span class="nda-card__label">Результат</span>
+            <p class="nda-card__text">Новые блоки и страницы появляются в едином стиле сайта, корректно отображаются на разных устройствах и готовы к наполнению.</p>
+          </div>
+          <ul class="nda-card__tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>jQuery</li>
+            <li>Figma</li>
+            <li>адаптив</li>
+          </ul>
+        </article>
+
+        <article class="nda-card">
+          <div class="nda-card__top">
+            <span class="nda-card__badge">NDA · поддержка</span>
+            <span class="nda-card__num">03</span>
+          </div>
+          <h3 class="nda-card__title">Поддержка и развитие действующего сайта</h3>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Задача</span>
+            <p class="nda-card__text">Нужно было разбираться в существующем проекте и дорабатывать его без остановки: от небольших правок до новых блоков и форм.</p>
+          </div>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Что я сделала</span>
+            <ul class="nda-card__list">
+              <li>Разбирала чужой код и находила причины ошибок в шаблонах, на фронтенде и в клиентской логике.</li>
+              <li>Дорабатывала страницы и блоки, подключала формы и цели Яндекс Метрики.</li>
+              <li>Переносила повторяющиеся элементы в управляемые шаблоны, чтобы контент менялся из админки.</li>
+            </ul>
+          </div>
+          <div class="nda-card__result">
+            <span class="nda-card__label">Результат</span>
+            <p class="nda-card__text">Сайт продолжает работать, а типовые изменения можно вносить быстрее и без постоянных правок в коде.</p>
+          </div>
+          <ul class="nda-card__tags">
+            <li>1С-Битрикс</li>
+            <li>PHP</li>
+            <li>JavaScript</li>
+            <li>формы</li>
+            <li>Метрика</li>
+          </ul>
+        </article>
+
+        <article class="nda-card">
+          <div class="nda-card__top">
+            <span class="nda-card__badge">NDA · легаси</span>
+            <span class="nda-card__num">04</span>
+          </div>
+          <h3 class="nda-card__title">Модернизация старого проекта</h3>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Задача</span>
+            <p class="nda-card__text">У действующего сайта была большая история и унаследованный код: поддерживать его становилось всё сложнее, а интерфейсу не хватало актуальности.</p>
+          </div>
+          <div class="nda-card__section">
+            <span class="nda-card__label">Что я сделала</span>
+            <ul class="nda-card__list">
+              <li>Постепенно разбирала старую кодовую базу и заменяла хрупкие решения более понятными.</li>
+              <li>Обновляла вёрстку и поведение интерфейса, не переписывая весь проект за один раз.</li>
+              <li>Убирала лишние скрипты и инициализации, упрощала структуру страниц и загрузку.</li>
+            </ul>
+          </div>
+          <div class="nda-card__result">
+            <span class="nda-card__label">Результат</span>
+            <p class="nda-card__text">Поддерживать сайт стало проще, а страницы — стабильнее и быстрее. Код стал понятнее для следующих доработок.</p>
+          </div>
+          <ul class="nda-card__tags">
+            <li>legacy</li>
+            <li>JavaScript</li>
+            <li>CSS</li>
+            <li>производительность</li>
+          </ul>
+        </article>
       </div>
     </div>
 
     <div class="section examples" id="examples">
       <div class="section__head">
         <span class="section-label">03 / кейсы и демо</span>
-        <h2 class="section-title">Реальный кейс и демо, которые <span class="section-title__accent">можно потыкать</span></h2>
-        <p class="section__lead">Один кейс — реконструкция по мотивам реальной работы: бренд, тексты и цифры вымышлены, структура и код — мои. Ещё два демо написаны с нуля. Всё открывается и лежит в исходниках.</p>
+        <h2 class="section-title">Учебный кейс и демо, которые <span class="section-title__accent">можно потыкать</span></h2>
+        <p class="section__lead">Один кейс — учебная реконструкция по мотивам реальной работы: бренд, тексты и цифры вымышлены, публичная версия написана с нуля. Ещё два демо придуманы для портфолио. Всё открывается и лежит в исходниках.</p>
       </div>
       <div class="examples-grid">
         <a class="example-card example-card--featured" href="demo/case-service/index.html">
           <div class="example-card__featured-body">
             <div class="example-card__top">
-              <span class="example-card__label">кейс · реконструкция</span>
+              <span class="example-card__label">учебный кейс · реконструкция</span>
               <span class="example-card__arrow">↗</span>
             </div>
             <h3 class="example-card__title">Страница услуг лаборатории для 1С-Битрикс</h3>
-            <p class="example-card__text">Реконструкция реального рабочего кейса: новый шаблон Битрикса, контент из свойств инфоблока через <code class="inline-code">result_modifier</code>, таблицы, тогглы и форма. Бренд, цены и цифры — вымышленные.</p>
+            <p class="example-card__text">Учебная реконструкция по мотивам реальной работы: страница услуг на 1С-Битрикс, управляемые шаблоны и контент из инфоблоков, таблицы, тогглы и форма. Бренд, цены и цифры вымышлены.</p>
             <div class="example-card__tags">
               <span>1С-Битрикс</span>
               <span>PHP</span>
-              <span>result_modifier</span>
+              <span>инфоблоки</span>
               <span>HTML/CSS</span>
               <span>jQuery</span>
               <span>адаптив</span>

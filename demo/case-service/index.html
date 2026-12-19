@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Демонстрационная страница учебного кейса: лаборатория «Проба» — анализ воды, грунта и воздуха. Реконструкция реального кейса на 1С-Битрикс для портфолио Ксении.">
+  <meta name="description" content="Учебный демо-кейс для портфолио Ксении: лаборатория «Проба» — анализ воды, грунта и воздуха. Страница услуг на 1С-Битрикс, созданная по мотивам типовых задач; бренд, тексты и цифры вымышлены.">
   <title>Лаборатория «Проба» — учебный кейс | Ксения</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon-lab.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
   <!-- 1. Служебная полоска кейса -->
   <div class="case-strip">
     <div class="container case-strip__inner">
-      <span class="case-strip__label">КЕЙС ИЗ ПРАКТИКИ · 1С-БИТРИКС</span>
+      <span class="case-strip__label">УЧЕБНЫЙ КЕЙС · 1С-БИТРИКС</span>
       <span class="case-strip__note">Тексты, цены и цифры демонстрационные</span>
       <a class="case-strip__link" href="../../index.html#examples">← в портфолио</a>
     </div>
@@ -540,15 +540,15 @@
     <section class="case" id="case">
       <div class="container">
         <h2 class="section-title">Что за этим стоит</h2>
-        <p class="case__intro">Страница «Проба» — реконструкция реального рабочего кейса. Бренд, тексты, цены и цифры вымышлены. Реальны задача, структура страницы и подход к реализации; код этой публичной версии написан заново.</p>
+        <p class="case__intro">Страница «Проба» — учебный кейс по мотивам типовых задач 1С-Битрикс. Бренд, тексты, цены и цифры вымышлены; код этой публичной версии написан с нуля. Показывает мой подход к структуре страницы, вёрстке и организации контента.</p>
         <div class="case__grid">
           <div class="case__card">
             <h3 class="case__card-title">Новый шаблон для 1С-Битрикс</h3>
-            <p class="case__card-text">Страница собирается из компонента bitrix:news.detail: все заголовки, таблицы и строки редактируются через свойства инфоблока, контент-менеджер не трогает код.</p>
+            <p class="case__card-text">Страница собирается на штатных компонентах 1С-Битрикс. Заголовки, таблицы, карточки и подписи редактируются через свойства инфоблока — контент-менеджеру не нужно трогать код.</p>
           </div>
           <div class="case__card">
-            <h3 class="case__card-title">Вся логика — в result_modifier.php</h3>
-            <p class="case__card-text">Там готовятся иконки тегов (инлайн-SVG), выбирается главная картинка (DETAIL_PICTURE, запасной вариант — PREVIEW_PICTURE), склеиваются значения множественных свойств и считываются их описания.</p>
+            <h3 class="case__card-title">Подготовка данных для шаблона</h3>
+            <p class="case__card-text">В служебной логике шаблона готовятся данные для вывода: иконки и подписи тегов, главная картинка, значения множественных свойств и их описания. В итоговый HTML попадают уже подготовленные значения.</p>
           </div>
           <div class="case__card">
             <h3 class="case__card-title">Адаптив</h3>
@@ -562,7 +562,7 @@
         <ul class="case__tags">
           <li class="tag">1С-Битрикс</li>
           <li class="tag">PHP</li>
-          <li class="tag">result_modifier</li>
+          <li class="tag">управляемые шаблоны</li>
           <li class="tag">HTML/CSS</li>
           <li class="tag">jQuery</li>
           <li class="tag">адаптив</li>
@@ -575,12 +575,12 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <img class="site-footer__logo" src="assets/logo.svg" alt="Логотип лаборатории «Проба»">
-      <p class="site-footer__disclaimer">Реальный кейс из практики. Компания и логотип не раскрываются; «Проба» — вымышленный бренд для оформления кейса. Тексты, цены и цифры демонстрационные. Страница не является публичной офертой.</p>
+      <p class="site-footer__disclaimer">Учебный кейс для портфолио. «Проба» — вымышленный бренд, созданный для оформления учебного проекта. Тексты, цены и цифры демонстрационные. Страница не является публичной офертой.</p>
       <div class="site-footer__links">
         <a class="site-footer__link" href="../../index.html">В портфолио</a>
         <a class="site-footer__link" href="https://github.com/florexx-gif/florexx-gif.github.io/tree/main/demo/case-service" target="_blank" rel="noopener">Исходники на GitHub</a>
       </div>
-      <p class="site-footer__copy">© 2026 Ксения · реконструкция кейса для портфолио</p>
+      <p class="site-footer__copy">© 2026 Ксения · учебный кейс для портфолио</p>
     </div>
   </footer>
 
