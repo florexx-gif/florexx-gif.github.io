@@ -387,19 +387,46 @@
     draw(0, performance.now());
   }
 
+  let rafId = 0;
   let t0 = performance.now();
   function frame(ts) {
+    rafId = 0;
+    if (!wide.matches || reduced) return;
     const t = (ts - t0) / 1000;
     vel *= .9;
     state.ry += vel * .0004;
-    if (wide.matches) draw(t, ts);
-    requestAnimationFrame(frame);
+    draw(t, ts);
+    rafId = requestAnimationFrame(frame);
   }
 
-  addEventListener('resize', () => { resize(); if (reduced) drawStatic(); });
+  function stopDeco() {
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+  }
+
+  function syncDeco() {
+    if (!wide.matches) {
+      stopDeco();
+      return;
+    }
+    resize();
+    if (reduced) {
+      drawStatic();
+      return;
+    }
+    if (!rafId) {
+      t0 = performance.now();
+      rafId = requestAnimationFrame(frame);
+    }
+  }
+
+  addEventListener('resize', syncDeco);
+  if (wide.addEventListener) wide.addEventListener('change', syncDeco);
+  else if (wide.addListener) wide.addListener(syncDeco);
   addEventListener('load', measure);
   if ('ResizeObserver' in window) new ResizeObserver(measure).observe(document.body);
-  resize();
-  if (reduced) drawStatic();
-  else requestAnimationFrame(frame);
+  syncDeco();
 })();
