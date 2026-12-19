@@ -305,7 +305,7 @@
           lightboxImage.onload = syncLightboxShape;
         }
         $('#lightbox-title').text(title);
-        $('#lightbox-caption').text(text + ' Типовой интерфейс из официальных материалов 1С-Битрикс; не из проектов Ксении.');
+        $('#lightbox-caption').text(text + ' Учебный макет; данные вымышлены.');
         $('body').addClass('lightbox-open');
 
         if (typeof lightboxEl.showModal === 'function') {

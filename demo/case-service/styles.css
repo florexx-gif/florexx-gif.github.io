@@ -308,8 +308,11 @@ body.lightbox-open {
 
 .lightbox__image {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: calc(100vh - 250px);
+  margin: 0 auto;
   border: 1px solid #294059;
   border-radius: 6px;
 }
@@ -2920,7 +2923,11 @@ section[id] {
   scroll-margin-top: 0;
 }
 
-/* Официальные скриншоты 1С-Битрикс и учебный фрагмент result_modifier.php */
+/* Учебная галерея админки и фрагмент result_modifier.php */
+.admin-gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .admin-card__open img {
   aspect-ratio: 4 / 3;
   object-position: top center;
@@ -2928,11 +2935,15 @@ section[id] {
 
 @media (min-width: 761px) and (max-width: 980px) {
   .admin-gallery {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 760px) {
+  .admin-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .admin-card__open img {
     aspect-ratio: 16 / 9;
   }
