@@ -17,6 +17,13 @@
   --line: rgba(255, 255, 255, 0.09);
   --line-strong: rgba(255, 255, 255, 0.16);
   --container: 1180px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-24: 96px;
+  --gutter: var(--space-6);
+  --section-space: var(--space-24);
   --font-body: "Manrope", "Segoe UI", Arial, sans-serif;
   --font-display: "Unbounded", "Manrope", "Segoe UI", Arial, sans-serif;
   --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
@@ -28,6 +35,14 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+#skills,
+#experience,
+#examples,
+#project,
+#contact {
+  scroll-margin-top: 84px;
 }
 
 body {
@@ -74,7 +89,7 @@ a {
 
 .page {
   position: relative;
-  overflow: hidden;
+  overflow-x: clip;
 }
 
 /* =========================
@@ -96,7 +111,7 @@ a {
   gap: 28px;
   max-width: var(--container);
   margin: 0 auto;
-  padding: 19px 24px;
+  padding: 19px var(--gutter);
 }
 
 .logo {
@@ -120,14 +135,50 @@ a {
 }
 
 .site-nav a {
+  position: relative;
   font-size: 13px;
   font-weight: 600;
   color: var(--muted);
   transition: color 0.2s ease;
 }
 
-.site-nav a:hover {
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -7px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--lime);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a.is-active {
   color: var(--text);
+}
+
+.site-nav a:hover::after,
+.site-nav a.is-active::after {
+  transform: scaleX(1);
+}
+
+.header-github {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.header-github:hover {
+  color: var(--lime);
 }
 
 .status {
@@ -173,7 +224,7 @@ a {
   align-items: center;
   max-width: var(--container);
   margin: 0 auto;
-  padding: clamp(64px, 8vw, 112px) 24px 90px;
+  padding: clamp(64px, 8vw, 112px) var(--gutter) 90px;
 }
 
 .hero__content {
@@ -214,6 +265,20 @@ a {
   color: var(--lime);
 }
 
+.hero__subtitle {
+  max-width: 590px;
+  margin-top: 22px;
+  color: var(--text);
+  font-size: clamp(16px, 1.5vw, 19px);
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+}
+
+.hero__subtitle + .hero__lead {
+  margin-top: 14px;
+}
+
 .hero__lead {
   max-width: 545px;
   margin-top: 28px;
@@ -225,7 +290,7 @@ a {
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: var(--space-3);
   margin-top: 36px;
 }
 
@@ -473,7 +538,7 @@ a {
   gap: 22px;
   max-width: var(--container);
   margin: 0 auto;
-  padding: 19px 24px;
+  padding: 19px var(--gutter);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -490,7 +555,7 @@ a {
 .tech-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 24px;
+  gap: var(--space-2) var(--gutter);
 }
 
 .tech-list li {
@@ -515,7 +580,7 @@ a {
 .section {
   max-width: var(--container);
   margin: 0 auto;
-  padding: 96px 24px 0;
+  padding: var(--section-space) var(--gutter) 0;
 }
 
 .section__head {
@@ -524,7 +589,7 @@ a {
 
 .section-label {
   display: block;
-  margin-bottom: 16px;
+  margin-bottom: var(--space-4);
   color: var(--lime);
   font-family: var(--font-mono);
   font-size: 11px;
@@ -576,7 +641,7 @@ a {
 .services {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: var(--space-4);
 }
 
 .service-card {
@@ -647,13 +712,13 @@ a {
    ========================= */
 
 .experience {
-  padding-top: 96px;
+  padding-top: var(--section-space);
 }
 
 .experience__head {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: 24px clamp(32px, 5vw, 72px);
+  gap: var(--space-6) clamp(32px, 5vw, 72px);
   align-items: end;
   margin-bottom: 38px;
 }
@@ -1430,6 +1495,7 @@ a {
   color: #858b9e;
   font-family: var(--font-mono);
   font-size: 10px;
+  font-style: normal;
   letter-spacing: 0.07em;
   text-transform: uppercase;
 }
@@ -1446,7 +1512,7 @@ a {
   gap: 12px 24px;
   max-width: var(--container);
   margin: 88px auto 0;
-  padding: 25px 24px 34px;
+  padding: 25px var(--gutter) 34px;
   border-top: 1px solid var(--line);
   color: #7c8296;
   font-size: 12px;
@@ -1461,13 +1527,26 @@ a {
   font-size: 10px;
 }
 
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) 18px;
+}
+
+.site-footer__link,
 .site-footer__top {
   color: #b4b8c7;
   transition: color 0.2s ease;
 }
 
+.site-footer__link:hover,
 .site-footer__top:hover {
   color: var(--lime);
+}
+
+.mobile-cta {
+  display: none;
 }
 
 /* =========================
@@ -1475,6 +1554,14 @@ a {
    ========================= */
 
 @media (max-width: 1020px) {
+  .site-header__inner {
+    gap: 18px;
+  }
+
+  .site-nav {
+    gap: 18px;
+  }
+
   .hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 50px;
@@ -1594,8 +1681,21 @@ a {
     font-size: clamp(1.8rem, 9.2vw, 3rem);
   }
 
+  .hero__subtitle {
+    margin-top: 18px;
+    font-size: 15px;
+  }
+
+  .hero__subtitle + .hero__lead {
+    margin-top: 12px;
+  }
+
   .hero__lead {
     margin-top: 22px;
+  }
+
+  .hero__visual {
+    display: none;
   }
 
   .hero__facts {
@@ -1609,16 +1709,6 @@ a {
 
   .fact__label {
     font-size: 11px;
-  }
-
-  .code {
-    padding: 21px 17px 20px;
-    font-size: clamp(9px, 2.85vw, 11px);
-  }
-
-  .code-card__terminal {
-    padding: 14px 17px;
-    font-size: 10px;
   }
 
   .tech-strip {
@@ -1689,12 +1779,50 @@ a {
 
   .site-footer {
     padding-right: 20px;
+    padding-bottom: 104px;
     padding-left: 20px;
     font-size: 11px;
+  }
+
+  .mobile-cta {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: 12px;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-height: 52px;
+    padding: 14px var(--space-6);
+    border-radius: 999px;
+    background: var(--lime);
+    box-shadow: 0 12px 32px rgba(8, 9, 13, 0.55);
+    color: var(--bg);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.2;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .mobile-cta:hover {
+    background: var(--lime-soft);
   }
 }
 
 @media (max-width: 420px) {
+  .eyebrow {
+    gap: var(--space-2);
+    font-size: 9.5px;
+    letter-spacing: 0.07em;
+  }
+
+  .eyebrow::before {
+    width: 18px;
+  }
+
   .hero__actions {
     flex-direction: column;
     align-items: stretch;
