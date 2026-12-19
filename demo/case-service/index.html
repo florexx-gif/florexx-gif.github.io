@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=review4">
+  <link rel="stylesheet" href="styles.css?v=review9">
 </head>
 <body>
   <!-- 1. Служебная полоска кейса -->
@@ -599,49 +599,75 @@
 
         <div class="admin-showcase">
           <div class="admin-showcase__head">
-            <span class="admin-showcase__eyebrow">типовая админка 1С-Битрикс</span>
+            <span class="admin-showcase__eyebrow">официальные материалы 1С-Битрикс</span>
             <h3 class="admin-showcase__title" id="admin-title">Как контент живёт в админке</h3>
-            <p class="admin-showcase__lead">Свойства инфоблока, карточка элемента и <code>result_modifier.php</code> — служебный код, который готовит данные для шаблона. Это демонстрационные макеты интерфейса и кода: названия, значения и данные вымышлены, публичная версия — статическая.</p>
+            <p class="admin-showcase__lead">Ниже — официальные скриншоты обучающего курса «1С-Битрикс»: это типовой интерфейс администратора, а не кадры из моих проектов и не бренд «Проба». Они показывают сущности, с которыми работает контент-менеджер. А <code>result_modifier.php</code> — уже код шаблона: он готовит данные для вывода.</p>
           </div>
 
           <div class="admin-gallery" aria-labelledby="admin-title">
             <figure class="admin-card">
-              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: свойства инфоблока «Услуги»">
-                <img src="assets/admin-properties.png" alt="Демонстрационный макет: список свойств инфоблока «Услуги» в типовой админке 1С-Битрикс." width="1440" height="900" loading="lazy">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: список элементов инфоблока в официальном скриншоте 1С-Битрикс">
+                <img src="assets/bitrix-admin-list.png" alt="Официальный скриншот обучающего курса 1С-Битрикс: список элементов инфоблока в административном разделе." width="1308" height="724" loading="lazy">
                 <span class="admin-card__zoom">Увеличить ↗</span>
               </button>
               <figcaption class="admin-card__caption">
-                <span class="admin-card__label">01 · свойства инфоблока</span>
-                <h4 class="admin-card__title">Контент описан свойствами</h4>
-                <p class="admin-card__text">Иконка, теги, картинка и показатели — отдельные свойства. Контент-менеджер заполняет их в админке, а шаблон выводит готовое.</p>
+                <span class="admin-card__label">01 · список элементов</span>
+                <h4 class="admin-card__title">Как выглядит инфоблок в админке</h4>
+                <p class="admin-card__text">Официальный скриншот обучающего курса: список элементов в административном разделе. Колонки, фильтр, массовые действия и постраничная навигация — с этим ежедневно работает контент-менеджер.</p>
               </figcaption>
             </figure>
 
             <figure class="admin-card">
-              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: карточка элемента инфоблока «Анализ воды»">
-                <img src="assets/admin-element.png" alt="Демонстрационный макет: форма редактирования элемента инфоблока «Анализ воды» с тегами, ценой и показателями." width="1440" height="900" loading="lazy">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: редактирование информационного блока в официальном скриншоте 1С-Битрикс">
+                <img src="assets/bitrix-admin-infoblock.png" alt="Официальный скриншот обучающего курса 1С-Битрикс: форма редактирования информационного блока в административном разделе." width="700" height="645" loading="lazy">
                 <span class="admin-card__zoom">Увеличить ↗</span>
               </button>
               <figcaption class="admin-card__caption">
-                <span class="admin-card__label">02 · карточка элемента</span>
+                <span class="admin-card__label">02 · редактирование инфоблока</span>
+                <h4 class="admin-card__title">Настройки и свойства инфоблока</h4>
+                <p class="admin-card__text">Официальный скриншот: форма редактирования информационного блока. Здесь задают название, символьный код, привязку к сайту и другие параметры — без правки вёрстки.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="admin-card">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: форма редактирования элемента в официальном скриншоте 1С-Битрикс">
+                <img src="assets/bitrix-admin-element.png" alt="Официальный скриншот обучающего курса 1С-Битрикс: форма редактирования элемента инфоблока с вкладками." width="685" height="786" loading="lazy">
+                <span class="admin-card__zoom">Увеличить ↗</span>
+              </button>
+              <figcaption class="admin-card__caption">
+                <span class="admin-card__label">03 · карточка элемента</span>
                 <h4 class="admin-card__title">Контент без правки кода</h4>
-                <p class="admin-card__text">Название, теги, цена, срок, картинка и показатели меняются в форме элемента. Структура одинакова для всех услуг.</p>
-              </figcaption>
-            </figure>
-
-            <figure class="admin-card">
-              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: result_modifier.php — подготовка данных для шаблона">
-                <img src="assets/admin-code.png" alt="Демонстрационный макет: фрагмент result_modifier.php, который собирает теги и готовит данные для шаблона." width="1440" height="900" loading="lazy">
-                <span class="admin-card__zoom">Увеличить ↗</span>
-              </button>
-              <figcaption class="admin-card__caption">
-                <span class="admin-card__label">03 · result_modifier.php</span>
-                <h4 class="admin-card__title">Шаблон получает готовые данные</h4>
-                <p class="admin-card__text"><code>result_modifier.php</code> собирает теги и значения свойств в массивы. В <code>template.php</code> остаётся только вывод — без вычислений и лишних условий.</p>
+                <p class="admin-card__text">Официальный скриншот: добавление элемента через вкладки «Основное», «Анонс», «Подробно» и «SEO». Контент-менеджер заполняет поля и свойства, а шаблон выводит готовое.</p>
               </figcaption>
             </figure>
           </div>
-          <p class="admin-showcase__note">Это демонстрационные макеты интерфейса и кода, а не скриншоты клиентского портала. Данные вымышлены; в статической публичной версии PHP не выполняется.</p>
+          <p class="admin-showcase__note">Скриншоты взяты из официальных обучающих материалов «1С-Битрикс» (dev.1c-bitrix.ru) и показывают типовой интерфейс администратора. Это не скриншоты моих проектов и не бренд «Проба»; публичная страница статическая.</p>
+
+          <div class="code-explain">
+            <div class="code-explain__copy">
+              <span class="code-explain__eyebrow">04 · result_modifier.php</span>
+              <h3 class="code-explain__title">Как шаблон получает готовые данные</h3>
+              <p class="code-explain__text"><code>result_modifier.php</code> — служебный файл шаблона 1С-Битрикс. Он срабатывает до подключения <code>template.php</code> и готовит данные для вывода: иконки и подписи тегов, главную картинку, значения множественных свойств и их описания.</p>
+              <p class="code-explain__text">Контент-менеджер заполняет свойства в админке, <code>result_modifier.php</code> собирает их в удобный массив, а <code>template.php</code> только выводит готовое. Ниже — учебный фрагмент, а не код из рабочего проекта.</p>
+            </div>
+            <pre class="code-explain__code" tabindex="0" aria-label="Учебный фрагмент кода result_modifier.php"><code>&lt;?php
+if (!defined('B_PROLOG_INCLUDED') || B_PROLOG_INCLUDED !== true) {
+    die();
+}
+
+$prepared = [];
+foreach ($arResult['ITEMS'] as $item) {
+    $props = $item['PROPERTIES'];
+    $prepared[] = [
+        'NAME' => $item['NAME'],
+        'ICON' => $props['ICON']['VALUE'],
+        'TAGS' => $props['TAGS']['VALUE'],
+        'PRICE_FROM' => $props['PRICE_FROM']['VALUE'],
+    ];
+}
+
+$arResult['PREPARED'] = $prepared;</code></pre>
+          </div>
         </div>
 
         <div class="case__grid">
@@ -678,7 +704,7 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <img class="site-footer__logo" src="assets/logo.svg" alt="Логотип лаборатории «Проба»">
-      <p class="site-footer__disclaimer">Демонстрация подхода к реальным задачам для портфолио. «Проба» — вымышленный бренд, созданный для этой публичной демонстрации. Тексты, цены и цифры демонстрационные. Страница не является публичной офертой.</p>
+      <p class="site-footer__disclaimer">Демонстрация подхода к реальным задачам для портфолио. «Проба» — вымышленный бренд, созданный для этой публичной демонстрации. Тексты, цены и цифры демонстрационные. Скриншоты админки — официальные материалы 1С-Битрикс. Страница не является публичной офертой.</p>
       <div class="site-footer__links">
         <a class="site-footer__link" href="../../index.html">В портфолио</a>
         <a class="site-footer__link" href="https://github.com/florexx-gif/florexx-gif.github.io/tree/main/demo/case-service" target="_blank" rel="noopener">Исходники на GitHub</a>
@@ -691,10 +717,10 @@
     <div class="lightbox__box">
       <div class="lightbox__bar">
         <div>
-          <span class="lightbox__eyebrow">демонстрационный макет</span>
+          <span class="lightbox__eyebrow">официальный материал 1С-Битрикс</span>
           <h2 class="lightbox__title" id="lightbox-title"></h2>
         </div>
-        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Закрыть увеличенный макет">×</button>
+        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Закрыть увеличенный скриншот">×</button>
       </div>
       <div class="lightbox__scroll">
         <img class="lightbox__image" id="lightbox-image" alt="">
@@ -704,6 +730,6 @@
   </dialog>
 
   <script src="vendor/jquery-3.7.1.min.js" defer></script>
-  <script src="script.js?v=review4" defer></script>
+  <script src="script.js?v=review9" defer></script>
 </body>
 </html>

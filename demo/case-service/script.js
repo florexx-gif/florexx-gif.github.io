@@ -292,12 +292,20 @@
         var title = $.trim($card.find('.admin-card__title').text());
         var text = $.trim($card.find('.admin-card__text').text());
 
-        $('#lightbox-image').attr({
+        var lightboxImage = $('#lightbox-image').attr({
           src: $image.attr('src') || '',
           alt: $image.attr('alt') || ''
-        });
+        }).get(0);
+        var syncLightboxShape = function () {
+          lightboxEl.classList.toggle('lightbox--tall', lightboxImage.naturalHeight > lightboxImage.naturalWidth);
+        };
+        if (lightboxImage.complete) {
+          syncLightboxShape();
+        } else {
+          lightboxImage.onload = syncLightboxShape;
+        }
         $('#lightbox-title').text(title);
-        $('#lightbox-caption').text(text + ' Демонстрационный макет: данные вымышлены, это не скриншот клиентского портала.');
+        $('#lightbox-caption').text(text + ' Типовой интерфейс из официальных материалов 1С-Битрикс; не из проектов Ксении.');
         $('body').addClass('lightbox-open');
 
         if (typeof lightboxEl.showModal === 'function') {
