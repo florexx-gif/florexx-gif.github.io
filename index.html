@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ксения — frontend-разработчик и специалист по 1С-Битрикс</title>
-  <meta name="description" content="Ксения — frontend-разработчик и специалист по 1С-Битрикс: адаптивная вёрстка, шаблоны и инфоблоки, формы, Яндекс Метрика, легаси. 8 лет коммерческого опыта и публичные демонстрации подхода к реальным задачам.">
+  <meta name="description" content="Портфолио Ксении: 8 лет в коммерческой веб-разработке, 1С-Битрикс, адаптивная вёрстка, инфоблоки и аналитика. Тёмная тема, кейсы и публичные демо.">
   <meta name="author" content="Ксения">
   <link rel="canonical" href="https://florexx-gif.github.io/">
-  <meta name="theme-color" content="#08090d">
+  <meta name="theme-color" content="#0e1316">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Ксения — портфолио">
@@ -18,475 +18,350 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Главный экран портфолио Ксении: фронтенд-разработчик и специалист по 1С-Битрикс">
+  <meta property="og:image:alt" content="Портфолио Ксении: frontend-разработчик и специалист по 1С-Битрикс">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
-  <div class="page" id="top">
 
-    <header class="site-header">
-      <div class="site-header__inner">
-        <a class="logo" href="#top">ksenia<span class="logo__mark">()</span></a>
-        <nav class="site-nav" aria-label="Разделы страницы">
-          <a href="#skills">что я делаю</a>
-          <a href="#experience">опыт</a>
-          <a href="#examples">примеры</a>
-          <a href="#project">этот сайт</a>
-          <a href="#contact">контакты</a>
-        </nav>
-        <a class="header-github" href="https://github.com/florexx-gif/florexx-gif.github.io" target="_blank" rel="noopener noreferrer" aria-label="Исходный код портфолио на GitHub">github ↗</a>
-        <a class="status" href="#contact">
-          <span class="dot"></span>
-          <span class="status__long">открыта к предложениям</span>
-          <span class="status__short">на связи</span>
-        </a>
-      </div>
-    </header>
+<canvas id="deco" aria-hidden="true"></canvas>
 
-    <main>
-    <div class="hero">
-      <div class="hero__content">
-        <p class="eyebrow">Ксения · frontend · 1С-Битрикс</p>
-        <h1 class="hero__title">Сайты, которые <span class="hero__title-accent">не страшно</span> поддерживать.</h1>
-        <p class="hero__subtitle">Frontend-разработчик и специалист по 1С-Битрикс: шаблоны, инфоблоки, интеграция вёрстки</p>
-        <p class="hero__lead">8 лет в коммерческой веб-разработке. Собираю шаблоны и страницы на 1С-Битрикс, переношу вёрстку из Figma и навожу порядок в легаси.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">Написать в Telegram <span class="btn__arrow">↗</span></a>
-          <a class="btn btn--ghost" href="#skills">Что я умею <span class="btn__arrow">↓</span></a>
-        </div>
-        <div class="hero__facts">
-          <div class="fact">
-            <span class="fact__value">8 лет</span>
-            <span class="fact__label">в коммерческой разработке</span>
-          </div>
-          <div class="fact">
-            <span class="fact__value">1С-Битрикс</span>
-            <span class="fact__label">основной стек</span>
-          </div>
-          <div class="fact">
-            <span class="fact__value">UTC+3</span>
-            <span class="fact__label">Москва, удалённо</span>
-          </div>
+<header class="site-head">
+  <a class="logo" href="#top">ксения <small>/ frontend</small></a>
+  <nav class="site-nav" id="site-nav" aria-label="Разделы страницы">
+    <a href="#about">обо мне</a>
+    <a href="#skills">что делаю</a>
+    <a href="#experience">опыт</a>
+    <a href="#examples">примеры</a>
+    <a href="#project">этот сайт</a>
+    <a href="#contact">контакты</a>
+  </nav>
+  <a class="head-github" href="https://github.com/florexx-gif/florexx-gif.github.io" target="_blank" rel="noopener noreferrer" aria-label="Исходный код портфолио на GitHub">github ↗</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">меню</button>
+  <a class="btn btn-solid btn-sm head-cta" href="#contact">написать</a>
+</header>
+
+<main class="page" id="top">
+
+  <!-- hero -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="sec-label">Портфолио <b>·</b> Москва <b>·</b> 2026</p>
+        <h1>Ксения</h1>
+        <p class="hero-lead"><strong>Сайты, которые не страшно поддерживать.</strong> Frontend-разработчик и специалист по 1С-Битрикс: шаблоны, инфоблоки, интеграция вёрстки. Восемь лет в коммерческой веб-разработке — собираю страницы, переношу макеты из Figma и навожу порядок в легаси.</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#examples">смотреть примеры</a>
+          <a class="btn btn-ghost" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">написать в Telegram</a>
         </div>
       </div>
+      <div class="hero-fig" aria-hidden="true">
+        <div class="hero-fig-space"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="tech-strip">
+        <span class="tech-strip__label">// стек</span>
+        <ul class="tech-list">
+          <li>1С-Битрикс</li>
+          <li>PHP</li>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>jQuery</li>
+          <li>Figma</li>
+          <li>Яндекс Метрика</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-      <div class="hero__visual">
-        <div class="code-card">
-          <div class="code-card__bar">
-            <div class="window-dots">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <span class="code-card__file">ksenia.php</span>
-            <span class="code-card__badge">PHP 8</span>
-          </div>
-          <pre class="code"><code><span class="token-comment">&lt;?php</span>
-
-<span class="token-variable">$ksenia</span> = [
-  <span class="token-string">'role'</span>       =&gt; <span class="token-string">'Bitrix разработчик'</span>,
-  <span class="token-string">'experience'</span> =&gt; <span class="token-number">8</span>,
-  <span class="token-string">'stack'</span>      =&gt; [
-    <span class="token-string">'PHP'</span>, <span class="token-string">'Bitrix'</span>, <span class="token-string">'CSS'</span>, <span class="token-string">'jQuery'</span>,
-  ],
-  <span class="token-string">'superpower'</span> =&gt; <span class="token-string">'легаси → понятный код'</span>,
-];
-
-<span class="token-keyword">echo</span> <span class="token-string">'давайте знакомиться'</span>;</code></pre>
-          <div class="code-card__terminal">
-            <span class="code-card__prompt">$</span>
-            <span>echo "давайте знакомиться";</span>
-            <span class="code-card__cursor"></span>
-          </div>
+  <!-- about -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <p class="sec-label reveal"><b>01</b> / обо мне</p>
+      <div class="about-grid">
+        <h2 class="reveal">Восемь лет в вебе —<br>и всё ещё интересно</h2>
+        <div class="about-text reveal">
+          <p>8 лет в коммерческой веб-разработке. Основной стек — 1С-Битрикс: собираю шаблоны и страницы, переношу вёрстку из Figma и навожу порядок в легаси.</p>
+          <p>Настраиваю свойства инфоблоков и управляемые шаблоны, чтобы тексты, изображения и блоки менялись в админке, а не в коде. Подключаю формы, счётчики и цели Яндекс Метрики и проверяю, что заявки и события доходят.</p>
+          <p>Опыт работы в SEO-компании помогает учитывать базовые SEO-требования к вёрстке: скорость загрузки, семантику и техническую чистоту страниц. Использую локальные LLM (Qwen 4 через Basalt) для разбора кода, черновиков и типовых задач — результат проверяю сама.</p>
+          <dl class="facts">
+            <div><dt>Опыт</dt><dd>8 лет коммерческой веб-разработки</dd></div>
+            <div><dt>Стек</dt><dd>1С-Битрикс, PHP, HTML, CSS, JavaScript, jQuery, SQL</dd></div>
+            <div><dt>Формат</dt><dd>Москва, UTC+3, удалённо</dd></div>
+            <div><dt>Фокус</dt><dd>шаблоны, инфоблоки, адаптив, аналитика, легаси</dd></div>
+          </dl>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="tech-strip">
-      <span class="tech-strip__label">// стек</span>
-      <ul class="tech-list">
-        <li>1С-Битрикс</li>
-        <li>PHP</li>
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>jQuery</li>
-        <li>Figma</li>
-        <li>Яндекс Метрика</li>
-        <li>SQL</li>
+  <!-- stats -->
+  <section class="stats" id="stats" aria-label="Портфолио в цифрах">
+    <div class="wrap">
+      <h2 class="reveal">Цифры, а не обещания</h2>
+      <ul class="stats-row">
+        <li class="reveal"><b>8<i>лет</i></b><span>в коммерческой веб-разработке</span></li>
+        <li class="reveal"><b>6</b><span>направлений работы</span></li>
+        <li class="reveal"><b>4</b><span>обезличенных NDA-кейса</span></li>
+        <li class="reveal"><b>3</b><span>публичных демо</span></li>
       </ul>
     </div>
+  </section>
 
-    <section class="section" id="skills">
-      <div class="section__head">
-        <span class="section-label">01 / что я делаю</span>
-        <h2 class="section-title">От макета до управляемой страницы</h2>
+  <!-- skills -->
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <p class="sec-label reveal"><b>02</b> / что я делаю</p>
+      <h2 class="reveal">От макета до управляемой страницы</h2>
+      <div class="skill-block a reveal">
+        <h3>Интерфейсы и контент</h3>
+        <ol>
+          <li>
+            <i>01</i>
+            <div>
+              <strong>Шаблоны компонентов</strong>
+              <span>Настраиваю свойства инфоблоков и управляемые шаблоны: тексты, изображения и блоки меняются в админке, а не в коде.</span>
+              <em>Bitrix · PHP</em>
+            </div>
+          </li>
+          <li>
+            <i>02</i>
+            <div>
+              <strong>Вёрстка из Figma</strong>
+              <span>Переношу макеты в адаптивную вёрстку на Flex и Grid. Аккуратно встраиваю её в существующие шаблоны сайта.</span>
+              <em>HTML · CSS</em>
+            </div>
+          </li>
+          <li>
+            <i>03</i>
+            <div>
+              <strong>Инфоблоки и админка</strong>
+              <span>Продумываю структуру свойств и хранение контента, чтобы страницы было легко наполнять и поддерживать.</span>
+              <em>Инфоблоки · Свойства</em>
+            </div>
+          </li>
+        </ol>
       </div>
-      <div class="services">
-        <div class="service-card">
-          <span class="service-card__num">01</span>
-          <h3 class="service-card__title">Шаблоны компонентов</h3>
-          <p class="service-card__text">Настраиваю свойства инфоблоков и управляемые шаблоны: тексты, изображения и блоки меняются в админке, а не в коде.</p>
-          <div class="service-card__tags">
-            <span>Bitrix</span>
-            <span>PHP</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <span class="service-card__num">02</span>
-          <h3 class="service-card__title">Вёрстка из Figma</h3>
-          <p class="service-card__text">Переношу макеты в адаптивную вёрстку на Flex и Grid. Аккуратно встраиваю её в существующие шаблоны сайта.</p>
-          <div class="service-card__tags">
-            <span>HTML</span>
-            <span>CSS</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <span class="service-card__num">03</span>
-          <h3 class="service-card__title">Инфоблоки и админка</h3>
-          <p class="service-card__text">Продумываю структуру свойств и хранение контента, чтобы страницы было легко наполнять и поддерживать.</p>
-          <div class="service-card__tags">
-            <span>Инфоблоки</span>
-            <span>Свойства</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <span class="service-card__num">04</span>
-          <h3 class="service-card__title">Формы, аналитика и SEO</h3>
-          <p class="service-card__text">Подключаю формы, счётчики и цели Яндекс Метрики, проверяю, что заявки и события доходят. Опыт работы в SEO-компании помогает учитывать базовые SEO-требования к вёрстке: скорость загрузки, семантику и техническую чистоту страниц.</p>
-          <div class="service-card__tags">
-            <span>JS</span>
-            <span>Метрика</span>
-            <span>SEO</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <span class="service-card__num">05</span>
-          <h3 class="service-card__title">Легаси и баги</h3>
-          <p class="service-card__text">Разбираю чужой код, нахожу причины ошибок и переношу логику из статики в управляемые шаблоны. Использую локальные LLM (Qwen 4 через Basalt) для разбора кода, черновиков и типовых задач — результат проверяю сама.</p>
-          <div class="service-card__tags">
-            <span>Legacy</span>
-            <span>Debug</span>
-            <span>Qwen 4 / Basalt</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <span class="service-card__num">06</span>
-          <h3 class="service-card__title">Скорость загрузки</h3>
-          <p class="service-card__text">Убираю лишние скрипты и инициализации, разбираю тяжёлые места, чтобы страницы открывались быстрее.</p>
-          <div class="service-card__tags">
-            <span>Performance</span>
-          </div>
-        </div>
+      <div class="skill-block b reveal">
+        <h3>Под капотом</h3>
+        <ol>
+          <li>
+            <i>04</i>
+            <div>
+              <strong>Формы, аналитика и SEO</strong>
+              <span>Подключаю формы, счётчики и цели Яндекс Метрики, проверяю, что заявки и события доходят. Опыт работы в SEO-компании помогает учитывать базовые SEO-требования к вёрстке: скорость загрузки, семантику и техническую чистоту страниц.</span>
+              <em>JS · Метрика · SEO</em>
+            </div>
+          </li>
+          <li>
+            <i>05</i>
+            <div>
+              <strong>Легаси и баги</strong>
+              <span>Разбираю чужой код, нахожу причины ошибок и переношу логику из статики в управляемые шаблоны. Использую локальные LLM (Qwen 4 через Basalt) для разбора кода, черновиков и типовых задач — результат проверяю сама.</span>
+              <em>Legacy · Debug · Qwen 4 / Basalt</em>
+            </div>
+          </li>
+          <li>
+            <i>06</i>
+            <div>
+              <strong>Скорость загрузки</strong>
+              <span>Убираю лишние скрипты и инициализации, разбираю тяжёлые места, чтобы страницы открывались быстрее.</span>
+              <em>Performance</em>
+            </div>
+          </li>
+        </ol>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section experience" id="experience">
-      <div class="experience__head">
+  <!-- experience -->
+  <section class="cases" id="experience">
+    <div class="wrap">
+      <p class="sec-label reveal"><b>03</b> / опыт под NDA</p>
+      <h2 class="reveal">Коммерческие проекты — <span class="accent-text">под NDA</span></h2>
+      <p class="lead reveal">Часть проектов я выполняла по договорам с обязательствами конфиденциальности. Поэтому названий заказчиков, ссылок, логотипов и скриншотов здесь нет — только обезличенное описание задач, моего вклада и технологий.</p>
+      <p class="nda-note reveal"><span aria-hidden="true">!</span> Публичные демонстрации подхода к реальным задачам, которые можно открыть и посмотреть в исходниках, — в следующем разделе.</p>
+
+      <article class="case reveal">
+        <p class="meta">NDA · сайт услуг</p>
+        <h3>Новые страницы услуг на 1С-Битрикс</h3>
+        <p><b class="task">Задача</b>Действующий сайт развивался: нужно было регулярно добавлять страницы новых услуг — в одном стиле и так, чтобы контент можно было менять без разработчика.</p>
+        <p><b class="what">Что я сделала</b></p>
+        <ul class="case-list">
+          <li>Собирала адаптивную вёрстку по макетам из Figma и встраивала её в существующие шаблоны сайта.</li>
+          <li>Настраивала свойства инфоблоков и управляемые шаблоны: заголовки, тексты, изображения и блоки менялись из админки.</li>
+          <li>Следила за тем, чтобы новая вёрстка не конфликтовала с существующими стилями и компонентами.</li>
+        </ul>
+        <p><b class="res">Результат</b>Новые услуги публикуются через админку, а не через правку кода. Страницы выглядят согласованно и корректно работают на десктопе и в мобильных.</p>
+        <ul class="tags"><li>1С-Битрикс</li><li>PHP</li><li>HTML/CSS</li><li>Figma</li><li>адаптив</li></ul>
+      </article>
+
+      <article class="case reveal">
+        <p class="meta">NDA · вёрстка и интеграция</p>
+        <h3>Вёрстка из Figma и её интеграция в Битрикс</h3>
+        <p><b class="task">Задача</b>Нужно было переносить макеты в рабочий сайт: точно по дизайну, с адаптивом и без конфликтов с уже существующими шаблонами.</p>
+        <p><b class="what">Что я сделала</b></p>
+        <ul class="case-list">
+          <li>Переносила макеты в адаптивную вёрстку на HTML и CSS: от широких экранов до мобильных.</li>
+          <li>Собирала интерактивные элементы и формы на JavaScript и jQuery.</li>
+          <li>Встраивала готовый фронтенд в шаблоны 1С-Битрикс и проверяла результат на реальных страницах.</li>
+        </ul>
+        <p><b class="res">Результат</b>Новые блоки и страницы появляются в едином стиле сайта, корректно отображаются на разных устройствах и готовы к наполнению.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>Figma</li><li>адаптив</li></ul>
+      </article>
+
+      <article class="case reveal">
+        <p class="meta">NDA · поддержка</p>
+        <h3>Поддержка и развитие действующего сайта</h3>
+        <p><b class="task">Задача</b>Нужно было разбираться в существующем проекте и дорабатывать его без остановки: от небольших правок до новых блоков и форм.</p>
+        <p><b class="what">Что я сделала</b></p>
+        <ul class="case-list">
+          <li>Разбирала чужой код и находила причины ошибок в шаблонах, на фронтенде и в клиентской логике.</li>
+          <li>Дорабатывала страницы и блоки, подключала формы и цели Яндекс Метрики.</li>
+          <li>Переносила повторяющиеся элементы в управляемые шаблоны, чтобы контент менялся из админки.</li>
+        </ul>
+        <p><b class="res">Результат</b>Сайт продолжает работать, а типовые изменения можно вносить быстрее и без постоянных правок в коде.</p>
+        <ul class="tags"><li>1С-Битрикс</li><li>PHP</li><li>JavaScript</li><li>формы</li><li>Метрика</li></ul>
+      </article>
+
+      <article class="case reveal">
+        <p class="meta">NDA · легаси</p>
+        <h3>Модернизация старого проекта</h3>
+        <p><b class="task">Задача</b>У действующего сайта была большая история и унаследованный код: поддерживать его становилось всё сложнее, а интерфейсу не хватало актуальности.</p>
+        <p><b class="what">Что я сделала</b></p>
+        <ul class="case-list">
+          <li>Постепенно разбирала старую кодовую базу и заменяла хрупкие решения более понятными.</li>
+          <li>Обновляла вёрстку и поведение интерфейса, не переписывая весь проект за один раз.</li>
+          <li>Убирала лишние скрипты и инициализации, упрощала структуру страниц и загрузку.</li>
+        </ul>
+        <p><b class="res">Результат</b>Поддерживать сайт стало проще, а страницы — стабильнее и быстрее. Код стал понятнее для следующих доработок.</p>
+        <ul class="tags"><li>legacy</li><li>JavaScript</li><li>CSS</li><li>производительность</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- examples -->
+  <section class="demos" id="examples">
+    <div class="wrap">
+      <p class="sec-label reveal"><b>04</b> / подход к реальным задачам</p>
+      <h2 class="reveal">Демонстрация подхода к реальным задачам, которую <span class="accent-text">можно потыкать</span></h2>
+      <p class="lead reveal">Три публичных примера: страница услуг на 1С-Битрикс, лендинг услуги и интерактивный калькулятор. Показываю подход к реальным задачам на вымышленных брендах: тексты и цифры придуманы, публичные версии написаны с нуля. Всё открывается и лежит в исходниках.</p>
+
+      <div class="demo-list">
+        <a class="demo-card demo-card--featured reveal" href="demo/case-service/index.html">
+          <div class="demo-card__body">
+            <div class="demo-card__top">
+              <span class="sec-label">демонстрация подхода · кейс 1С-Битрикс</span>
+              <span class="demo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Страница услуг лаборатории для 1С-Битрикс</h3>
+            <p>Демонстрация подхода к реальным задачам 1С-Битрикс: страница услуг на управляемых шаблонах, контент из инфоблоков, семантические таблицы, тогглы, галерея макетов админки и форма. Бренд «Проба», цены и цифры вымышлены; публичная версия написана с нуля.</p>
+            <ul class="tags"><li>1С-Битрикс</li><li>PHP</li><li>инфоблоки</li><li>HTML/CSS</li><li>jQuery</li><li>адаптив</li></ul>
+            <span class="demo-link">Открыть кейс <span aria-hidden="true">→</span></span>
+          </div>
+          <div class="demo-card__preview demo-card__preview--case">
+            <img src="demo/case-service/assets/hero-water.svg" alt="Прозрачные лабораторные бутыли с синими крышками — иллюстрация к кейсу «Лаборатория „Проба“»" width="960" height="800" loading="lazy">
+          </div>
+        </a>
+
+        <a class="demo-card reveal" href="demo/service-card/index.html">
+          <div class="demo-card__preview">
+            <img src="previews/demo-audit.png" alt="Превью лендинга «Аудит скорости сайта» для вымышленной студии «Быстро»" width="1280" height="800" loading="lazy">
+          </div>
+          <div class="demo-card__body">
+            <div class="demo-card__top">
+              <span class="sec-label">demo 01 · лендинг</span>
+              <span class="demo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Аудит скорости сайта</h3>
+            <p>Одностраничник для вымышленной студии «Быстро»: оффер, состав услуги, этапы, стоимость, FAQ на <code class="inline-code">details</code> и адаптив от 320 px.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Flexbox</li><li>Grid</li><li>Адаптив</li></ul>
+            <span class="demo-link">Открыть пример <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="demo-card reveal" href="demo/calculator/index.html">
+          <div class="demo-card__preview">
+            <img src="previews/demo-calculator.png" alt="Превью интерактивного калькулятора сметы" width="1280" height="800" loading="lazy">
+          </div>
+          <div class="demo-card__body">
+            <div class="demo-card__top">
+              <span class="sec-label">demo 02 · интерактив</span>
+              <span class="demo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Калькулятор сметы</h3>
+            <p>Мини-приложение на jQuery: выбираешь тип задачи, объём и допы — стоимость и срок пересчитываются сразу, без перезагрузки.</p>
+            <ul class="tags"><li>jQuery</li><li>JavaScript</li><li>Формы</li><li>Доступность</li></ul>
+            <span class="demo-link">Открыть пример <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- project -->
+  <section class="viewer-sec" id="project">
+    <div class="wrap">
+      <p class="sec-label reveal"><b>05</b> / этот сайт</p>
+      <h2 class="reveal">Этот сайт — как он устроен</h2>
+      <p class="lead reveal">Визитка, собранная с нуля — без конструкторов и готовых тем. Здесь только мой текст, мой дизайн и код, который можно открыть: HTML, CSS, JavaScript и внимание к деталям. Навигация сама подсвечивает текущий раздел при прокрутке.</p>
+      <p class="lead reveal">Адаптив от 320 px, доступное меню с клавиатуры, поддержка <span class="inline-code">prefers-reduced-motion</span> и никаких сторонних библиотек для интерфейса. Исходники лежат на GitHub.</p>
+
+      <div class="project-meta reveal">
         <div>
-          <span class="section-label">02 / опыт под NDA</span>
-          <h2 class="section-title">Коммерческие проекты — <span class="section-title__muted">под NDA</span></h2>
+          <span class="project-meta__label">стек</span>
+          <span class="project-meta__value">HTML · CSS · JavaScript</span>
         </div>
-        <div class="experience__aside">
-          <p class="experience__text">Часть проектов я выполняла по договорам с обязательствами конфиденциальности. Поэтому названий заказчиков, ссылок, логотипов и скриншотов здесь нет — только обезличенное описание задач, моего вклада и технологий.</p>
-          <div class="experience__note">
-            <span class="experience__note-mark">!</span>
-            <p>Публичные демонстрации подхода к реальным задачам, которые можно открыть и посмотреть в исходниках, — в следующем разделе.</p>
-          </div>
+        <div>
+          <span class="project-meta__label">хостинг</span>
+          <span class="project-meta__value">GitHub Pages</span>
         </div>
-      </div>
-
-      <div class="nda-grid">
-        <article class="nda-card">
-          <div class="nda-card__top">
-            <span class="nda-card__badge">NDA · сайт услуг</span>
-            <span class="nda-card__num">01</span>
-          </div>
-          <h3 class="nda-card__title">Новые страницы услуг на 1С-Битрикс</h3>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Задача</span>
-            <p class="nda-card__text">Действующий сайт развивался: нужно было регулярно добавлять страницы новых услуг — в одном стиле и так, чтобы контент можно было менять без разработчика.</p>
-          </div>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Что я сделала</span>
-            <ul class="nda-card__list">
-              <li>Собирала адаптивную вёрстку по макетам из Figma и встраивала её в существующие шаблоны сайта.</li>
-              <li>Настраивала свойства инфоблоков и управляемые шаблоны: заголовки, тексты, изображения и блоки менялись из админки.</li>
-              <li>Следила за тем, чтобы новая вёрстка не конфликтовала с существующими стилями и компонентами.</li>
-            </ul>
-          </div>
-          <div class="nda-card__result">
-            <span class="nda-card__label">Результат</span>
-            <p class="nda-card__text">Новые услуги публикуются через админку, а не через правку кода. Страницы выглядят согласованно и корректно работают на десктопе и в мобильных.</p>
-          </div>
-          <ul class="nda-card__tags">
-            <li>1С-Битрикс</li>
-            <li>PHP</li>
-            <li>HTML/CSS</li>
-            <li>Figma</li>
-            <li>адаптив</li>
-          </ul>
-        </article>
-
-        <article class="nda-card">
-          <div class="nda-card__top">
-            <span class="nda-card__badge">NDA · вёрстка и интеграция</span>
-            <span class="nda-card__num">02</span>
-          </div>
-          <h3 class="nda-card__title">Вёрстка из Figma и её интеграция в Битрикс</h3>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Задача</span>
-            <p class="nda-card__text">Нужно было переносить макеты в рабочий сайт: точно по дизайну, с адаптивом и без конфликтов с уже существующими шаблонами.</p>
-          </div>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Что я сделала</span>
-            <ul class="nda-card__list">
-              <li>Переносила макеты в адаптивную вёрстку на HTML и CSS: от широких экранов до мобильных.</li>
-              <li>Собирала интерактивные элементы и формы на JavaScript и jQuery.</li>
-              <li>Встраивала готовый фронтенд в шаблоны 1С-Битрикс и проверяла результат на реальных страницах.</li>
-            </ul>
-          </div>
-          <div class="nda-card__result">
-            <span class="nda-card__label">Результат</span>
-            <p class="nda-card__text">Новые блоки и страницы появляются в едином стиле сайта, корректно отображаются на разных устройствах и готовы к наполнению.</p>
-          </div>
-          <ul class="nda-card__tags">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>jQuery</li>
-            <li>Figma</li>
-            <li>адаптив</li>
-          </ul>
-        </article>
-
-        <article class="nda-card">
-          <div class="nda-card__top">
-            <span class="nda-card__badge">NDA · поддержка</span>
-            <span class="nda-card__num">03</span>
-          </div>
-          <h3 class="nda-card__title">Поддержка и развитие действующего сайта</h3>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Задача</span>
-            <p class="nda-card__text">Нужно было разбираться в существующем проекте и дорабатывать его без остановки: от небольших правок до новых блоков и форм.</p>
-          </div>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Что я сделала</span>
-            <ul class="nda-card__list">
-              <li>Разбирала чужой код и находила причины ошибок в шаблонах, на фронтенде и в клиентской логике.</li>
-              <li>Дорабатывала страницы и блоки, подключала формы и цели Яндекс Метрики.</li>
-              <li>Переносила повторяющиеся элементы в управляемые шаблоны, чтобы контент менялся из админки.</li>
-            </ul>
-          </div>
-          <div class="nda-card__result">
-            <span class="nda-card__label">Результат</span>
-            <p class="nda-card__text">Сайт продолжает работать, а типовые изменения можно вносить быстрее и без постоянных правок в коде.</p>
-          </div>
-          <ul class="nda-card__tags">
-            <li>1С-Битрикс</li>
-            <li>PHP</li>
-            <li>JavaScript</li>
-            <li>формы</li>
-            <li>Метрика</li>
-          </ul>
-        </article>
-
-        <article class="nda-card">
-          <div class="nda-card__top">
-            <span class="nda-card__badge">NDA · легаси</span>
-            <span class="nda-card__num">04</span>
-          </div>
-          <h3 class="nda-card__title">Модернизация старого проекта</h3>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Задача</span>
-            <p class="nda-card__text">У действующего сайта была большая история и унаследованный код: поддерживать его становилось всё сложнее, а интерфейсу не хватало актуальности.</p>
-          </div>
-          <div class="nda-card__section">
-            <span class="nda-card__label">Что я сделала</span>
-            <ul class="nda-card__list">
-              <li>Постепенно разбирала старую кодовую базу и заменяла хрупкие решения более понятными.</li>
-              <li>Обновляла вёрстку и поведение интерфейса, не переписывая весь проект за один раз.</li>
-              <li>Убирала лишние скрипты и инициализации, упрощала структуру страниц и загрузку.</li>
-            </ul>
-          </div>
-          <div class="nda-card__result">
-            <span class="nda-card__label">Результат</span>
-            <p class="nda-card__text">Поддерживать сайт стало проще, а страницы — стабильнее и быстрее. Код стал понятнее для следующих доработок.</p>
-          </div>
-          <ul class="nda-card__tags">
-            <li>legacy</li>
-            <li>JavaScript</li>
-            <li>CSS</li>
-            <li>производительность</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="section examples" id="examples">
-      <div class="section__head">
-        <span class="section-label">03 / подход к реальным задачам</span>
-        <h2 class="section-title">Демонстрация подхода к реальным задачам, которую <span class="section-title__accent">можно потыкать</span></h2>
-        <p class="section__lead">Три публичных примера: страница услуг на 1С-Битрикс, лендинг услуги и интерактивный калькулятор. Показываю подход к реальным задачам на вымышленных брендах: тексты и цифры придуманы, публичные версии написаны с нуля. Всё открывается и лежит в исходниках.</p>
-      </div>
-      <div class="examples-grid">
-        <a class="example-card example-card--featured" href="demo/case-service/index.html">
-          <div class="example-card__featured-body">
-            <div class="example-card__top">
-              <span class="example-card__label">демонстрация подхода · кейс 1С-Битрикс</span>
-              <span class="example-card__arrow">↗</span>
-            </div>
-            <h3 class="example-card__title">Страница услуг лаборатории для 1С-Битрикс</h3>
-            <p class="example-card__text">Демонстрация подхода к реальным задачам 1С-Битрикс: страница услуг на управляемых шаблонах, контент из инфоблоков, семантические таблицы, тогглы, галерея макетов админки и форма. Бренд «Проба», цены и цифры вымышлены; публичная версия написана с нуля.</p>
-            <div class="example-card__tags">
-              <span>1С-Битрикс</span>
-              <span>PHP</span>
-              <span>инфоблоки</span>
-              <span>HTML/CSS</span>
-              <span>jQuery</span>
-              <span>адаптив</span>
-            </div>
-            <span class="example-card__link">Открыть кейс <span>→</span></span>
-          </div>
-          <div class="example-card__featured-preview">
-            <img src="demo/case-service/assets/hero-water.svg" alt="Прозрачные лабораторные бутыли с синими крышками — иллюстрация к кейсу «Лаборатория „Проба“»" width="960" height="800">
-          </div>
-        </a>
-        <a class="example-card" href="demo/service-card/index.html">
-          <div class="example-card__top">
-            <span class="example-card__label">demo 01 · лендинг</span>
-            <span class="example-card__arrow">↗</span>
-          </div>
-          <div class="example-thumb example-thumb--audit">
-            <div class="audit-preview">
-              <div class="audit-preview__bar">
-                <span>аудит скорости</span>
-                <span class="audit-preview__dots"><i></i><i></i><i></i></span>
-              </div>
-              <div class="audit-preview__body">
-                <span class="audit-preview__kicker">для сайтов, которые тормозят</span>
-                <strong>Найдём, что<br>мешает сайту<br>летать.</strong>
-                <div class="audit-preview__metric">
-                  <span>LCP</span>
-                  <i></i>
-                  <b>4,8 с → 1,9 с</b>
-                </div>
-              </div>
-            </div>
-          </div>
-          <h3 class="example-card__title">Аудит скорости сайта</h3>
-          <p class="example-card__text">Одностраничник для вымышленной студии «Быстро»: оффер, состав услуги, этапы, стоимость, FAQ на <code class="inline-code">details</code> и адаптив от 320 px.</p>
-          <div class="example-card__tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Flexbox</span>
-            <span>Grid</span>
-            <span>Адаптив</span>
-          </div>
-          <span class="example-card__link">Открыть пример <span>→</span></span>
-        </a>
-        <a class="example-card" href="demo/calculator/index.html">
-          <div class="example-card__top">
-            <span class="example-card__label">demo 02 · интерактив</span>
-            <span class="example-card__arrow">↗</span>
-          </div>
-          <div class="example-thumb example-thumb--calc">
-            <div class="calc-preview">
-              <div class="calc-preview__step">
-                <span>01 / что нужно сделать?</span>
-                <div class="calc-preview__options">
-                  <span class="is-active">Собрать страницу</span>
-                  <span>Шаблон для Битрикса</span>
-                </div>
-              </div>
-              <div class="calc-preview__total">
-                <span>итого</span>
-                <strong>23 500 ₽</strong>
-                <small>≈ 4 рабочих дня</small>
-              </div>
-            </div>
-          </div>
-          <h3 class="example-card__title">Калькулятор сметы</h3>
-          <p class="example-card__text">Мини-приложение на jQuery: выбираешь тип задачи, объём и допы — стоимость и срок пересчитываются сразу, без перезагрузки.</p>
-          <div class="example-card__tags">
-            <span>jQuery</span>
-            <span>JavaScript</span>
-            <span>Формы</span>
-            <span>Доступность</span>
-          </div>
-          <span class="example-card__link">Открыть пример <span>→</span></span>
-        </a>
-      </div>
-    </section>
-
-    <section class="section projects" id="project">
-      <div class="section__head">
-        <span class="section-label">04 / этот сайт</span>
-        <h2 class="section-title">Этот сайт</h2>
-      </div>
-      <div class="project-card">
-        <div class="project-card__content">
-          <span class="project-card__status"><span class="dot"></span>мой первый публичный проект</span>
-          <p class="project-card__text">Визитка, собранная с нуля — без конструкторов и готовых тем. Здесь только мой текст, мой дизайн и код, который можно открыть: HTML, CSS, JavaScript и внимание к деталям. Навигация сама подсвечивает текущий раздел при прокрутке.</p>
-          <div class="project-card__tags">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>Flexbox</span>
-            <span>Grid</span>
-            <span>GitHub Pages</span>
-          </div>
-          <a class="project-card__link" href="https://github.com/florexx-gif/florexx-gif.github.io" target="_blank" rel="noopener noreferrer">Исходный код на GitHub <span>↗</span></a>
-        </div>
-        <div class="project-card__aside">
-          <div class="project-info">
-            <span class="project-info__label">стек</span>
-            <span class="project-info__value">HTML · CSS · JS</span>
-          </div>
-          <div class="project-info">
-            <span class="project-info__label">хостинг</span>
-            <span class="project-info__value">GitHub Pages</span>
-          </div>
-          <div class="project-info">
-            <span class="project-info__label">статус</span>
-            <span class="project-info__value">первый публичный · демо</span>
-          </div>
+        <div>
+          <span class="project-meta__label">статус</span>
+          <span class="project-meta__value">первый публичный · демо</span>
         </div>
       </div>
-    </section>
+      <ul class="tags reveal"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Flexbox</li><li>Grid</li><li>GitHub Pages</li></ul>
+      <p class="project-link reveal"><a class="btn btn-ghost btn-sm" href="https://github.com/florexx-gif/florexx-gif.github.io" target="_blank" rel="noopener noreferrer">Исходный код на GitHub ↗</a></p>
+    </div>
+  </section>
 
-    <section class="section contact" id="contact">
-      <div class="contact__panel">
-        <span class="section-label">05 / контакты</span>
-        <h2 class="contact__title">Давайте <span class="contact__title-accent">знакомиться</span></h2>
-        <p class="contact__text">Расскажите о вакансии или задаче — отвечу в Telegram.</p>
-        <a class="btn btn--primary btn--large" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">@kseniiaovcharova <span class="btn__arrow">↗</span></a>
-        <address class="contact__meta">Москва · UTC+3 · удалённо</address>
-      </div>
-    </section>
-    </main>
+</main>
 
-    <footer class="site-footer">
-      <span class="site-footer__copy">© 2026 Ксения</span>
-      <span class="site-footer__note">Свёрстано с нуля · без конструкторов</span>
-      <div class="site-footer__links">
-        <a class="site-footer__link" href="https://github.com/florexx-gif/florexx-gif.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="site-footer__top" href="#top">Наверх ↑</a>
+<div class="dark">
+  <div class="wrap" id="contact">
+    <p class="sec-label reveal"><b>06</b> / контакты</p>
+    <h2 class="reveal">Давайте знакомиться</h2>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="contact-lead">Расскажите о вакансии или задаче — отвечу в Telegram. Москва, UTC+3, удалённо. Открыта к предложениям.</p>
+        <ul class="contacts">
+          <li><a href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">telegram · @kseniiaovcharova</a></li>
+          <li><a href="https://github.com/florexx-gif/florexx-gif.github.io" target="_blank" rel="noopener noreferrer">github · исходный код портфолио</a></li>
+          <li><a href="demo/case-service/index.html">демо-кейс · Лаборатория «Проба»</a></li>
+        </ul>
       </div>
+      <div class="contact-card reveal">
+        <span class="status"><i class="dot"></i>открыта к предложениям</span>
+        <p class="contact-card__title">Написать в Telegram</p>
+        <p class="contact-card__text">Frontend-разработчик и специалист по 1С-Битрикс. Шаблоны, инфоблоки, интеграция вёрстки, аналитика и легаси.</p>
+        <a class="btn btn-solid" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">@kseniiaovcharova ↗</a>
+        <address class="contact-card__meta">Москва · UTC+3 · удалённо</address>
+      </div>
+    </div>
+
+    <footer class="site-foot">
+      <span>© 2026 Ксения · ручная работа: HTML, CSS, JavaScript, без сборщиков и фреймворков · <a href="#top">наверх ↑</a></span>
+      <span class="disclaimer">Коммерческие проекты описаны обезличенно из-за NDA. В публичных демонстрациях бренды, тексты, цены и цифры вымышлены; их код написан с нуля.</span>
     </footer>
-
   </div>
+</div>
 
-  <a class="mobile-cta" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer" aria-label="Написать Ксении в Telegram">
-    <span>Написать в Telegram</span>
-    <span aria-hidden="true">↗</span>
-  </a>
-
-  <script src="script.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
