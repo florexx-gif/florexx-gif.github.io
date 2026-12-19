@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="800" viewBox="0 0 960 800" role="img" aria-labelledby="heroWaterTitle heroWaterDesc">
+  <title id="heroWaterTitle">Лабораторная посуда для анализа воды</title>
+  <desc id="heroWaterDesc">Стилизованная иллюстрация прозрачных лабораторных бутылей с синими крышками на светлом столе. Учебный демо-кейс.</desc>
+  <defs>
+    <linearGradient id="hwWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDE5E1"/>
+      <stop offset="0.45" stop-color="#C7D2CE"/>
+      <stop offset="1" stop-color="#AEBDBB"/>
+    </linearGradient>
+    <linearGradient id="hwTable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D7D1C5"/>
+      <stop offset="0.2" stop-color="#E8E3D8"/>
+      <stop offset="1" stop-color="#C5BEB1"/>
+    </linearGradient>
+    <linearGradient id="hwGlass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.1" stop-color="#E8F2F1" stop-opacity="0.25"/>
+      <stop offset="0.42" stop-color="#F7FBFB" stop-opacity="0.2"/>
+      <stop offset="0.7" stop-color="#B6CDD0" stop-opacity="0.19"/>
+      <stop offset="0.9" stop-color="#F4FBFB" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#9DB7BC" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="hwWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDF3F7" stop-opacity="0.38"/>
+      <stop offset="0.4" stop-color="#A7CED8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#6BAAC0" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="hwCap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#132C73"/>
+      <stop offset="0.16" stop-color="#2C50BF"/>
+      <stop offset="0.43" stop-color="#3F69E0"/>
+      <stop offset="0.68" stop-color="#2146B0"/>
+      <stop offset="0.9" stop-color="#16317F"/>
+      <stop offset="1" stop-color="#102761"/>
+    </linearGradient>
+    <linearGradient id="hwWaterLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.68" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="hwBlurBig" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="hwBlurMid" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="hwShadow" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="hwBackBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1.1"/>
+    </filter>
+    <radialGradient id="hwLight" cx="0.72" cy="0.08" r="0.78">
+      <stop offset="0" stop-color="#F6F8EF" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#EEF1E8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#D5DED9" stop-opacity="0"/>
+    </radialGradient>
+
+    <g id="hwBottle">
+      <ellipse cx="0" cy="7" rx="84" ry="15" fill="#15282E" opacity="0.3" filter="url(#hwShadow)"/>
+      <path d="M-24 -332H24V-303C24 -288 33 -279 48 -267C67 -251 78 -232 78 -207V-26C78 -10 66 0 47 0H-47C-66 0 -78 -10 -78 -26V-207C-78 -232 -67 -251 -48 -267C-33 -279 -24 -288 -24 -303Z" fill="url(#hwGlass)" stroke="#91A6A5" stroke-width="2.2" stroke-opacity="0.72"/>
+      <path d="M-76 -143H76V-28C76 -12 64 -3 47 -3H-47C-64 -3 -76 -12 -76 -28Z" fill="url(#hwWater)"/>
+      <path d="M-76 -143C-52 -136 -28 -150 0 -143C26 -136 51 -149 76 -143" fill="none" stroke="url(#hwWaterLine)" stroke-width="2.4"/>
+      <path d="M-22 -289C-18 -277 -7 -267 8 -260" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" opacity="0.55"/>
+      <path d="M-65 -207C-65 -231 -56 -246 -42 -258" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.46"/>
+      <path d="M-67 -175V-54" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.36"/>
+      <path d="M62 -204V-30" fill="none" stroke="#496F75" stroke-width="2.5" stroke-linecap="round" opacity="0.26"/>
+      <path d="M-68 -26C-64 -11 -54 -4 -40 -3H40C53 -4 64 -11 67 -25" fill="none" stroke="#F8FCFC" stroke-width="2.2" opacity="0.4"/>
+      <g fill="none" stroke="#6D9297" stroke-width="1.4" opacity="0.42">
+        <path d="M-49 -189C-52 -174 -51 -163 -48 -150"/>
+        <path d="M39 -131C43 -119 42 -109 39 -98"/>
+        <path d="M-26 -102C-30 -92 -29 -82 -26 -74"/>
+      </g>
+      <g fill="#FFFFFF" opacity="0.52">
+        <ellipse cx="-50" cy="-170" rx="2.3" ry="4.3"/>
+        <ellipse cx="46" cy="-126" rx="1.8" ry="3.5"/>
+        <ellipse cx="-22" cy="-93" rx="1.7" ry="3"/>
+      </g>
+      <g fill="#274D73" opacity="0.45">
+        <circle cx="-46" cy="-161" r="1.2"/>
+        <circle cx="51" cy="-115" r="1.1"/>
+        <circle cx="-19" cy="-84" r="1.1"/>
+      </g>
+      <rect x="-28" y="-381" width="56" height="46" rx="5" fill="url(#hwCap)"/>
+      <path d="M-27 -371H27M-27 -363H27M-27 -355H27M-27 -347H27" fill="none" stroke="#091E54" stroke-width="1.4" opacity="0.42"/>
+      <path d="M-26 -374H26" fill="none" stroke="#C8D7FF" stroke-width="2" opacity="0.32"/>
+      <rect x="-27" y="-342" width="54" height="8" rx="1.5" fill="#0D255F" opacity="0.54"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="800" fill="url(#hwWall)"/>
+  <rect width="960" height="430" fill="url(#hwLight)"/>
+  <g opacity="0.55" filter="url(#hwBlurBig)">
+    <rect x="650" y="-80" width="250" height="430" fill="#F7F6EC"/>
+    <rect x="70" y="0" width="210" height="330" fill="#C6D4D0"/>
+    <path d="M0 60H960V74H0Z" fill="#9CB1AE"/>
+  </g>
+  <path d="M0 602H960V800H0Z" fill="url(#hwTable)"/>
+  <path d="M0 602H960" stroke="#F4F1E9" stroke-width="3" opacity="0.6"/>
+  <path d="M0 606H960V616H0Z" fill="#7F8A82" opacity="0.12" filter="url(#hwBlurMid)"/>
+
+  <g filter="url(#hwBackBlur)" opacity="0.86">
+    <use href="#hwBottle" transform="translate(230 625) scale(0.89 0.96)"/>
+    <use href="#hwBottle" transform="translate(465 586) scale(0.68 0.99)"/>
+    <use href="#hwBottle" transform="translate(742 612) scale(0.9 0.95)"/>
+  </g>
+  <use href="#hwBottle" transform="translate(105 712) scale(1.08 1.06)"/>
+  <use href="#hwBottle" transform="translate(414 741) scale(1.31 1.17)"/>
+  <use href="#hwBottle" transform="translate(705 727) scale(1.17 1.14)"/>
+  <use href="#hwBottle" transform="translate(894 700) scale(0.96 1.05)"/>
+
+  <g opacity="0.34" filter="url(#hwBlurMid)">
+    <rect x="0" y="690" width="960" height="42" fill="#F6F0E4"/>
+    <rect x="0" y="734" width="960" height="28" fill="#9A9487"/>
+  </g>
+  <rect y="0" width="960" height="800" fill="#F6F6F2" opacity="0.035"/>
+</svg>

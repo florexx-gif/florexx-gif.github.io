@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon-lab.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;family=Onest:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,27 +24,50 @@
   <!-- 2. Шапка -->
   <header class="site-header" id="site-header">
     <div class="container site-header__inner">
-      <a class="site-header__logo" href="#top">
-        <img src="assets/logo.svg" alt="Логотип лаборатории «Проба»">
-      </a>
-      <button type="button" class="nav-toggle" data-nav-toggle aria-controls="site-nav" aria-expanded="false">Меню</button>
-      <nav class="site-nav" id="site-nav" data-nav>
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="#kinds">Исследования</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="#price">Стоимость</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="#how">Как проходит</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="#otbor">Забор</a></li>
-        </ul>
-        <a class="btn btn--primary site-nav__cta" href="#request">Оставить заявку</a>
-      </nav>
+      <div class="site-header__logo-box">
+        <a class="site-header__logo" href="#top">
+          <img src="assets/logo.svg" alt="Логотип лаборатории «Проба»">
+        </a>
+      </div>
+      <div class="site-header__main">
+        <div class="site-header__top">
+          <span class="site-header__address">Москва, ул. Полевая, 12 <span class="site-header__address-note">· выезд по городу</span></span>
+          <div class="site-header__top-links">
+            <a href="mailto:hello@proba.demo">hello@proba.demo</a>
+            <a href="#request">написать</a>
+          </div>
+        </div>
+        <div class="site-header__row">
+          <button type="button" class="nav-toggle" data-nav-toggle aria-controls="site-nav" aria-expanded="false">Меню</button>
+          <nav class="site-nav" id="site-nav" data-nav>
+            <ul class="site-nav__list">
+              <li class="site-nav__item"><a class="site-nav__link" href="#kinds">Виды исследований</a></li>
+              <li class="site-nav__item"><a class="site-nav__link" href="#price">Стоимость</a></li>
+              <li class="site-nav__item"><a class="site-nav__link" href="#how">Как проходит</a></li>
+              <li class="site-nav__item"><a class="site-nav__link" href="#otbor">Забор проб</a></li>
+            </ul>
+            <a class="site-header__phone" href="tel:+79000000000">+7 900 000-00-00</a>
+            <a class="btn btn--primary site-nav__cta" href="#request">Оставить заявку</a>
+          </nav>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
     <!-- 3. Hero -->
     <section class="hero" id="top">
-      <div class="container hero__inner">
-        <div class="hero__content">
+      <div class="container hero__wrap">
+        <div class="hero__inner">
+          <div class="hero__panel">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+              <a href="../../index.html">Главная</a>
+              <span class="breadcrumbs__sep" aria-hidden="true">»</span>
+              <a href="#kinds">Наши услуги</a>
+              <span class="breadcrumbs__sep" aria-hidden="true">»</span>
+              <span class="breadcrumbs__current" aria-current="page">Анализ воды</span>
+            </nav>
+            <div class="hero__content">
           <ul class="hero__tags">
             <li class="hero__tag">
               <svg class="hero__tag-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -71,15 +94,17 @@
               <span class="hero__tag-text">Воздух</span>
             </li>
           </ul>
-          <h1 class="hero__title">Лабораторные исследования воды, грунта и воздуха</h1>
-          <p class="hero__lead">Принимаем образцы, проводим анализ и выдаём понятные отчёты. Заявку обрабатываем за один рабочий день.</p>
+          <h1 class="hero__title">Анализ воды</h1>
+          <p class="hero__lead">Исследуем качество и свойства воды: определяем содержание веществ и примесей, проверяем соответствие нормативам и объясняем результаты простым языком.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#request">Заказать исследование</a>
             <a class="btn btn--ghost" href="#price">Посмотреть стоимость</a>
           </div>
-        </div>
-        <div class="hero__media">
-          <img class="hero__image" src="assets/hero-lab.svg" alt="Демонстрационная страница отчёта лаборатории „Проба“">
+            </div>
+          </div>
+          <div class="hero__media">
+            <img class="hero__image" src="assets/hero-water.svg" alt="Прозрачные лабораторные бутыли с синими крышками — иллюстрация для учебного кейса">
+          </div>
         </div>
       </div>
     </section>
@@ -87,7 +112,7 @@
     <!-- 4. Виды исследований -->
     <section class="kinds" id="kinds">
       <div class="container">
-        <h2 class="section-title">Виды исследований</h2>
+        <h2 class="section-title">Виды <span class="accent">исследований</span></h2>
         <p class="section-lead">Работаем с тремя средами и смешанными образцами.</p>
         <div class="kinds__grid">
           <div class="kinds__card">
@@ -118,7 +143,7 @@
     <!-- 5. Стоимость -->
     <section class="price" id="price">
       <div class="container">
-        <h2 class="section-title">Стоимость исследований</h2>
+        <h2 class="section-title">Стоимость <span class="accent">исследований</span></h2>
         <p class="section-lead">Цены демонстрационные. Итог зависит от списка показателей и срочности.</p>
         <div class="price__table">
           <div class="price__head">
@@ -167,7 +192,7 @@
     <!-- 6. Дополнительные проверки -->
     <section class="extra" id="extra">
       <div class="container">
-        <h2 class="section-title">Дополнительные проверки</h2>
+        <h2 class="section-title">Дополнительные <span class="accent">проверки</span></h2>
         <p class="section-lead">Можно добавить к любому исследованию.</p>
         <ul class="extra-list" id="extra-list" data-visible-count="2">
           <li class="extra-row" data-row-index="0">
@@ -301,7 +326,7 @@
     <!-- 8. Пакеты -->
     <section class="packs" id="packs">
       <div class="container">
-        <h2 class="section-title">Готовые пакеты</h2>
+        <h2 class="section-title">Готовые <span class="accent">пакеты</span></h2>
         <div class="packs__list">
           <div class="packs__row">
             <div class="packs__info">
@@ -486,7 +511,7 @@
     <!-- 13. Форма заявки -->
     <section class="request" id="request">
       <div class="container">
-        <h2 class="section-title">Оставить заявку</h2>
+        <h2 class="section-title">Оставить <span class="accent">заявку</span></h2>
         <p class="section-lead">Расскажите, что нужно проверить. Ответим в течение одного рабочего дня и предложим программу со сметой.</p>
         <form class="request-form" id="request-form" novalidate>
           <div class="field">
