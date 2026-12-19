@@ -1578,3 +1578,39 @@ h2 {
     text-align: center;
   }
 }
+
+/* Ниже порога 1250 px контент идёт одной колонкой — даём ему всю ширину .wrap */
+@media (max-width: 1249px) {
+  .hero-lead,
+  .about-text p,
+  .skill-block,
+  .skill-block.a,
+  .skill-block.b,
+  .lead,
+  .viewer-sec p.lead,
+  .nda-note,
+  .case,
+  .case p,
+  .case-list,
+  .demo-card p,
+  .project-meta,
+  .contact-lead,
+  .contact-card__text,
+  .disclaimer {
+    max-width: none;
+  }
+
+  .skill-block,
+  .skill-block.a,
+  .skill-block.b,
+  .skill-block:last-child,
+  .skill-block.b {
+    margin-left: 0;
+  }
+
+  .case:nth-of-type(2),
+  .case:nth-of-type(3),
+  .case:nth-of-type(4) {
+    margin-left: 0;
+  }
+}
