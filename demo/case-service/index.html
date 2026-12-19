@@ -5,11 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Учебный демо-кейс для портфолио Ксении: лаборатория «Проба» — анализ воды, грунта и воздуха. Страница услуг на 1С-Битрикс, созданная по мотивам типовых задач; бренд, тексты и цифры вымышлены.">
   <title>Лаборатория «Проба» — учебный кейс | Ксения</title>
+  <link rel="canonical" href="https://florexx-gif.github.io/demo/case-service/">
+  <meta name="theme-color" content="#f4f7fa">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Ксения — портфолио">
+  <meta property="og:url" content="https://florexx-gif.github.io/demo/case-service/">
+  <meta property="og:title" content="Лаборатория «Проба» — учебный кейс | Ксения">
+  <meta property="og:description" content="Учебный кейс по мотивам типовых задач 1С-Битрикс: страница услуг лаборатории «Проба». Бренд, тексты и цифры вымышлены, код написан с нуля.">
+  <meta property="og:image" content="https://florexx-gif.github.io/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Портфолио Ксении — frontend-разработчик и специалист по 1С-Битрикс">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/favicon-lab.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=final3">
 </head>
 <body>
   <!-- 1. Служебная полоска кейса -->
@@ -146,45 +160,53 @@
         <h2 class="section-title">Стоимость <span class="accent">исследований</span></h2>
         <p class="section-lead">Цены демонстрационные. Итог зависит от списка показателей и срочности.</p>
         <div class="price__table">
-          <div class="price__head">
-            <span class="price__head-cell">Исследование</span>
-            <span class="price__head-cell">Цена</span>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Анализ воды — базовые показатели</span>
-            <span class="price__value">от 2 400 ₽</span>
-            <button type="button" class="btn-order" data-order="Анализ воды">Заказать</button>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Качество питьевой воды</span>
-            <span class="price__value">от 2 900 ₽</span>
-            <button type="button" class="btn-order" data-order="Качество питьевой воды">Заказать</button>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Анализ грунта — агрохимия</span>
-            <span class="price__value">от 3 100 ₽</span>
-            <button type="button" class="btn-order" data-order="Анализ грунта">Заказать</button>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Вода бассейнов</span>
-            <span class="price__value">от 3 400 ₽</span>
-            <button type="button" class="btn-order" data-order="Вода бассейнов">Заказать</button>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Анализ воздуха рабочей зоны</span>
-            <span class="price__value">от 3 800 ₽</span>
-            <button type="button" class="btn-order" data-order="Анализ воздуха">Заказать</button>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Анализ продукции по заявленным показателям</span>
-            <span class="price__value">от 5 200 ₽</span>
-            <button type="button" class="btn-order" data-order="Анализ продукции">Заказать</button>
-          </div>
-          <div class="price__row">
-            <span class="price__name">Смешанная проба: несколько объектов сразу</span>
-            <span class="price__value">от 7 500 ₽</span>
-            <button type="button" class="btn-order" data-order="Смешанная проба">Заказать</button>
-          </div>
+          <table class="price-grid">
+            <caption class="visually-hidden">Стоимость лабораторных исследований</caption>
+            <thead>
+              <tr class="price__head">
+                <th scope="col" class="price__head-cell">Исследование</th>
+                <th scope="col" class="price__head-cell">Цена</th>
+                <th scope="col" class="price__head-cell"><span class="visually-hidden">Заказ</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Анализ воды — базовые показатели</th>
+                <td class="price__value">от 2 400 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Анализ воды">Заказать</button></td>
+              </tr>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Качество питьевой воды</th>
+                <td class="price__value">от 2 900 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Качество питьевой воды">Заказать</button></td>
+              </tr>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Анализ грунта — агрохимия</th>
+                <td class="price__value">от 3 100 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Анализ грунта">Заказать</button></td>
+              </tr>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Вода бассейнов</th>
+                <td class="price__value">от 3 400 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Вода бассейнов">Заказать</button></td>
+              </tr>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Анализ воздуха рабочей зоны</th>
+                <td class="price__value">от 3 800 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Анализ воздуха">Заказать</button></td>
+              </tr>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Анализ продукции по заявленным показателям</th>
+                <td class="price__value">от 5 200 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Анализ продукции">Заказать</button></td>
+              </tr>
+              <tr class="price__row">
+                <th scope="row" class="price__name">Смешанная проба: несколько объектов сразу</th>
+                <td class="price__value">от 7 500 ₽</td>
+                <td class="price__action"><button type="button" class="btn-order" data-order="Смешанная проба">Заказать</button></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -253,69 +275,77 @@
         <div class="norms__tables">
           <div class="norm-table">
             <h3 class="norm-table__title">Сроки исследований</h3>
-            <div class="norm-table__grid">
-              <div class="norm-table__head">
-                <span class="norm-table__cell">Показатель</span>
-                <span class="norm-table__cell">Срок</span>
-              </div>
-              <div class="norm-row">
-                <span class="norm-table__cell">Вода</span>
-                <span class="norm-table__cell">3 рабочих дня</span>
-              </div>
-              <div class="norm-row">
-                <span class="norm-table__cell">Грунт</span>
-                <span class="norm-table__cell">5 рабочих дней</span>
-              </div>
-              <div class="norm-row">
-                <span class="norm-table__cell">Воздух</span>
-                <span class="norm-table__cell">4 рабочих дня</span>
-              </div>
-              <div class="norm-row">
-                <span class="norm-table__cell">Микробиология</span>
-                <span class="norm-table__cell">7 рабочих дней</span>
-              </div>
-              <div class="norm-row">
-                <span class="norm-table__cell">Срочный анализ</span>
-                <span class="norm-table__cell">1 рабочий день</span>
-              </div>
-              <div class="norm-row">
-                <span class="norm-table__cell">Повторный забор</span>
-                <span class="norm-table__cell">в течение 3 дней</span>
-              </div>
-            </div>
+            <table class="norm-grid norm-grid--two">
+              <caption class="visually-hidden">Сроки исследований по типам образцов</caption>
+              <thead>
+                <tr class="norm-grid__head">
+                  <th scope="col" class="norm-grid__head-cell">Показатель</th>
+                  <th scope="col" class="norm-grid__head-cell">Срок</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="norm-grid__row">
+                  <th scope="row" class="norm-grid__cell">Вода</th>
+                  <td class="norm-grid__cell">3 рабочих дня</td>
+                </tr>
+                <tr class="norm-grid__row">
+                  <th scope="row" class="norm-grid__cell">Грунт</th>
+                  <td class="norm-grid__cell">5 рабочих дней</td>
+                </tr>
+                <tr class="norm-grid__row">
+                  <th scope="row" class="norm-grid__cell">Воздух</th>
+                  <td class="norm-grid__cell">4 рабочих дня</td>
+                </tr>
+                <tr class="norm-grid__row">
+                  <th scope="row" class="norm-grid__cell">Микробиология</th>
+                  <td class="norm-grid__cell">7 рабочих дней</td>
+                </tr>
+                <tr class="norm-grid__row">
+                  <th scope="row" class="norm-grid__cell">Срочный анализ</th>
+                  <td class="norm-grid__cell">1 рабочий день</td>
+                </tr>
+                <tr class="norm-grid__row">
+                  <th scope="row" class="norm-grid__cell">Повторный забор</th>
+                  <td class="norm-grid__cell">в течение 3 дней</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
           <div class="norm-table">
             <h3 class="norm-table__title">Что нужно для забора</h3>
             <div class="norm-table__scroll">
-              <div class="norm-table__grid">
-                <div class="norm-table__head">
-                  <span class="norm-table__cell">Среда</span>
-                  <span class="norm-table__cell">Объём</span>
-                  <span class="norm-table__cell">Упаковка</span>
-                </div>
-                <div id="norm-table-2-rows" data-visible-count="3">
-                  <div class="norm-row" data-row-index="0">
-                    <span class="norm-table__cell">Вода</span>
-                    <span class="norm-table__cell">1 литр</span>
-                    <span class="norm-table__cell">пластиковая бутыль</span>
-                  </div>
-                  <div class="norm-row" data-row-index="1">
-                    <span class="norm-table__cell">Грунт</span>
-                    <span class="norm-table__cell">500 граммов</span>
-                    <span class="norm-table__cell">крафт-пакет</span>
-                  </div>
-                  <div class="norm-row" data-row-index="2">
-                    <span class="norm-table__cell">Воздух</span>
-                    <span class="norm-table__cell">смыв или мазок</span>
-                    <span class="norm-table__cell">набор выдаёт лаборатория</span>
-                  </div>
-                  <div class="norm-row is-hidden" data-row-index="3">
-                    <span class="norm-table__cell">Продукция</span>
-                    <span class="norm-table__cell">300 граммов</span>
-                    <span class="norm-table__cell">zip-пакет</span>
-                  </div>
-                </div>
-              </div>
+              <table class="norm-grid norm-grid--three">
+                <caption class="visually-hidden">Что нужно для забора образцов</caption>
+                <thead>
+                  <tr class="norm-grid__head">
+                    <th scope="col" class="norm-grid__head-cell">Среда</th>
+                    <th scope="col" class="norm-grid__head-cell">Объём</th>
+                    <th scope="col" class="norm-grid__head-cell">Упаковка</th>
+                  </tr>
+                </thead>
+                <tbody id="norm-table-2-rows" data-visible-count="3">
+                  <tr class="norm-grid__row" data-row-index="0">
+                    <th scope="row" class="norm-grid__cell">Вода</th>
+                    <td class="norm-grid__cell">1 литр</td>
+                    <td class="norm-grid__cell">пластиковая бутыль</td>
+                  </tr>
+                  <tr class="norm-grid__row" data-row-index="1">
+                    <th scope="row" class="norm-grid__cell">Грунт</th>
+                    <td class="norm-grid__cell">500 граммов</td>
+                    <td class="norm-grid__cell">крафт-пакет</td>
+                  </tr>
+                  <tr class="norm-grid__row" data-row-index="2">
+                    <th scope="row" class="norm-grid__cell">Воздух</th>
+                    <td class="norm-grid__cell">смыв или мазок</td>
+                    <td class="norm-grid__cell">набор выдаёт лаборатория</td>
+                  </tr>
+                  <tr class="norm-grid__row is-hidden" data-row-index="3">
+                    <th scope="row" class="norm-grid__cell">Продукция</th>
+                    <td class="norm-grid__cell">300 граммов</td>
+                    <td class="norm-grid__cell">zip-пакет</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
             <button type="button" class="more-btn" data-toggle="rows" aria-controls="norm-table-2-rows" aria-expanded="false" data-label-more="Показать ещё" data-label-less="Свернуть">Показать ещё</button>
           </div>
@@ -557,7 +587,7 @@
           </div>
           <button type="submit" class="btn btn--primary">Отправить заявку</button>
         </form>
-        <div class="request-success" id="request-success" hidden>Спасибо! Заявка принята. Свяжемся в течение одного рабочего дня. Это демо: данные никуда не отправлены.</div>
+        <div class="request-success" id="request-success" role="status" aria-live="polite" hidden>Спасибо! Заявка принята. Свяжемся в течение одного рабочего дня. Это демо: данные никуда не отправлены.</div>
       </div>
     </section>
 
@@ -610,6 +640,6 @@
   </footer>
 
   <script src="vendor/jquery-3.7.1.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=final3" defer></script>
 </body>
 </html>

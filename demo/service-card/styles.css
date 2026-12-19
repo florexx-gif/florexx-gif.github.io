@@ -101,13 +101,22 @@ a {
 }
 
 .demo-bar__back {
+  display: inline-flex;
+  align-items: center;
   margin-left: auto;
+  padding: 4px 11px;
+  border: 1px solid rgba(229, 237, 231, 0.32);
+  border-radius: 999px;
   color: var(--paper);
   font-weight: 500;
-  transition: color 0.2s ease;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .demo-bar__back:hover {
+  border-color: var(--lime);
+  background: rgba(201, 245, 107, 0.08);
   color: var(--lime);
 }
 
@@ -492,6 +501,7 @@ a {
   color: #a5beb0;
   font-family: var(--font-mono);
   font-size: 11px;
+  font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 

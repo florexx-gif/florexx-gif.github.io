@@ -14,10 +14,33 @@
     var $consent = $('#request-consent');
     var $contactFields = $phone.add($telegram).add($email);
     var highlightTimer = null;
+    var submitTimer = null;
+    var savedScrollY = 0;
+    var $submit = $form.find('button[type="submit"]');
+    var submitLabel = $submit.html();
 
     function setMenu(open) {
+      if ($header.hasClass('is-open') === open) {
+        return;
+      }
+
+      if (open) {
+        savedScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+
       $header.toggleClass('is-open', open);
       $navToggle.attr('aria-expanded', open ? 'true' : 'false');
+      $('body')
+        .toggleClass('menu-open', open)
+        .css('top', open ? -savedScrollY + 'px' : '');
+
+      if (!open) {
+        if ('scrollBehavior' in document.documentElement.style) {
+          window.scrollTo({ top: savedScrollY, left: 0, behavior: 'instant' });
+        } else {
+          window.scrollTo(0, savedScrollY);
+        }
+      }
     }
 
     $navToggle.on('click', function () {
@@ -30,6 +53,12 @@
 
     $(document).on('keydown', function (event) {
       if (event.key === 'Escape' || event.key === 'Esc' || event.which === 27) {
+        setMenu(false);
+      }
+    });
+
+    $(window).on('resize', function () {
+      if ($(window).width() > 920) {
         setMenu(false);
       }
     });
@@ -188,11 +217,23 @@
         return;
       }
 
-      $form.prop('hidden', true);
-      $success.prop('hidden', false);
-      if ($success.length && typeof $success[0].scrollIntoView === 'function') {
-        $success[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if ($form.hasClass('is-submitting')) {
+        return;
       }
+
+      $form.addClass('is-submitting').attr('aria-busy', 'true');
+      $submit.prop('disabled', true).text('Отправляем…');
+
+      window.clearTimeout(submitTimer);
+      submitTimer = window.setTimeout(function () {
+        $form.removeClass('is-submitting').removeAttr('aria-busy');
+        $submit.prop('disabled', false).html(submitLabel);
+        $form.prop('hidden', true);
+        $success.prop('hidden', false);
+        if ($success.length && typeof $success[0].scrollIntoView === 'function') {
+          $success[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 800);
     });
 
     $(document).on('click', '[data-order]', function () {

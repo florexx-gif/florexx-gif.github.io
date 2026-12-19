@@ -5,7 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Калькулятор сметы — учебный пример | Ксения</title>
   <meta name="description" content="Учебный интерактивный калькулятор сметы на jQuery из портфолио Ксении: выбери задачу, объём и допы — стоимость пересчитается сразу.">
+  <link rel="canonical" href="https://florexx-gif.github.io/demo/calculator/">
   <meta name="theme-color" content="#070b12">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Ксения — портфолио">
+  <meta property="og:url" content="https://florexx-gif.github.io/demo/calculator/">
+  <meta property="og:title" content="Калькулятор сметы — учебный пример | Ксения">
+  <meta property="og:description" content="Учебный интерактивный калькулятор сметы на jQuery: выбери задачу, объём и допы — стоимость пересчитается сразу.">
+  <meta property="og:image" content="https://florexx-gif.github.io/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Портфолио Ксении — фронтенд-разработчик и специалист по 1С-Битрикс">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,32 +70,32 @@
           <fieldset class="step">
             <legend class="step__legend"><span class="step__num">01</span> Что нужно сделать?</legend>
             <div class="options options--two">
-              <label class="option">
-                <input type="radio" name="service" value="page" data-title="Собрать страницу" data-price="18000" data-days="3" checked>
+              <label class="option" for="service-page">
+                <input type="radio" id="service-page" name="service" value="page" data-title="Собрать страницу" data-price="18000" data-days="3" checked>
                 <span class="option__body">
                   <span class="option__title">Собрать страницу</span>
                   <span class="option__text">новая страница или лендинг</span>
                   <span class="option__price">от 18 000 ₽</span>
                 </span>
               </label>
-              <label class="option">
-                <input type="radio" name="service" value="template" data-title="Шаблон для Битрикса" data-price="28000" data-days="5">
+              <label class="option" for="service-template">
+                <input type="radio" id="service-template" name="service" value="template" data-title="Шаблон для Битрикса" data-price="28000" data-days="5">
                 <span class="option__body">
                   <span class="option__title">Шаблон для Битрикса</span>
                   <span class="option__text">вывод через свойства, без хардкода</span>
                   <span class="option__price">от 28 000 ₽</span>
                 </span>
               </label>
-              <label class="option">
-                <input type="radio" name="service" value="block" data-title="Доработать блок" data-price="7000" data-days="1">
+              <label class="option" for="service-block">
+                <input type="radio" id="service-block" name="service" value="block" data-title="Доработать блок" data-price="7000" data-days="1">
                 <span class="option__body">
                   <span class="option__title">Доработать блок</span>
                   <span class="option__text">правка на готовой странице</span>
                   <span class="option__price">от 7 000 ₽</span>
                 </span>
               </label>
-              <label class="option">
-                <input type="radio" name="service" value="bug" data-title="Поймать баг" data-price="5000" data-days="1">
+              <label class="option" for="service-bug">
+                <input type="radio" id="service-bug" name="service" value="bug" data-title="Поймать баг" data-price="5000" data-days="1">
                 <span class="option__body">
                   <span class="option__title">Поймать баг</span>
                   <span class="option__text">найти причину и починить</span>
@@ -104,29 +117,29 @@
           <fieldset class="step step--last">
             <legend class="step__legend"><span class="step__num">03</span> Что добавить?</legend>
             <div class="options options--two">
-              <label class="check">
-                <input type="checkbox" name="extra" value="adaptive" data-title="Адаптив 320–1200 px" data-price="4500" data-days="1">
+              <label class="check" for="extra-adaptive">
+                <input type="checkbox" id="extra-adaptive" name="extra" value="adaptive" data-title="Адаптив 320–1200 px" data-price="4500" data-days="1">
                 <span class="check__body">
                   <span class="check__title">Адаптив 320–1200 px</span>
                   <span class="check__price">+4 500 ₽ · +1 день</span>
                 </span>
               </label>
-              <label class="check">
-                <input type="checkbox" name="extra" value="form" data-title="Форма с валидацией" data-price="5500" data-days="1">
+              <label class="check" for="extra-form">
+                <input type="checkbox" id="extra-form" name="extra" value="form" data-title="Форма с валидацией" data-price="5500" data-days="1">
                 <span class="check__body">
                   <span class="check__title">Форма с валидацией</span>
                   <span class="check__price">+5 500 ₽ · +1 день</span>
                 </span>
               </label>
-              <label class="check">
-                <input type="checkbox" name="extra" value="metrics" data-title="Метрика и цели" data-price="3500" data-days="1">
+              <label class="check" for="extra-metrics">
+                <input type="checkbox" id="extra-metrics" name="extra" value="metrics" data-title="Метрика и цели" data-price="3500" data-days="1">
                 <span class="check__body">
                   <span class="check__title">Метрика и цели</span>
                   <span class="check__price">+3 500 ₽ · +1 день</span>
                 </span>
               </label>
-              <label class="check">
-                <input type="checkbox" name="extra" value="speed" data-title="Ускорить загрузку" data-price="6500" data-days="1">
+              <label class="check" for="extra-speed">
+                <input type="checkbox" id="extra-speed" name="extra" value="speed" data-title="Ускорить загрузку" data-price="6500" data-days="1">
                 <span class="check__body">
                   <span class="check__title">Ускорить загрузку</span>
                   <span class="check__price">+6 500 ₽ · +1 день</span>
