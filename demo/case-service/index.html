@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Учебный демо-кейс для портфолио Ксении: лаборатория «Проба» — анализ воды, грунта и воздуха. Страница услуг на 1С-Битрикс, созданная по мотивам типовых задач; бренд, тексты и цифры вымышлены.">
-  <title>Лаборатория «Проба» — учебный кейс | Ксения</title>
+  <meta name="description" content="Демонстрация подхода к реальным задачам 1С-Битрикс: страница услуг лаборатории «Проба» — анализ воды, грунта и воздуха, управляемые шаблоны и инфоблоки. Бренд, тексты и цифры вымышлены.">
+  <title>Лаборатория «Проба» — демонстрация подхода к реальным задачам | Ксения</title>
   <link rel="canonical" href="https://florexx-gif.github.io/demo/case-service/">
   <meta name="theme-color" content="#f4f7fa">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Ксения — портфолио">
   <meta property="og:url" content="https://florexx-gif.github.io/demo/case-service/">
-  <meta property="og:title" content="Лаборатория «Проба» — учебный кейс | Ксения">
-  <meta property="og:description" content="Учебный кейс по мотивам типовых задач 1С-Битрикс: страница услуг лаборатории «Проба». Бренд, тексты и цифры вымышлены, код написан с нуля.">
+  <meta property="og:title" content="Лаборатория «Проба» — демонстрация подхода к реальным задачам | Ксения">
+  <meta property="og:description" content="Демонстрация подхода к реальным задачам 1С-Битрикс: страница услуг лаборатории «Проба», управляемые шаблоны и инфоблоки. Бренд, тексты и цифры вымышлены, публичная версия написана с нуля.">
   <meta property="og:image" content="https://florexx-gif.github.io/og-cover.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -23,13 +23,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=final3">
+  <link rel="stylesheet" href="styles.css?v=review4">
 </head>
 <body>
   <!-- 1. Служебная полоска кейса -->
   <div class="case-strip">
     <div class="container case-strip__inner">
-      <span class="case-strip__label">УЧЕБНЫЙ КЕЙС · 1С-БИТРИКС</span>
+      <span class="case-strip__label">ДЕМОНСТРАЦИЯ ПОДХОДА · 1С-БИТРИКС</span>
       <span class="case-strip__note">Тексты, цены и цифры демонстрационные</span>
       <a class="case-strip__link" href="../../index.html#examples">← в портфолио</a>
     </div>
@@ -117,7 +117,7 @@
             </div>
           </div>
           <div class="hero__media">
-            <img class="hero__image" src="assets/hero-water.svg" alt="Прозрачные лабораторные бутыли с синими крышками — иллюстрация для учебного кейса">
+            <img class="hero__image" src="assets/hero-water.svg" alt="Прозрачные лабораторные бутыли с синими крышками — иллюстрация к демонстрации подхода">
           </div>
         </div>
       </div>
@@ -595,7 +595,55 @@
     <section class="case" id="case">
       <div class="container">
         <h2 class="section-title">Что за этим стоит</h2>
-        <p class="case__intro">Страница «Проба» — учебный кейс по мотивам типовых задач 1С-Битрикс. Бренд, тексты, цены и цифры вымышлены; код этой публичной версии написан с нуля. Показывает мой подход к структуре страницы, вёрстке и организации контента.</p>
+        <p class="case__intro">Страница «Проба» — демонстрация подхода к реальным задачам 1С-Битрикс. Бренд, тексты, цены и цифры вымышлены; код этой публичной версии написан с нуля. Показывает, как я структурирую страницу, вёрстку и организацию контента.</p>
+
+        <div class="admin-showcase">
+          <div class="admin-showcase__head">
+            <span class="admin-showcase__eyebrow">типовая админка 1С-Битрикс</span>
+            <h3 class="admin-showcase__title" id="admin-title">Как контент живёт в админке</h3>
+            <p class="admin-showcase__lead">Свойства инфоблока, карточка элемента и подготовка данных в <code>result_modifier.php</code>. Это демонстрационные макеты интерфейса и кода: названия, значения и данные вымышлены, публичная версия — статическая.</p>
+          </div>
+
+          <div class="admin-gallery" aria-labelledby="admin-title">
+            <figure class="admin-card">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: свойства инфоблока «Услуги»">
+                <img src="assets/admin-properties.png" alt="Демонстрационный макет: список свойств инфоблока «Услуги» в типовой админке 1С-Битрикс." width="1440" height="900" loading="lazy">
+                <span class="admin-card__zoom">Увеличить ↗</span>
+              </button>
+              <figcaption class="admin-card__caption">
+                <span class="admin-card__label">01 · свойства инфоблока</span>
+                <h4 class="admin-card__title">Контент описан свойствами</h4>
+                <p class="admin-card__text">Иконка, теги, картинка и показатели — отдельные свойства. Контент-менеджер заполняет их в админке, а шаблон выводит готовое.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="admin-card">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: карточка элемента инфоблока «Анализ воды»">
+                <img src="assets/admin-element.png" alt="Демонстрационный макет: форма редактирования элемента инфоблока «Анализ воды» с тегами, ценой и показателями." width="1440" height="900" loading="lazy">
+                <span class="admin-card__zoom">Увеличить ↗</span>
+              </button>
+              <figcaption class="admin-card__caption">
+                <span class="admin-card__label">02 · карточка элемента</span>
+                <h4 class="admin-card__title">Контент без правки кода</h4>
+                <p class="admin-card__text">Название, теги, цена, срок, картинка и показатели меняются в форме элемента. Структура одинакова для всех услуг.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="admin-card">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: схема result_modifier.php">
+                <img src="assets/admin-code.png" alt="Демонстрационный макет: фрагмент result_modifier.php, который собирает теги и готовит данные для шаблона." width="1440" height="900" loading="lazy">
+                <span class="admin-card__zoom">Увеличить ↗</span>
+              </button>
+              <figcaption class="admin-card__caption">
+                <span class="admin-card__label">03 · result_modifier.php</span>
+                <h4 class="admin-card__title">Шаблон получает готовые данные</h4>
+                <p class="admin-card__text">Служебная логика собирает теги и значения свойств в массивы. В шаблоне остаётся только вывод — без вычислений и лишних условий.</p>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="admin-showcase__note">Это демонстрационные макеты интерфейса и кода, а не скриншоты клиентского портала. Данные вымышлены; в статической публичной версии PHP не выполняется.</p>
+        </div>
+
         <div class="case__grid">
           <div class="case__card">
             <h3 class="case__card-title">Новый шаблон для 1С-Битрикс</h3>
@@ -630,16 +678,32 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <img class="site-footer__logo" src="assets/logo.svg" alt="Логотип лаборатории «Проба»">
-      <p class="site-footer__disclaimer">Учебный кейс для портфолио. «Проба» — вымышленный бренд, созданный для оформления учебного проекта. Тексты, цены и цифры демонстрационные. Страница не является публичной офертой.</p>
+      <p class="site-footer__disclaimer">Демонстрация подхода к реальным задачам для портфолио. «Проба» — вымышленный бренд, созданный для этой публичной демонстрации. Тексты, цены и цифры демонстрационные. Страница не является публичной офертой.</p>
       <div class="site-footer__links">
         <a class="site-footer__link" href="../../index.html">В портфолио</a>
         <a class="site-footer__link" href="https://github.com/florexx-gif/florexx-gif.github.io/tree/main/demo/case-service" target="_blank" rel="noopener">Исходники на GitHub</a>
       </div>
-      <p class="site-footer__copy">© 2026 Ксения · учебный кейс для портфолио</p>
+      <p class="site-footer__copy">© 2026 Ксения · демонстрация подхода к реальным задачам</p>
     </div>
   </footer>
 
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__box">
+      <div class="lightbox__bar">
+        <div>
+          <span class="lightbox__eyebrow">демонстрационный макет</span>
+          <h2 class="lightbox__title" id="lightbox-title"></h2>
+        </div>
+        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Закрыть увеличенный макет">×</button>
+      </div>
+      <div class="lightbox__scroll">
+        <img class="lightbox__image" id="lightbox-image" alt="">
+      </div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+  </dialog>
+
   <script src="vendor/jquery-3.7.1.min.js" defer></script>
-  <script src="script.js?v=final3" defer></script>
+  <script src="script.js?v=review4" defer></script>
 </body>
 </html>

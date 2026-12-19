@@ -267,5 +267,59 @@
         $service.removeClass('is-highlighted');
       }, 1600);
     });
+
+    var $lightbox = $('#lightbox');
+    var lightboxEl = $lightbox[0];
+
+    function closeLightbox() {
+      if (!lightboxEl) {
+        return;
+      }
+
+      if (typeof lightboxEl.close === 'function') {
+        lightboxEl.close();
+      } else {
+        $lightbox.removeAttr('open');
+        $('body').removeClass('lightbox-open');
+      }
+    }
+
+    if (lightboxEl) {
+      $('.admin-card__open').on('click', function () {
+        var $trigger = $(this);
+        var $card = $trigger.closest('.admin-card');
+        var $image = $card.find('img').first();
+        var title = $.trim($card.find('.admin-card__title').text());
+        var text = $.trim($card.find('.admin-card__text').text());
+
+        $('#lightbox-image').attr({
+          src: $image.attr('src') || '',
+          alt: $image.attr('alt') || ''
+        });
+        $('#lightbox-title').text(title);
+        $('#lightbox-caption').text(text + ' Демонстрационный макет: данные вымышлены, это не скриншот клиентского портала.');
+        $('body').addClass('lightbox-open');
+
+        if (typeof lightboxEl.showModal === 'function') {
+          lightboxEl.showModal();
+        } else {
+          $lightbox.attr('open', 'open');
+        }
+      });
+
+      $lightbox.on('click', '[data-lightbox-close]', function () {
+        closeLightbox();
+      });
+
+      $lightbox.on('click', function (event) {
+        if (event.target === lightboxEl) {
+          closeLightbox();
+        }
+      });
+
+      lightboxEl.addEventListener('close', function () {
+        document.body.classList.remove('lightbox-open');
+      });
+    }
   });
 }(jQuery));
