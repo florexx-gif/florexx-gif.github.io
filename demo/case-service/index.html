@@ -613,7 +613,7 @@
               <figcaption class="admin-card__caption">
                 <span class="admin-card__label">01 · свойства инфоблока</span>
                 <h4 class="admin-card__title">Свойства инфоблока «Услуги»</h4>
-                <p class="admin-card__text">«Показывать блок „Виды“», «Метки услуги», «Лид под заголовком» — названия и коды свойств, по которым контент-менеджер настраивает вывод. Все значения на скриншоте вымышлены для «Пробы».</p>
+                <p class="admin-card__text">Свойства инфоблока «Услуги»: названия и коды, по которым контент-менеджер управляет выводом. Значения вымышлены для «Пробы».</p>
               </figcaption>
             </figure>
 
@@ -625,11 +625,11 @@
               <figcaption class="admin-card__caption">
                 <span class="admin-card__label">02 · карточка элемента</span>
                 <h4 class="admin-card__title">Карточка элемента: без правки кода</h4>
-                <p class="admin-card__text">Тот же принцип в форме элемента: «Показывать блок „Виды“», метки, лид и заголовок заполняются в админке. На скриншоте — вымышленные данные «Пробы», а не рабочий проект.</p>
+                <p class="admin-card__text">Карточка элемента «Анализ воды»: поля заполняются в админке, код не меняется. Данные вымышлены.</p>
               </figcaption>
             </figure>
           </div>
-          <p class="admin-showcase__note">Скриншоты — учебные макеты на основе типовой админки 1С-Битрикс; названия, коды и значения вымышлены для «Пробы». Это не скриншоты моих проектов; публичная страница статическая.</p>
+          <p class="admin-showcase__note">Учебные макеты на основе типовой админки 1С-Битрикс. Названия, коды и значения вымышлены для «Пробы».</p>
 
           <div class="code-explain">
             <div class="code-explain__copy">
@@ -654,6 +654,10 @@ foreach ($arResult['ITEMS'] as $item) {
     ];
 }
 
+// Готовим данные для template.php:
+// контент-менеджер заполняет свойства в админке,
+// result_modifier собирает их в удобный массив,
+// template.php только выводит готовое.
 $arResult['PREPARED'] = $prepared;</code></pre>
           </div>
         </div>
@@ -665,7 +669,7 @@ $arResult['PREPARED'] = $prepared;</code></pre>
           </div>
           <div class="case__card">
             <h3 class="case__card-title">result_modifier.php: подготовка данных</h3>
-            <p class="case__card-text"><code>result_modifier.php</code> срабатывает до вывода и готовит данные для <code>template.php</code>: иконки и подписи тегов, главную картинку, значения множественных свойств и их описания. В итоговый HTML попадают уже подготовленные значения.</p>
+            <p class="case__card-text">Шаблон не обращается к сырым свойствам инфоблока напрямую. Вся подготовка — в <code>result_modifier.php</code>, а <code>template.php</code> получает чистый массив <code>$arResult['PREPARED']</code>.</p>
           </div>
           <div class="case__card">
             <h3 class="case__card-title">Адаптив</h3>
