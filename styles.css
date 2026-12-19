@@ -1617,3 +1617,9 @@ h2 {
   }
 
 }
+
+@media (max-width: 360px) {
+  .stats-row b {
+    font-size: 1.7rem;
+  }
+}

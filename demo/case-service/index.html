@@ -601,7 +601,7 @@
           <div class="admin-showcase__head">
             <span class="admin-showcase__eyebrow">типовая админка 1С-Битрикс</span>
             <h3 class="admin-showcase__title" id="admin-title">Как контент живёт в админке</h3>
-            <p class="admin-showcase__lead">Свойства инфоблока, карточка элемента и подготовка данных для шаблона. Это демонстрационные макеты интерфейса и кода: названия, значения и данные вымышлены, публичная версия — статическая.</p>
+            <p class="admin-showcase__lead">Свойства инфоблока, карточка элемента и <code>result_modifier.php</code> — служебный код, который готовит данные для шаблона. Это демонстрационные макеты интерфейса и кода: названия, значения и данные вымышлены, публичная версия — статическая.</p>
           </div>
 
           <div class="admin-gallery" aria-labelledby="admin-title">
@@ -630,14 +630,14 @@
             </figure>
 
             <figure class="admin-card">
-              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: подготовка данных для шаблона">
-                <img src="assets/admin-code.png" alt="Демонстрационный макет: фрагмент кода, который собирает теги и готовит данные для шаблона." width="1440" height="900" loading="lazy">
+              <button class="admin-card__open" type="button" data-lightbox aria-label="Открыть крупнее: result_modifier.php — подготовка данных для шаблона">
+                <img src="assets/admin-code.png" alt="Демонстрационный макет: фрагмент result_modifier.php, который собирает теги и готовит данные для шаблона." width="1440" height="900" loading="lazy">
                 <span class="admin-card__zoom">Увеличить ↗</span>
               </button>
               <figcaption class="admin-card__caption">
-                <span class="admin-card__label">03 · подготовка данных</span>
+                <span class="admin-card__label">03 · result_modifier.php</span>
                 <h4 class="admin-card__title">Шаблон получает готовые данные</h4>
-                <p class="admin-card__text">Служебная логика собирает теги и значения свойств в массивы. В шаблоне остаётся только вывод — без вычислений и лишних условий.</p>
+                <p class="admin-card__text"><code>result_modifier.php</code> собирает теги и значения свойств в массивы. В <code>template.php</code> остаётся только вывод — без вычислений и лишних условий.</p>
               </figcaption>
             </figure>
           </div>
@@ -650,8 +650,8 @@
             <p class="case__card-text">Страница собирается на штатных компонентах 1С-Битрикс. Заголовки, таблицы, карточки и подписи редактируются через свойства инфоблока — контент-менеджеру не нужно трогать код.</p>
           </div>
           <div class="case__card">
-            <h3 class="case__card-title">Подготовка данных для шаблона</h3>
-            <p class="case__card-text">В служебной логике шаблона готовятся данные для вывода: иконки и подписи тегов, главная картинка, значения множественных свойств и их описания. В итоговый HTML попадают уже подготовленные значения.</p>
+            <h3 class="case__card-title">result_modifier.php: подготовка данных</h3>
+            <p class="case__card-text"><code>result_modifier.php</code> срабатывает до вывода и готовит данные для <code>template.php</code>: иконки и подписи тегов, главную картинку, значения множественных свойств и их описания. В итоговый HTML попадают уже подготовленные значения.</p>
           </div>
           <div class="case__card">
             <h3 class="case__card-title">Адаптив</h3>
