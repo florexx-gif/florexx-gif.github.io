@@ -234,7 +234,7 @@
     { id: 'about',      m: 'badge',      side: 'about', y: .46, s: 60 },
     { id: 'stats',      m: 'chart',      side: 'l',    y: .52, s: 62 },
     { id: 'skills',     m: 'uikit',      side: 'r',    y: .48, s: 66 },
-    { id: 'experience', m: 'briefcase',  side: 'r',    y: .50, s: 58 },
+    { id: 'experience', m: 'briefcase',  side: 'r',    y: .50, s: 66 },
     { id: 'examples',   m: 'calculator', side: 'r',    y: .50, s: 58 },
     { id: 'project',    m: 'window',     side: 'pr',   y: .54, s: 90, drag: true },
     { id: 'contact',    m: 'envelope',   side: 'l',    y: .30, s: 66 }
@@ -299,7 +299,7 @@
       y = state.heroY - scrollY;
     } else {
       const r = document.getElementById(f.id).getBoundingClientRect();
-      y = clamp(r.top + r.height * f.y, 120, innerHeight - 120);
+      y = clamp(r.top + r.height * f.y, 120, Math.min(innerHeight - 180, innerHeight * .64));
     }
     return { x: figX(f.side), y, s: f.s };
   }
