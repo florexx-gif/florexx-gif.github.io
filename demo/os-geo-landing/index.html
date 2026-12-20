@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ОСЬ — демонстрационный концепт адаптивного лендинга для вымышленной компании по инженерным изысканиям. Дизайн и разработка для портфолио.">
+  <link rel="canonical" href="https://florexx-gif.github.io/demo/os-geo-landing/">
+  <meta name="theme-color" content="#00303b">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Ксения — портфолио">
+  <meta property="og:url" content="https://florexx-gif.github.io/demo/os-geo-landing/">
+  <meta property="og:title" content="ОСЬ — инженерные изыскания · демо-лендинг">
+  <meta property="og:description" content="Демонстрационный концепт адаптивного лендинга для вымышленной компании по инженерным изысканиям: HTML, CSS и JavaScript без библиотек.">
+  <meta property="og:image" content="https://florexx-gif.github.io/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Портфолио Ксении — фронтенд-разработчик и специалист по 1С-Битрикс">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>ОСЬ — инженерные изыскания · демо-лендинг</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="site-header">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <a class="logo logo--light" href="#top" aria-label="ОСЬ — на главную">
+          <img class="logo__mark" src="assets/favicon.svg" width="42" height="42" alt="">
+          <span class="logo__text">
+            <span class="logo__name">ОСЬ</span>
+            <span class="logo__tagline">инженерные изыскания</span>
+          </span>
+        </a>
+        <p class="topbar__tagline">Точные данные для проектов,<br>которым важно стоять на земле</p>
+        <div class="topbar__hours">
+          <small>Режим работы</small>
+          <strong>Пн–Пт · 9:00–19:00</strong>
+        </div>
+        <a class="topbar__phone" href="tel:+74950000000">
+          <small>Телефон · демо</small>
+          <strong>+7 (495) 000-00-00</strong>
+        </a>
+        <a class="topbar__mail" href="mailto:hello@os-geo.example">hello@os-geo.example</a>
+        <span class="topbar__badge">демо-концепт</span>
+        <a class="topbar__back" href="../../index.html#examples">← в портфолио</a>
+        <span class="topbar__demo"><a href="../../index.html#examples">← в портфолио</a> · демо-лендинг · всё вымышлено</span>
+      </div>
+    </div>
+
+    <div class="headerbar">
+      <div class="container headerbar__inner">
+        <a class="logo logo--bar" href="#top" aria-label="ОСЬ — на главную">
+          <img class="logo__mark" src="assets/favicon.svg" width="40" height="40" alt="">
+          <span class="logo__text">
+            <span class="logo__name">ОСЬ</span>
+            <span class="logo__tagline">инженерные изыскания</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#about">О компании</a>
+          <a href="#services">Услуги</a>
+          <a href="#process">Этапы</a>
+          <a href="#projects">Проекты</a>
+          <a href="#calc">Калькулятор</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="btn btn--outline btn--sm header__calc" href="#calc">Рассчитать стоимость</a>
+          <a class="btn btn--blue btn--sm header__cta" href="#lead">
+            Обсудить задачу
+            <span class="btn__arrow" aria-hidden="true">↗</span>
+          </a>
+          <button class="burger" id="burger" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-menu" aria-hidden="true" inert>
+    <div class="container mobile-nav__inner">
+      <span class="mobile-nav__eyebrow">Меню · демо-лендинг</span>
+      <nav class="mobile-nav__links" aria-label="Мобильная навигация">
+        <a href="#about"><span>01</span>О компании</a>
+        <a href="#services"><span>02</span>Услуги</a>
+        <a href="#process"><span>03</span>Этапы работы</a>
+        <a href="#projects"><span>04</span>Проекты</a>
+        <a href="#calc"><span>05</span>Калькулятор</a>
+        <a href="#faq"><span>06</span>Вопросы</a>
+        <a href="#contact"><span>07</span>Контакты</a>
+      </nav>
+      <div class="mobile-nav__footer">
+        <a class="btn btn--blue btn--block" href="#lead">
+          Обсудить задачу
+          <span class="btn__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mobile-nav__phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+        <p>Демо-концепт. Компания, проекты, цифры и контакты вымышлены.</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__media" data-reveal>
+          <div class="hero__frame">
+            <img class="hero__img" src="assets/images/photos/hero-field-survey.webp" width="1440" height="912" alt="Геодезист в тёмно-бирюзовой куртке делает записи в блокноте рядом с электронным тахеометром на жёлтом штативе на полевом участке" fetchpriority="high">
+            <div class="hero__pin">
+              <span class="hero__pin-dot" aria-hidden="true"></span>
+              <span>
+                <small>Полевая модель</small>
+                <strong>Участок 47-А</strong>
+              </span>
+            </div>
+            <div class="hero__metric">
+              <strong>±3 мм</strong>
+              <span>точность облака точек</span>
+            </div>
+          </div>
+          <div class="hero__seal" aria-hidden="true">
+            <span>ОСЬ</span>
+            <small>данные / смысл / решение</small>
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <span class="hero__kicker" data-reveal>
+            <i aria-hidden="true"></i>
+            Инженерные изыскания полного цикла
+          </span>
+          <h1 class="hero__title" id="hero-title" data-reveal data-reveal-delay="60">
+            Точка опоры<br>для смелых<br>проектов<span class="hero__dot">.</span>
+          </h1>
+          <p class="hero__lead" data-reveal data-reveal-delay="120">
+            Собираем точные данные о территории — <strong>рельеф, грунты, границы и существующие объекты</strong> — чтобы вы проектировали и строили без неприятных открытий.
+          </p>
+
+          <div class="hero__services" aria-label="Направления работ" data-reveal data-reveal-delay="170">
+            <a class="hero-service hero-service--primary service__link" href="#lead" data-service="geodesy">
+              <span>Геодезия и топосъёмка</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="geology">
+              <span>Геология и гидрогеология</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="laser">
+              <span>Лазерное сканирование</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="ecology">
+              <span>Экология и гидрология</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="cadastre">
+              <span>Кадастр и границы</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="executive">
+              <span>Исполнительная съёмка</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="bim">
+              <span>Обмеры и BIM</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="networks">
+              <span>Инженерные сети</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="monitoring">
+              <span>Геотехнический мониторинг</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="hero-service service__link" href="#lead" data-service="other">
+              <span>Помощь с ТЗ и концепцией</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero__actions" data-reveal data-reveal-delay="220">
+            <a class="btn btn--blue" href="#lead">
+              Обсудить проект
+              <span class="btn__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="hero__calc-link" href="#calc">Рассчитать стоимость <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__intro" data-reveal>
+          <div class="about__intro-logo" aria-hidden="true">
+            <img src="assets/favicon.svg" width="52" height="52" alt="">
+          </div>
+          <p><strong>ОСЬ</strong> — инженерная компания, которая превращает разрозненные данные о территории в понятную основу для проекта. Работаем с девелоперами, промышленниками и собственниками участков: от первой рекогносцировки до защиты отчёта.</p>
+          <span class="about__intro-tag">вымышленная компания · для портфолио</span>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__visual" data-reveal>
+            <img src="assets/images/hero-map.svg" width="680" height="760" alt="Тёмная карта участка с изолиниями рельефа, точками съёмки и координатной осью" loading="lazy">
+            <span class="about__visual-chip">Карта участка · слой рельефа</span>
+            <div class="about__visual-card">
+              <small>Под одной осью</small>
+              <strong>Рельеф, грунты, границы и объекты — в одной модели</strong>
+            </div>
+          </div>
+
+          <div class="about__content" data-reveal data-reveal-delay="90">
+            <span class="eyebrow">01 / О компании</span>
+            <h2 class="section-heading" id="about-title">С чем мы работаем</h2>
+            <p class="about__lead">Пять типов задач и заказчиков. Для каждого — свой состав изысканий, но общий принцип один: сначала понять территорию, потом принимать решения.</p>
+            <div class="about__rows">
+              <div class="about-row">
+                <h3>Застройщики и девелоперы</h3>
+                <p>Исходные данные для проекта, планировки и прохождения экспертизы — без сюрпризов на площадке.</p>
+              </div>
+              <div class="about-row">
+                <h3>Собственники участков</h3>
+                <p>Проверяем границы, ограничения и рельеф до сделки или начала строительства.</p>
+              </div>
+              <div class="about-row">
+                <h3>Промышленные площадки</h3>
+                <p>Обследуем действующие цеха и инженерные сети, не останавливая производство.</p>
+              </div>
+              <div class="about-row">
+                <h3>Архитекторы и проектировщики</h3>
+                <p>Отдаём понятную цифровую модель, чертежи и данные, с которыми удобно работать дальше.</p>
+              </div>
+              <div class="about-row">
+                <h3>Инвесторы</h3>
+                <p>Помогаем увидеть скрытые риски территории до входа в проект и оценить масштаб работ.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="split-head">
+          <div data-reveal>
+            <span class="eyebrow">02 / Направления</span>
+            <h2 class="section-heading" id="services-title">Что мы делаем</h2>
+          </div>
+          <div class="split-head__aside" data-reveal data-reveal-delay="80">
+            <p>Пять направлений, одна цель — собрать полную и достоверную картину территории для вашего проекта.</p>
+            <a class="text-link" href="#lead">Обсудить задачу <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="services__grid">
+          <div class="service service--geodesy" id="service-geodesy" data-reveal>
+            <div class="service__top">
+              <span class="service__num">01 / 05</span>
+              <span class="service__kind">Поле + камера</span>
+            </div>
+            <div class="service__content">
+              <h3 class="service__title">Геодезия<br>и топосъёмка</h3>
+              <p class="service__text">Паспорт территории, которому можно доверять: от рельефа до подземных коммуникаций.</p>
+              <div class="service__meta">
+                <span>Топоплан</span>
+                <span>Вынос осей</span>
+                <span>Исполнительная съёмка</span>
+              </div>
+              <a class="service__link" href="#lead" data-service="geodesy">
+                <span>Обсудить</span>
+                <span class="service__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <img class="service__art service__art--geodesy" src="assets/images/service-geodesy.svg" width="600" height="480" alt="" aria-hidden="true" loading="lazy">
+          </div>
+
+          <div class="service service--geology" id="service-geology" data-reveal data-reveal-delay="70">
+            <div class="service__top">
+              <span class="service__num">02 / 05</span>
+              <span class="service__kind">Грунты и вода</span>
+            </div>
+            <div class="service__content">
+              <h3 class="service__title">Геология<br>и гидрогеология</h3>
+              <p class="service__text">Что под слоем грунта? Скважины, лаборатория и понятный прогноз для фундамента.</p>
+              <div class="service__meta">
+                <span>Скважины</span>
+                <span>Грунты</span>
+                <span>Гидрология</span>
+              </div>
+              <a class="service__link" href="#lead" data-service="geology">
+                <span>Обсудить</span>
+                <span class="service__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <img class="service__art service__art--geology" src="assets/images/service-geology.svg" width="1200" height="270" alt="" aria-hidden="true" loading="lazy">
+          </div>
+
+          <div class="service service--laser" id="service-laser" data-reveal data-reveal-delay="110">
+            <div class="service__top">
+              <span class="service__num">03 / 05</span>
+              <span class="service__kind">3D-реальность</span>
+            </div>
+            <div class="service__content">
+              <h3 class="service__title">Лазерное сканирование</h3>
+              <p class="service__text">Точная цифровая копия объекта — даже если он работает и остановить его нельзя.</p>
+              <div class="service__meta">
+                <span>Облако точек</span>
+                <span>BIM-модель</span>
+              </div>
+              <a class="service__link" href="#lead" data-service="laser">
+                <span>Обсудить</span>
+                <span class="service__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <img class="service__art service__art--laser" src="assets/images/service-laser.svg" width="320" height="250" alt="" aria-hidden="true" loading="lazy">
+          </div>
+
+          <div class="service service--ecology" id="service-ecology" data-reveal data-reveal-delay="150">
+            <div class="service__top">
+              <span class="service__num">04 / 05</span>
+              <span class="service__kind">Природа и риски</span>
+            </div>
+            <div class="service__content">
+              <h3 class="service__title">Экология и гидрология</h3>
+              <p class="service__text">Оценка природных условий и рисков: от поверхностных вод до санитарных зон.</p>
+              <div class="service__meta">
+                <span>Водотоки</span>
+                <span>Зелёные зоны</span>
+              </div>
+              <a class="service__link" href="#lead" data-service="ecology">
+                <span>Обсудить</span>
+                <span class="service__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <img class="service__art service__art--ecology" src="assets/images/service-ecology.svg" width="280" height="240" alt="" aria-hidden="true" loading="lazy">
+          </div>
+
+          <div class="service service--cadastre" id="service-cadastre" data-reveal data-reveal-delay="190">
+            <div class="service__top">
+              <span class="service__num">05 / 05</span>
+              <span class="service__kind">Границы и право</span>
+            </div>
+            <div class="service__content">
+              <h3 class="service__title">Кадастр и границы</h3>
+              <p class="service__text">Сверяем юридические границы с фактическими — без сюрпризов на этапе стройки.</p>
+              <div class="service__meta">
+                <span>Межевание</span>
+                <span>Вынос границ</span>
+              </div>
+              <a class="service__link" href="#lead" data-service="cadastre">
+                <span>Обсудить</span>
+                <span class="service__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <img class="service__art service__art--cadastre" src="assets/images/service-cadastre.svg" width="300" height="230" alt="" aria-hidden="true" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="split-head">
+          <div data-reveal>
+            <span class="eyebrow">03 / Как мы работаем</span>
+            <h2 class="section-heading" id="process-title">Этапы работы</h2>
+          </div>
+          <div class="split-head__aside" data-reveal data-reveal-delay="80">
+            <p>От первого выезда — до точного решения. Четыре понятных этапа, на каждом из которых вы знаете, что происходит и что получите на выходе.</p>
+          </div>
+        </div>
+
+        <div class="process__layout" data-reveal data-reveal-delay="80">
+          <div class="steps" role="tablist" aria-label="Этапы работы" aria-orientation="vertical">
+            <button class="step-tab is-active" id="step-tab-1" type="button" role="tab" aria-selected="true" aria-controls="step-panel-1" tabindex="0">
+              <span class="step-tab__num">01</span>
+              <span class="step-tab__name">Слушаем задачу</span>
+              <span class="step-tab__state" aria-hidden="true">→</span>
+            </button>
+            <button class="step-tab" id="step-tab-2" type="button" role="tab" aria-selected="false" aria-controls="step-panel-2" tabindex="-1">
+              <span class="step-tab__num">02</span>
+              <span class="step-tab__name">Выезжаем на место</span>
+              <span class="step-tab__state" aria-hidden="true">→</span>
+            </button>
+            <button class="step-tab" id="step-tab-3" type="button" role="tab" aria-selected="false" aria-controls="step-panel-3" tabindex="-1">
+              <span class="step-tab__num">03</span>
+              <span class="step-tab__name">Собираем цифровую модель</span>
+              <span class="step-tab__state" aria-hidden="true">→</span>
+            </button>
+            <button class="step-tab" id="step-tab-4" type="button" role="tab" aria-selected="false" aria-controls="step-panel-4" tabindex="-1">
+              <span class="step-tab__num">04</span>
+              <span class="step-tab__name">Остаёмся рядом</span>
+              <span class="step-tab__state" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="process__stage">
+            <div class="step-panel" id="step-panel-1" role="tabpanel" aria-labelledby="step-tab-1" tabindex="0">
+              <div class="step-panel__top">
+                <span class="step-panel__index" aria-hidden="true">01</span>
+                <div class="step-panel__duration">
+                  <span>Срок этапа</span>
+                  <strong>1–2 дня</strong>
+                </div>
+              </div>
+              <h3 class="step-panel__title">Слушаем задачу</h3>
+              <p class="step-panel__text">Разбираем идею, ограничения и сроки. Фиксируем, какие данные действительно нужны проекту, — без лишних работ и красивых слов.</p>
+              <div class="step-panel__footer">
+                <div class="step-panel__result">
+                  <span class="result-mark" aria-hidden="true"></span>
+                  <div>
+                    <span>Что получите</span>
+                    <strong>Бриф и план работ</strong>
+                  </div>
+                </div>
+                <div class="step-panel__controls">
+                  <span class="step-panel__count" aria-hidden="true">01 / 04</span>
+                  <button class="round-btn step-prev" type="button" aria-label="Предыдущий этап">←</button>
+                  <button class="round-btn step-next" type="button" aria-label="Следующий этап">→</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-panel" id="step-panel-2" role="tabpanel" aria-labelledby="step-tab-2" tabindex="0" hidden>
+              <div class="step-panel__top">
+                <span class="step-panel__index" aria-hidden="true">02</span>
+                <div class="step-panel__duration">
+                  <span>Срок этапа</span>
+                  <strong>3–10 дней</strong>
+                </div>
+              </div>
+              <h3 class="step-panel__title">Выезжаем на место</h3>
+              <p class="step-panel__text">Геодезисты, геологи и инженеры работают в поле: снимают рельеф, бурят скважины, сканируют существующие объекты. Всё — по согласованному графику.</p>
+              <div class="step-panel__footer">
+                <div class="step-panel__result">
+                  <span class="result-mark" aria-hidden="true"></span>
+                  <div>
+                    <span>Что получите</span>
+                    <strong>Полевые материалы и измерения</strong>
+                  </div>
+                </div>
+                <div class="step-panel__controls">
+                  <span class="step-panel__count" aria-hidden="true">02 / 04</span>
+                  <button class="round-btn step-prev" type="button" aria-label="Предыдущий этап">←</button>
+                  <button class="round-btn step-next" type="button" aria-label="Следующий этап">→</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-panel" id="step-panel-3" role="tabpanel" aria-labelledby="step-tab-3" tabindex="0" hidden>
+              <div class="step-panel__top">
+                <span class="step-panel__index" aria-hidden="true">03</span>
+                <div class="step-panel__duration">
+                  <span>Срок этапа</span>
+                  <strong>2–5 дней</strong>
+                </div>
+              </div>
+              <h3 class="step-panel__title">Собираем цифровую модель</h3>
+              <p class="step-panel__text">Обрабатываем измерения, проверяем допуски и сводим данные в одну модель территории. Если что-то не сходится — перепроверяем до отчёта.</p>
+              <div class="step-panel__footer">
+                <div class="step-panel__result">
+                  <span class="result-mark" aria-hidden="true"></span>
+                  <div>
+                    <span>Что получите</span>
+                    <strong>Отчёт и цифровую модель</strong>
+                  </div>
+                </div>
+                <div class="step-panel__controls">
+                  <span class="step-panel__count" aria-hidden="true">03 / 04</span>
+                  <button class="round-btn step-prev" type="button" aria-label="Предыдущий этап">←</button>
+                  <button class="round-btn step-next" type="button" aria-label="Следующий этап">→</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-panel" id="step-panel-4" role="tabpanel" aria-labelledby="step-tab-4" tabindex="0" hidden>
+              <div class="step-panel__top">
+                <span class="step-panel__index" aria-hidden="true">04</span>
+                <div class="step-panel__duration">
+                  <span>Срок этапа</span>
+                  <strong>до финиша</strong>
+                </div>
+              </div>
+              <h3 class="step-panel__title">Остаёмся рядом</h3>
+              <p class="step-panel__text">Передаём материалы в удобном формате, отвечаем на вопросы проектировщиков и помогаем защитить результаты перед экспертизой.</p>
+              <div class="step-panel__footer">
+                <div class="step-panel__result">
+                  <span class="result-mark" aria-hidden="true"></span>
+                  <div>
+                    <span>Что получите</span>
+                    <strong>Сопровождение до защиты</strong>
+                  </div>
+                </div>
+                <div class="step-panel__controls">
+                  <span class="step-panel__count" aria-hidden="true">04 / 04</span>
+                  <button class="round-btn step-prev" type="button" aria-label="Предыдущий этап">←</button>
+                  <button class="round-btn step-next" type="button" aria-label="Следующий этап">→</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust" id="clients" aria-labelledby="trust-title">
+      <div class="container">
+        <div class="split-head">
+          <div data-reveal>
+            <span class="eyebrow">04 / Почему нам доверяют</span>
+            <h2 class="section-heading" id="trust-title">Надёжная опора<br>для ваших решений</h2>
+          </div>
+          <div class="split-head__aside" data-reveal data-reveal-delay="80">
+            <p>С нами работают те, кому важно строить надолго: девелоперы, промышленные предприятия, архитектурные бюро и собственники участков.</p>
+          </div>
+        </div>
+
+        <div class="trust__grid">
+          <div class="trust__stats" data-reveal>
+            <div class="trust-stat trust-stat--plain">
+              <strong>12</strong>
+              <span>лет полевого опыта*</span>
+            </div>
+            <div class="trust-stat trust-stat--aqua">
+              <strong>180+</strong>
+              <span>объектов в работе*</span>
+            </div>
+            <div class="trust-stat trust-stat--sky">
+              <strong>38</strong>
+              <span>регионов присутствия*</span>
+            </div>
+            <div class="trust-stat trust-stat--deep">
+              <strong>96%</strong>
+              <span>клиентов возвращаются*</span>
+            </div>
+          </div>
+
+          <div class="trust__clients" data-reveal data-reveal-delay="90">
+            <span class="trust__caption">С нами работают</span>
+            <div class="trust__logos">
+              <span class="partner partner--display"><strong>СЕВЕР</strong><small>девелопмент</small></span>
+              <span class="partner partner--serif"><strong>Форма</strong><small>архитектурное бюро</small></span>
+              <span class="partner partner--wide"><strong>ПОЛЕ</strong><small>ландшафт</small></span>
+              <span class="partner partner--display"><strong>ГРАНИТ</strong><small>производство</small></span>
+              <span class="partner partner--serif"><strong>Волна</strong><small>инженерия</small></span>
+              <span class="partner partner--caps"><strong>ТОЧКА</strong><small>интерьер</small></span>
+              <span class="partner partner--wide"><strong>МОСТ</strong><small>транспортные системы</small></span>
+              <span class="partner partner--caps"><strong>КУБ</strong><small>промышленные парки</small></span>
+            </div>
+            <p class="trust__note">* Компании, логотипы и показатели — вымышленные демонстрационные данные.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="projects__head">
+          <div data-reveal>
+            <span class="eyebrow">05 / Избранные проекты</span>
+            <h2 class="section-heading" id="projects-title">Наши проекты</h2>
+            <p class="projects__lead">Территория становится понятной. Несколько вымышленных историй о том, как данные превращаются в решения.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Фильтр проектов по отрасли" data-reveal data-reveal-delay="80">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>3</span></button>
+            <button class="filter" type="button" data-filter="logistics" aria-pressed="false">Логистика</button>
+            <button class="filter" type="button" data-filter="living" aria-pressed="false">Жильё</button>
+            <button class="filter" type="button" data-filter="industrial" aria-pressed="false">Производство</button>
+          </div>
+        </div>
+
+        <div class="projects__grid" id="projects-grid">
+          <div class="project" data-category="logistics" data-reveal>
+            <div class="project__media">
+              <img src="assets/images/photos/case-northern-terminal.webp" width="1200" height="760" alt="Вид с высоты на современный логистический хаб: длинный тёмный склад, белые грузовики у освещённых погрузочных доков и лес на горизонте" loading="lazy">
+              <span class="project__num">01</span>
+              <span class="project__cat">Логистика</span>
+              <span class="project__view" aria-hidden="true">
+                <span class="project__view-icon">↗</span>
+              </span>
+            </div>
+            <div class="project__info">
+              <div class="project__info-top">
+                <h3 class="project__title">Северный терминал</h3>
+                <span class="project__year">2026</span>
+              </div>
+              <p class="project__text">28 га бывшей промышленной земли. Полный комплекс изысканий для нового складского хаба.</p>
+              <div class="project__tags">
+                <span>28 га</span>
+                <span>Геология</span>
+                <span>Лазерное сканирование</span>
+              </div>
+            </div>
+            <button class="project__hit" type="button" data-project="terminal" aria-haspopup="dialog" aria-controls="case-dialog" aria-label="Открыть демо-кейс «Северный терминал»"></button>
+          </div>
+
+          <div class="project" data-category="living" data-reveal data-reveal-delay="70">
+            <div class="project__media">
+              <img src="assets/images/photos/case-river-valley.webp" width="1200" height="760" alt="Вид с высоты на небольшой город у извилистой реки: дома с красными и серыми крышами, зелёные дворы, леса и утренний туман над водой" loading="lazy">
+              <span class="project__num">02</span>
+              <span class="project__cat">Жильё</span>
+              <span class="project__view" aria-hidden="true">
+                <span class="project__view-icon">↗</span>
+              </span>
+            </div>
+            <div class="project__info">
+              <div class="project__info-top">
+                <h3 class="project__title">Речная долина</h3>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="project__text">Мастер-план малоэтажного района у воды: рельеф, гидрология и единая модель территории.</p>
+              <div class="project__tags">
+                <span>16,4 га</span>
+                <span>Гидрология</span>
+                <span>Топосъёмка</span>
+              </div>
+            </div>
+            <button class="project__hit" type="button" data-project="river" aria-haspopup="dialog" aria-controls="case-dialog" aria-label="Открыть демо-кейс «Речная долина»"></button>
+          </div>
+
+          <div class="project" data-category="industrial" data-reveal data-reveal-delay="140">
+            <div class="project__media">
+              <img src="assets/images/photos/case-granite.webp" width="1200" height="760" alt="Инженер в жёлтой каске работает с лазерным сканером на штативе в действующем цехе среди крупных металлических колец, станков и подвесных кранов" loading="lazy">
+              <span class="project__num">03</span>
+              <span class="project__cat">Производство</span>
+              <span class="project__view" aria-hidden="true">
+                <span class="project__view-icon">↗</span>
+              </span>
+            </div>
+            <div class="project__info">
+              <div class="project__info-top">
+                <h3 class="project__title">Гранит-2</h3>
+                <span class="project__year">2025</span>
+              </div>
+              <p class="project__text">Цифровой паспорт действующего цеха без остановки производства: облако точек и обмерные чертежи.</p>
+              <div class="project__tags">
+                <span>12 400 м²</span>
+                <span>BIM-модель</span>
+                <span>Обмеры</span>
+              </div>
+            </div>
+            <button class="project__hit" type="button" data-project="granite" aria-haspopup="dialog" aria-controls="case-dialog" aria-label="Открыть демо-кейс «Гранит-2»"></button>
+          </div>
+        </div>
+        <p class="sr-only" id="projects-status" role="status" aria-live="polite"></p>
+        <p class="projects__note" data-reveal>Все кейсы, названия и показатели — вымышленные демонстрационные истории.</p>
+      </div>
+    </section>
+
+    <section class="section calc" id="calc" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="calc__layout">
+          <div class="calc__intro" data-reveal>
+            <span class="eyebrow">06 / Быстрый расчёт</span>
+            <h2 class="section-heading calc__title" id="calc-title">Рассчитать<br>стоимость работ</h2>
+            <p class="calc__lead">Три параметра — и у вас уже есть ориентир по бюджету. Калькулятор демонстрационный: считает по условным ставкам, чтобы показать логику интерфейса.</p>
+            <div class="calc__points">
+              <div class="calc-point">
+                <span class="calc-point__num" aria-hidden="true">01</span>
+                <div>
+                  <strong>Мгновенный пересчёт</strong>
+                  <p>Меняете площадь или услугу — цифры обновляются сразу.</p>
+                </div>
+              </div>
+              <div class="calc-point">
+                <span class="calc-point__num" aria-hidden="true">02</span>
+                <div>
+                  <strong>Понятная структура</strong>
+                  <p>Видно, какая часть бюджета уходит на поле, обработку и отчёт.</p>
+                </div>
+              </div>
+            </div>
+            <div class="calc__stamp" aria-hidden="true">
+              <span>Демо-расчёт</span>
+              <strong>не оферта</strong>
+            </div>
+          </div>
+
+          <div class="calc-card" data-reveal data-reveal-delay="90">
+            <form class="calc-form" id="calc-form">
+              <fieldset class="calc-fieldset">
+                <legend><span class="calc-step">1</span>Что исследуем?</legend>
+                <div class="calc-options">
+                  <label class="calc-option">
+                    <input type="radio" name="calc-service" value="geodesy" checked>
+                    <span>
+                      <strong>Топосъёмка</strong>
+                      <small>рельеф и объекты</small>
+                    </span>
+                  </label>
+                  <label class="calc-option">
+                    <input type="radio" name="calc-service" value="geology">
+                    <span>
+                      <strong>Геология</strong>
+                      <small>грунты и вода</small>
+                    </span>
+                  </label>
+                  <label class="calc-option">
+                    <input type="radio" name="calc-service" value="laser">
+                    <span>
+                      <strong>Сканирование</strong>
+                      <small>3D-модель объекта</small>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="calc-field">
+                <div class="calc-field__head">
+                  <label for="calc-area"><span class="calc-step">2</span>Площадь участка</label>
+                  <output id="calc-area-output" for="calc-area">12 га</output>
+                </div>
+                <input class="calc-range" type="range" id="calc-area" name="area" min="1" max="100" step="1" value="12">
+                <div class="calc-range__scale" aria-hidden="true">
+                  <span>1 га</span>
+                  <span>100 га</span>
+                </div>
+              </div>
+
+              <label class="calc-switch">
+                <input type="checkbox" id="calc-urgent" name="urgent">
+                <span class="calc-switch__control" aria-hidden="true"></span>
+                <span class="calc-switch__text">
+                  <strong>Нужен срочный выезд</strong>
+                  <small>Старт в ближайшие 10 дней — ориентир +18%</small>
+                </span>
+              </label>
+
+              <div class="calc-result">
+                <div class="calc-result__top">
+                  <div>
+                    <span class="calc-result__label">Ориентир по бюджету</span>
+                    <output class="calc-result__total" id="calc-total" for="calc-area calc-service calc-urgent" aria-live="polite">≈ 150 000 ₽</output>
+                  </div>
+                  <span class="calc-result__hint">условный демо-расчёт</span>
+                </div>
+                <dl class="calc-breakdown" aria-label="Из чего складывается ориентир">
+                  <div>
+                    <dt>Полевые работы</dt>
+                    <dd id="calc-part-field">69 000 ₽</dd>
+                  </div>
+                  <div>
+                    <dt>Обработка</dt>
+                    <dd id="calc-part-processing">54 000 ₽</dd>
+                  </div>
+                  <div>
+                    <dt>Отчёт и передача</dt>
+                    <dd id="calc-part-report">27 000 ₽</dd>
+                  </div>
+                </dl>
+                <button class="btn btn--blue btn--block calc-submit" type="submit">
+                  Подставить расчёт в заявку
+                  <span class="btn__arrow" aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__layout">
+        <div class="faq__aside" data-reveal>
+          <span class="eyebrow">07 / Вопросы и ответы</span>
+          <h2 class="section-heading" id="faq-title">Появились вопросы?</h2>
+          <p class="faq__lead">Собрали то, что чаще всего важно знать до первого созвона. Если вашего вопроса здесь нет — просто напишите.</p>
+          <div class="faq__help">
+            <span class="faq__help-icon" aria-hidden="true">?</span>
+            <div>
+              <span>Остались вопросы?</span>
+              <a href="mailto:hello@os-geo.example">hello@os-geo.example <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <p class="faq__demo-note">Ответы носят демонстрационный характер.</p>
+        </div>
+
+        <div class="faq__list" data-reveal data-reveal-delay="90">
+          <details class="faq-item" name="faq" open>
+            <summary class="faq-item__question">
+              <span class="faq-item__num">01</span>
+              <span>С какими объектами вы работаете?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <div>
+                <p>С участками под жильё, логистику, производство и общественные пространства. Берём как свободные территории, так и действующие объекты, которые нельзя останавливать.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__question">
+              <span class="faq-item__num">02</span>
+              <span>Что входит в результат?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <div>
+                <p>Технический отчёт, цифровая модель территории, чертежи и исходные данные в согласованном формате. Точный состав фиксируем в договоре — без сюрпризов в конце.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__question">
+              <span class="faq-item__num">03</span>
+              <span>Можно ли провести изыскания без остановки производства?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <div>
+                <p>Да. Для действующих цехов используем лазерное сканирование и согласуем график с вашей службой эксплуатации, чтобы не мешать рабочим процессам.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__question">
+              <span class="faq-item__num">04</span>
+              <span>Сколько времени занимает работа?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <div>
+                <p>Небольшой участок — от 7 рабочих дней. Срок зависит от площади, сезона и состава работ; точный график называем после брифа.</p>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__question">
+              <span class="faq-item__num">05</span>
+              <span>Работаете по NDA?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <div>
+                <p>Да. Не публикуем материалы без письменного согласия и передаём данные только согласованному кругу лиц. Этот сайт — как раз пример: реальный клиентский проект остался за кадром.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certificates" id="documents" aria-labelledby="documents-title">
+      <div class="container">
+        <div class="certificates__head">
+          <div data-reveal>
+            <span class="eyebrow">08 / Документы</span>
+            <h2 class="section-heading" id="documents-title">Сертификаты и лицензии</h2>
+          </div>
+          <div class="certificates__aside" data-reveal data-reveal-delay="80">
+            <p>Оригинальные макеты документов для портфолио. Показывают, как может выглядеть раздел с лицензиями, не раскрывая реальных сканов.</p>
+            <div class="certificates__controls">
+              <button class="round-btn round-btn--light" id="cert-prev" type="button" aria-label="Предыдущий документ">←</button>
+              <button class="round-btn round-btn--light" id="cert-next" type="button" aria-label="Следующий документ">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="certificates__viewport" id="certificates-track" tabindex="0" aria-label="Лента демонстрационных документов">
+          <div class="cert-doc cert-doc--sky">
+            <div class="cert-doc__paper">
+              <div class="cert-doc__top"><span class="cert-doc__brand">ОСЬ</span><span class="cert-doc__demo">демо-документ</span></div>
+              <span class="cert-doc__kind">Свидетельство</span>
+              <h3 class="cert-doc__title">Членство в СРО<br>«Инженерные изыскания»*</h3>
+              <p class="cert-doc__copy">Настоящий макет подтверждает работу дизайнера, а не членство в реальном партнёрстве. Организация и номер вымышлены.</p>
+              <p class="cert-doc__number">№ 000-ДЕМО / 2026</p>
+              <div class="cert-doc__bottom">
+                <span class="cert-doc__sign">подпись<br><b>генеральный директор</b></span>
+                <span class="cert-doc__stamp" aria-hidden="true">ДЕМО<br>ОСЬ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-doc cert-doc--paper">
+            <div class="cert-doc__paper">
+              <div class="cert-doc__top"><span class="cert-doc__brand">ОСЬ</span><span class="cert-doc__demo">демо-документ</span></div>
+              <span class="cert-doc__kind">Лицензия</span>
+              <h3 class="cert-doc__title">Геодезические<br>и картографические работы*</h3>
+              <p class="cert-doc__copy">Демонстрационный макет. Не является разрешительным документом и не подтверждает реальную деятельность.</p>
+              <p class="cert-doc__number">№ 001-ДЕМО</p>
+              <div class="cert-doc__bottom">
+                <span class="cert-doc__sign">подпись<br><b>руководитель проектов</b></span>
+                <span class="cert-doc__stamp" aria-hidden="true">ДЕМО<br>МАКЕТ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-doc cert-doc--mint">
+            <div class="cert-doc__paper">
+              <div class="cert-doc__top"><span class="cert-doc__brand">ОСЬ</span><span class="cert-doc__demo">демо-документ</span></div>
+              <span class="cert-doc__kind">Аттестация</span>
+              <h3 class="cert-doc__title">Лаборатория<br>грунтов и воды*</h3>
+              <p class="cert-doc__copy">Учебный образец для портфолио: вымышленное подразделение, условные методики и поверки не проводились.</p>
+              <p class="cert-doc__number">№ 002-ДЕМО</p>
+              <div class="cert-doc__bottom">
+                <span class="cert-doc__sign">подпись<br><b>главный геолог</b></span>
+                <span class="cert-doc__stamp" aria-hidden="true">ДЕМО<br>ОСЬ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-doc cert-doc--deep">
+            <div class="cert-doc__paper">
+              <div class="cert-doc__top"><span class="cert-doc__brand">ОСЬ</span><span class="cert-doc__demo">демо-документ</span></div>
+              <span class="cert-doc__kind">Страховой полис</span>
+              <h3 class="cert-doc__title">Ответственность<br>изыскателя*</h3>
+              <p class="cert-doc__copy">Условная страховка вымышленной компании. Сумма, срок и страховщик — пример оформления раздела.</p>
+              <p class="cert-doc__number">№ 003-ДЕМО</p>
+              <div class="cert-doc__bottom">
+                <span class="cert-doc__sign">подпись<br><b>финансовый директор</b></span>
+                <span class="cert-doc__stamp" aria-hidden="true">ДЕМО<br>МАКЕТ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-doc cert-doc--ice">
+            <div class="cert-doc__paper">
+              <div class="cert-doc__top"><span class="cert-doc__brand">ОСЬ</span><span class="cert-doc__demo">демо-документ</span></div>
+              <span class="cert-doc__kind">Поверка</span>
+              <h3 class="cert-doc__title">Свидетельство о поверке<br>оборудования*</h3>
+              <p class="cert-doc__copy">Учебный макет для портфолио: приборы, номера и результаты поверки вымышлены.</p>
+              <p class="cert-doc__number">№ 004-ДЕМО</p>
+              <div class="cert-doc__bottom">
+                <span class="cert-doc__sign">подпись<br><b>инженер-геодезист</b></span>
+                <span class="cert-doc__stamp" aria-hidden="true">ДЕМО<br>МАКЕТ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="certificates__note" data-reveal>* Документы — демонстрационные макеты вымышленной компании. Юридической силы не имеют. Реальные лицензии клиента не используются из-за NDA.</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__head" data-reveal>
+          <span class="eyebrow">09 / Контакты</span>
+          <h2 class="section-heading" id="contact-title">Как нас найти</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info" data-reveal>
+            <div class="office-card">
+              <span class="office-card__label">Офис · по записи</span>
+              <h3>Москва, ул. Проектная, 1*</h3>
+              <p>Встречи в офисе и выезды на объекты — по предварительной договорённости. Работаем с проектами по всей России.</p>
+              <dl class="office-details">
+                <div>
+                  <dt>Режим работы</dt>
+                  <dd>Пн–Пт · 9:00–19:00</dd>
+                </div>
+                <div>
+                  <dt>Телефон</dt>
+                  <dd><a href="tel:+74950000000">+7 (495) 000-00-00</a></dd>
+                </div>
+                <div>
+                  <dt>Почта</dt>
+                  <dd><a href="mailto:hello@os-geo.example">hello@os-geo.example</a></dd>
+                </div>
+              </dl>
+              <div class="office-chips">
+                <span>Москва и область</span>
+                <span>38 регионов*</span>
+                <span>Выезд по России</span>
+              </div>
+              <a class="btn btn--blue" href="#lead">Обсудить задачу <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            </div>
+            <p class="contact__demo">* Адрес, телефон, домен и география — вымышленные. Домен .example создан для примеров.</p>
+          </div>
+
+          <div class="contact__map" data-reveal data-reveal-delay="90">
+            <img src="assets/images/office-map.svg" width="1200" height="760" alt="Стилизованная карта проезда к вымышленному офису ОСЬ с рекой, парками, улицами и меткой на улице Проектной" loading="lazy">
+            <span class="contact__map-label">Демо-карта · маршрут и офис вымышлены</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lead" id="lead" aria-labelledby="lead-title">
+      <div class="container lead__layout">
+        <div class="lead__intro" data-reveal>
+          <span class="eyebrow">10 / Начнём разговор</span>
+          <h2 class="section-heading" id="lead-title">Получить бесплатную<br>консультацию</h2>
+          <p class="lead__lead">Есть участок и идея? Давайте проверим, что под ней. Расскажите пару слов о задаче — вернёмся с уточняющими вопросами и предложим следующий шаг, без обязательств и воды.</p>
+          <div class="lead__points">
+            <div class="lead-point">
+              <span class="lead-point__num" aria-hidden="true">01</span>
+              <p><strong>Отвечаем в течение рабочего дня*</strong><span>Уточним задачу и подскажем, с каких данных начать.</span></p>
+            </div>
+            <div class="lead-point">
+              <span class="lead-point__num" aria-hidden="true">02</span>
+              <p><strong>Без навязчивых звонков</strong><span>Сначала — понятный следующий шаг, потом — решение.</span></p>
+            </div>
+          </div>
+          <div class="lead__contacts">
+            <a href="mailto:hello@os-geo.example">hello@os-geo.example</a>
+            <span aria-hidden="true">·</span>
+            <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+          </div>
+          <p class="lead__note">* Время ответа и контакты условные — это демо-интерфейс. Заявка не отправляется на сервер и остаётся в браузере.</p>
+        </div>
+
+        <div class="lead-form" data-reveal data-reveal-delay="90">
+          <div class="lead-form__head">
+            <div>
+              <span class="lead-form__eyebrow">Начнём разговор</span>
+              <h3>Расскажите о задаче</h3>
+            </div>
+            <span class="lead-form__badge">Демо-форма</span>
+          </div>
+
+          <form id="lead-form">
+            <p class="form__context" id="form-context" role="status" hidden></p>
+            <div class="form__row">
+              <div class="form-field">
+                <label for="lead-name">Как вас зовут <span aria-hidden="true">*</span></label>
+                <input id="lead-name" name="name" type="text" autocomplete="name" placeholder="Например, Анна" required minlength="2" maxlength="60">
+              </div>
+              <div class="form-field">
+                <label for="lead-contact">Email или телефон <span aria-hidden="true">*</span></label>
+                <input id="lead-contact" name="contact" type="text" autocomplete="email" placeholder="name@example.ru" required minlength="5" maxlength="80">
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="lead-task">Какая задача? <span aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="lead-task" name="task" required>
+                  <option value="" selected disabled>Выберите направление</option>
+                  <option value="geodesy">Геодезия и топосъёмка</option>
+                  <option value="geology">Геология и гидрогеология</option>
+                  <option value="laser">Лазерное сканирование</option>
+                  <option value="ecology">Экология и гидрология</option>
+                  <option value="cadastre">Кадастр и границы</option>
+                  <option value="executive">Исполнительная съёмка</option>
+                  <option value="bim">Обмеры и BIM</option>
+                  <option value="networks">Инженерные сети</option>
+                  <option value="monitoring">Геотехнический мониторинг</option>
+                  <option value="complex">Комплексные изыскания</option>
+                  <option value="other">Другое / нужна помощь с ТЗ</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="lead-message">Пара слов о проекте <span class="form-field__optional">— необязательно</span></label>
+              <textarea id="lead-message" name="message" rows="4" maxlength="900" placeholder="Например: участок 15 га под склад, есть ГПЗУ, нужна геология и топосъёмка."></textarea>
+            </div>
+            <label class="form-check">
+              <input id="lead-consent" name="consent" type="checkbox" required>
+              <span class="form-check__box" aria-hidden="true"></span>
+              <span>Соглашаюсь на обработку данных для ответа. Это демо-форма: данные никуда не отправляются.</span>
+            </label>
+            <button class="btn btn--blue btn--block" type="submit">
+              Отправить заявку
+              <span class="btn__arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="form__foot">* Обязательные поля. Нажимая кнопку, вы проверяете работу демо-интерфейса — запрос не покидает браузер.</p>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" tabindex="-1" hidden>
+            <span class="form-success__icon" aria-hidden="true">✓</span>
+            <span class="lead-form__eyebrow">Демо-сценарий завершён</span>
+            <h3>Принято! Заявка никуда не улетела ;)</h3>
+            <p id="form-success-text"></p>
+            <p class="form-success__small">Так выглядит успешное состояние формы. В реальном проекте здесь был бы запрос к бэкенду или CRM.</p>
+            <button class="btn btn--outline" id="form-reset" type="button">
+              Отправить ещё одну
+              <span aria-hidden="true">↻</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="#top" aria-label="ОСЬ — наверх">
+            <img class="logo__mark" src="assets/favicon.svg" width="42" height="42" alt="">
+            <span class="logo__text">
+              <span class="logo__name">ОСЬ</span>
+              <span class="logo__tagline">инженерные изыскания</span>
+            </span>
+          </a>
+          <p>Инженерные изыскания для проектов, которым важно стоять на твёрдой земле. Этот сайт — демонстрационный концепт для портфолио.</p>
+          <span class="footer__tag">Демо-концепт · Frontend-портфолио</span>
+        </div>
+        <div class="footer__col">
+          <span class="footer__title">Разделы</span>
+          <a href="#about">О компании</a>
+          <a href="#services">Услуги</a>
+          <a href="#process">Этапы работы</a>
+          <a href="#projects">Проекты</a>
+          <a href="#calc">Калькулятор</a>
+          <a href="#faq">Вопросы</a>
+          <a href="../../index.html#examples">← в портфолио</a>
+        </div>
+        <div class="footer__col">
+          <span class="footer__title">Направления</span>
+          <a href="#service-geodesy">Геодезия</a>
+          <a href="#service-geology">Геология</a>
+          <a href="#service-laser">Сканирование</a>
+          <a href="#service-ecology">Экология</a>
+          <a href="#service-cadastre">Кадастр</a>
+        </div>
+        <div class="footer__col footer__col--contact">
+          <span class="footer__title">Связь</span>
+          <a class="footer__phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+          <a class="footer__mail" href="mailto:hello@os-geo.example">hello@os-geo.example</a>
+          <span>Пн–Пт · 9:00–19:00</span>
+          <span>Москва · выезжаем по России</span>
+          <a class="footer__cta" href="#lead">Обсудить задачу <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 ОСЬ. Учебный концепт-проект для портфолио. Компания, команда, проекты, показатели, цены, документы и контакты вымышлены; домены .example зарезервированы и не являются реальными адресами. Реальный клиентский проект не раскрывается из-за NDA. Все совпадения случайны.</p>
+        <a class="footer__up" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <span class="footer__word" aria-hidden="true">ОСЬ</span>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Вернуться наверх" hidden>↑</button>
+
+  <dialog class="case-dialog" id="case-dialog">
+    <button class="case-dialog__close" id="case-dialog-close" type="button" aria-label="Закрыть кейс">×</button>
+    <div class="case-dialog__scroll" id="case-dialog-content"></div>
+  </dialog>
+</body>
+</html>

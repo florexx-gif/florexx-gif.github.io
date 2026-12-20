@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Карта проезда к демонстрационному офису ОСЬ</title>
+  <desc id="desc">Стилизованная городская карта с рекой, парками, кварталами и меткой офиса ОСЬ на улице Проектной. Все названия вымышлены.</desc>
+  <defs>
+    <pattern id="microgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4ee"/>
+      <stop offset="1" stop-color="#e8f1f3"/>
+    </linearGradient>
+    <filter id="pinShadow" x="-60%" y="-60%" width="220%" height="240%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#00303b" flood-opacity=".26"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#113b47" flood-opacity=".13"/>
+    </filter>
+    <g id="tree">
+      <circle r="9" fill="#a9d4b7"/>
+      <circle cx="-5" cy="3" r="6" fill="#b9dcc2"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#ground)"/>
+
+  <!-- parks -->
+  <path d="M0 492 C95 453 173 468 228 520 C283 574 256 650 278 718 C293 746 283 760 252 760H0Z" fill="#d4ebd9"/>
+  <path d="M736 0 C750 63 816 91 846 144 C878 205 855 262 893 308 C940 362 1036 358 1091 423 C1143 483 1138 567 1200 612 V0Z" fill="#d3eadd"/>
+  <path d="M22 608 C68 553 138 558 173 601 C208 645 176 711 126 746 C92 760 60 741 45 709Z" fill="#bfe1d7"/>
+  <path d="M935 67 C983 50 1042 71 1060 117 C1075 157 1045 204 1003 216 C961 228 920 199 912 156 C905 122 908 83 935 67Z" fill="#dff1df"/>
+  <path d="M1014 495 C1056 470 1114 474 1134 522 C1156 571 1119 614 1071 622 C1030 628 990 594 990 552 C990 529 999 507 1014 495Z" fill="#dff1df"/>
+
+  <!-- river -->
+  <path d="M1200 182 C1111 197 1088 224 1021 239 C938 257 893 286 835 295 C769 304 713 288 640 302 C547 320 531 381 468 426 C408 468 365 489 291 496 C244 501 222 488 191 489" fill="none" stroke="#aad9e9" stroke-width="58" stroke-linecap="round"/>
+  <path d="M1200 182 C1111 197 1088 224 1021 239 C938 257 893 286 835 295 C769 304 713 288 640 302 C547 320 531 381 468 426 C408 468 365 489 291 496 C244 501 222 488 191 489" fill="none" stroke="#c9e9f4" stroke-width="44" stroke-linecap="round"/>
+  <path d="M1200 182 C1111 197 1088 224 1021 239 C938 257 893 286 835 295 C769 304 713 288 640 302 C547 320 531 381 468 426 C408 468 365 489 291 496 C244 501 222 488 191 489" fill="none" stroke="#e9f7fb" stroke-width="1.5" stroke-dasharray="3 16" stroke-linecap="round" opacity=".8"/>
+
+  <!-- secondary streets -->
+  <g fill="none" stroke="#d7e1dc" stroke-width="12" stroke-linecap="round">
+    <path d="M57 -20 C103 142 125 271 114 421 C106 527 141 639 206 790"/>
+    <path d="M260 -20 C278 143 315 292 323 413 C330 533 341 638 332 780"/>
+    <path d="M527 -20 C503 185 502 333 492 501 C486 602 459 678 446 790"/>
+    <path d="M725 -20 C721 175 717 336 721 516 C724 616 752 690 754 790"/>
+    <path d="M997 -20 C970 164 945 290 931 463 C922 567 876 673 865 790"/>
+    <path d="M-30 136 C168 107 344 123 519 113 C677 104 842 85 1041 68 C1118 61 1170 58 1220 54"/>
+    <path d="M-30 277 C129 260 282 266 462 278 C613 288 797 261 957 253 C1059 248 1137 258 1220 271"/>
+    <path d="M-30 352 C155 339 317 349 474 356 C633 363 792 344 957 334 C1057 328 1145 339 1220 351"/>
+    <path d="M-30 552 C125 559 266 582 442 570 C622 558 752 537 918 525 C1030 517 1138 492 1220 467"/>
+    <path d="M-30 692 C169 665 310 683 489 683 C658 683 826 660 992 640 C1064 631 1152 613 1220 590"/>
+  </g>
+  <g fill="none" stroke="#fbfdfb" stroke-width="8.5" stroke-linecap="round">
+    <path d="M57 -20 C103 142 125 271 114 421 C106 527 141 639 206 790"/>
+    <path d="M260 -20 C278 143 315 292 323 413 C330 533 341 638 332 780"/>
+    <path d="M527 -20 C503 185 502 333 492 501 C486 602 459 678 446 790"/>
+    <path d="M725 -20 C721 175 717 336 721 516 C724 616 752 690 754 790"/>
+    <path d="M997 -20 C970 164 945 290 931 463 C922 567 876 673 865 790"/>
+    <path d="M-30 136 C168 107 344 123 519 113 C677 104 842 85 1041 68 C1118 61 1170 58 1220 54"/>
+    <path d="M-30 277 C129 260 282 266 462 278 C613 288 797 261 957 253 C1059 248 1137 258 1220 271"/>
+    <path d="M-30 352 C155 339 317 349 474 356 C633 363 792 344 957 334 C1057 328 1145 339 1220 351"/>
+    <path d="M-30 552 C125 559 266 582 442 570 C622 558 752 537 918 525 C1030 517 1138 492 1220 467"/>
+    <path d="M-30 692 C169 665 310 683 489 683 C658 683 826 660 992 640 C1064 631 1152 613 1220 590"/>
+  </g>
+
+  <!-- quarters -->
+  <g fill="#fbfdfb" stroke="#d6e3de" stroke-width="1.6">
+    <path d="M139 168 L243 155 L259 251 L129 265Z"/>
+    <path d="M348 153 L463 149 L473 253 L337 255Z"/>
+    <path d="M552 136 L635 128 L624 257 L545 252Z"/>
+    <path d="M175 305 L288 294 L302 335 L118 344Z"/>
+    <path d="M355 306 L468 312 L465 342 L350 337Z"/>
+    <path d="M174 371 L295 372 L314 463 L147 455Z"/>
+    <path d="M371 373 L466 381 L458 476 L341 468Z"/>
+    <path d="M547 371 L708 363 L705 450 L516 463Z"/>
+    <path d="M751 371 L903 360 L912 442 L752 458Z"/>
+    <path d="M969 362 L1094 346 L1123 444 L973 454Z"/>
+    <path d="M153 575 L309 583 L300 650 L174 663Z"/>
+    <path d="M364 586 L451 578 L433 667 L342 658Z"/>
+    <path d="M523 570 L715 548 L733 630 L495 658Z"/>
+    <path d="M767 537 L908 518 L943 607 L751 612Z"/>
+    <path d="M986 536 L1137 507 L1163 589 L1002 622Z"/>
+    <path d="M389 43 L493 33 L499 95 L365 108Z"/>
+    <path d="M531 32 L637 19 L612 89 L519 109Z"/>
+    <path d="M780 101 L892 96 L921 124 L865 223 L784 227Z"/>
+    <path d="M764 276 L934 261 L912 312 L745 329Z"/>
+    <path d="M748 692 L879 667 L912 724 L765 744Z"/>
+    <path d="M1000 70 L1137 65 L1155 126 L1020 144Z"/>
+  </g>
+
+  <!-- building footprints -->
+  <g fill="#dfeae7">
+    <rect x="158" y="181" width="46" height="19" rx="2" transform="rotate(-6 158 181)"/>
+    <rect x="173" y="216" width="36" height="21" rx="2" transform="rotate(-6 173 216)"/>
+    <rect x="362" y="169" width="35" height="27" rx="2"/>
+    <rect x="410" y="164" width="38" height="21" rx="2"/>
+    <rect x="366" y="212" width="44" height="18" rx="2"/>
+    <rect x="563" y="149" width="42" height="23" rx="2"/>
+    <rect x="570" y="196" width="32" height="28" rx="2"/>
+    <rect x="204" y="385" width="31" height="22" rx="2"/>
+    <rect x="247" y="387" width="33" height="44" rx="2"/>
+    <rect x="388" y="391" width="52" height="20" rx="2"/>
+    <rect x="392" y="426" width="28" height="24" rx="2"/>
+    <rect x="560" y="383" width="46" height="24" rx="2"/>
+    <rect x="624" y="380" width="59" height="38" rx="2"/>
+    <rect x="558" y="423" width="37" height="18" rx="2"/>
+    <rect x="766" y="386" width="50" height="22" rx="2"/>
+    <rect x="838" y="381" width="37" height="35" rx="2"/>
+    <rect x="993" y="375" width="37" height="20" rx="2"/>
+    <rect x="1045" y="367" width="28" height="44" rx="2"/>
+    <rect x="538" y="585" width="55" height="19" rx="2"/>
+    <rect x="610" y="574" width="61" height="31" rx="2"/>
+    <rect x="782" y="555" width="47" height="27" rx="2"/>
+    <rect x="850" y="546" width="37" height="29" rx="2"/>
+    <rect x="1009" y="551" width="46" height="19" rx="2"/>
+    <rect x="1070" y="544" width="37" height="25" rx="2"/>
+    <rect x="813" y="147" width="38" height="23" rx="2"/>
+    <rect x="822" y="182" width="28" height="26" rx="2"/>
+    <rect x="402" y="59" width="45" height="18" rx="2"/>
+    <rect x="544" y="48" width="31" height="22" rx="2"/>
+    <rect x="1025" y="83" width="48" height="18" rx="2"/>
+  </g>
+
+  <!-- landmark green groves & trees -->
+  <g opacity=".9">
+    <use href="#tree" x="83" y="549"/><use href="#tree" x="132" y="590"/><use href="#tree" x="83" y="645"/><use href="#tree" x="158" y="694"/><use href="#tree" x="47" y="707"/>
+    <use href="#tree" x="944" y="94"/><use href="#tree" x="985" y="136"/><use href="#tree" x="1022" y="89"/><use href="#tree" x="1035" y="174"/><use href="#tree" x="969" y="178"/>
+    <use href="#tree" x="1047" y="515"/><use href="#tree" x="1090" y="559"/><use href="#tree" x="1040" y="583"/><use href="#tree" x="1120" y="529"/>
+  </g>
+
+  <!-- main avenue with pale blue express line -->
+  <path d="M-40 112 C163 94 352 104 532 92 C714 80 822 61 1053 42 C1120 36 1173 34 1220 32" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M-40 112 C163 94 352 104 532 92 C714 80 822 61 1053 42 C1120 36 1173 34 1220 32" fill="none" stroke="#9ed6e6" stroke-width="2" stroke-dasharray="14 12" opacity=".85"/>
+  <path d="M-40 470 C219 449 402 466 567 454 C764 440 1062 406 1240 381" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M-40 470 C219 449 402 466 567 454 C764 440 1062 406 1240 381" fill="none" stroke="#ffb390" stroke-width="2.2" stroke-dasharray="18 14" opacity=".85"/>
+  <path d="M475 462 C512 414 548 375 638 328" fill="none" stroke="#c7d8d3" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- bridge over river -->
+  <g transform="translate(861 238) rotate(-70)">
+    <rect x="-32" y="-12" width="64" height="25" rx="3" fill="#eef4f2" stroke="#b2cbc8" stroke-width="2"/>
+    <path d="M-24 -3H24M-24 4H24" stroke="#b9cbc9" stroke-width="2"/>
+  </g>
+
+  <!-- labels -->
+  <g fill="#64828a" font-family="Onest, Arial, sans-serif">
+    <text x="637" y="337" font-size="15" font-weight="600" letter-spacing="1.8" transform="rotate(-26 637 337)" fill="#5b9ab0">р. Тихая</text>
+    <text x="892" y="90" font-size="14" font-weight="600" letter-spacing="2.4" transform="rotate(-5 892 90)">СОСНОВЫЙ ПАРК</text>
+    <text x="74" y="700" font-size="13" font-weight="600" letter-spacing="2">ЛУГОВОЙ СКВЕР</text>
+    <text x="51" y="402" font-size="13" font-weight="600" letter-spacing="1.4" transform="rotate(-84 51 402)">ул. Опорная</text>
+    <text x="282" y="39" font-size="13" font-weight="600" letter-spacing="1.4" transform="rotate(-3 282 39)">Северный проспект</text>
+    <text x="300" y="537" font-size="13" font-weight="600" letter-spacing="1.5" transform="rotate(2 300 537)">Полевая улица</text>
+    <text x="554" y="362" font-size="12" fill="#7b959c">квартал 12</text>
+    <text x="69" y="555" font-size="12" fill="#7b959c">квартал 04</text>
+    <text x="1020" y="318" font-size="12" fill="#7b959c">квартал 18</text>
+  </g>
+
+  <!-- location pin -->
+  <g transform="translate(552 377)" filter="url(#pinShadow)">
+    <g class="pin">
+      <path d="M0 54 C-12 35 -42 13 -42 -13 C-42 -38 -24 -56 0 -56 C24 -56 42 -38 42 -13 C42 13 12 35 0 54Z" fill="#169ed9" stroke="#ffffff" stroke-width="5"/>
+      <circle cx="0" cy="-15" r="24" fill="#ffffff" opacity=".16"/>
+      <circle cx="0" cy="-15" r="11" fill="#ffffff"/>
+      <circle cx="0" cy="-15" r="4.5" fill="#0b4250"/>
+    </g>
+    <ellipse cx="0" cy="58" rx="31" ry="8" fill="#00303b" opacity=".13"/>
+  </g>
+  <g transform="translate(556 258)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="176" height="63" rx="15" fill="#ffffff" stroke="#d7e5e8"/>
+    <circle cx="28" cy="31" r="14" fill="#e6f7fd"/>
+    <circle cx="28" cy="31" r="7" fill="none" stroke="#169ed9" stroke-width="2"/>
+    <circle cx="28" cy="31" r="2" fill="#169ed9"/>
+    <text x="51" y="28" font-family="Onest, Arial, sans-serif" font-size="16" font-weight="700" fill="#0a2c37">ОСЬ · офис</text>
+    <text x="51" y="47" font-family="Onest, Arial, sans-serif" font-size="12" fill="#59737b">ул. Проектная, 1</text>
+  </g>
+
+  <!-- decorative north arrow and scale -->
+  <g transform="translate(1125 667)">
+    <circle r="32" fill="#ffffff" stroke="#d7e5e8"/>
+    <path d="M0 -17 L8 7 L0 2 L-8 7Z" fill="#0a2c37"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Onest, Arial, sans-serif" font-size="11" font-weight="700" fill="#59737b">С</text>
+  </g>
+  <g transform="translate(39 37)">
+    <rect width="171" height="34" rx="17" fill="#ffffff" fill-opacity=".88"/>
+    <path d="M16 17H66M66 11V23M41 17V23M91 17V23" stroke="#0a2c37" stroke-width="2"/>
+    <text x="76" y="21" font-family="Onest, Arial, sans-serif" font-size="11" fill="#59737b">100 м</text>
+  </g>
+  <rect width="1200" height="760" fill="url(#microgrid)" pointer-events="none"/>
+  <text x="42" y="735" font-family="Onest, Arial, sans-serif" font-size="11" letter-spacing="1.3" fill="#829da4">ДЕМО-КАРТА · ВСЕ НАЗВАНИЯ ВЫМЫШЛЕНЫ</text>
+</svg>

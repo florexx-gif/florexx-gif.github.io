@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230">
+    <g fill="none" stroke="#0a2c37" stroke-width="2" opacity=".25">
+      <path d="M26 27H274V205H26Z"/><path d="M26 113H274M150 27V205"/>
+    </g>
+    <polygon points="58,151 72,62 166,42 188,138 116,182" fill="#0a2c37" fill-opacity=".06" stroke="#0a2c37" stroke-width="3.2" stroke-linejoin="round"/>
+    <polygon points="166,42 231,66 250,158 188,138" fill="#6fe0dd" fill-opacity=".65" stroke="#0a2c37" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M72 62L166 42L231 66M188 138L116 182" fill="none" stroke="#ff866a" stroke-width="2.5" stroke-dasharray="6 7"/>
+    <circle cx="58" cy="151" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/><circle cx="72" cy="62" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/><circle cx="166" cy="42" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/><circle cx="231" cy="66" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/><circle cx="250" cy="158" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/><circle cx="188" cy="138" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/><circle cx="116" cy="182" r="5.5" fill="#ffffff" stroke="#0a2c37" stroke-width="2.6"/>
+    <circle cx="166" cy="42" r="3.4" fill="#0a2c37"/><circle cx="116" cy="182" r="8" fill="#ff866a" stroke="#0a2c37" stroke-width="2.4"/>
+    <path d="M204 44L270 20M228 38L240 22" stroke="#0a2c37" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  </svg>
