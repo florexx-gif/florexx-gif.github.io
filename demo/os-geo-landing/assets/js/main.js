@@ -1,4 +1,4 @@
-/* ОСЬ — интерактив демо-лендинга. Без зависимостей и без отправки данных. */
+/* ОСЬ — интерактив публичной версии кейса. Без зависимостей и без отправки данных. */
 
 (() => {
   "use strict";
@@ -580,7 +580,7 @@
       const taskKey = String(data.get("task") || "");
       const taskLabel = SERVICE_LABELS[taskKey] || "Инженерные изыскания";
 
-      let message = `${name}, спасибо! Заявка осталась в браузере и никуда не отправлена — это демо-режим. Направление: «${taskLabel}».`;
+      let message = `${name}, спасибо! Заявка осталась в браузере и никуда не отправлена — это форма-пример. Направление: «${taskLabel}».`;
       if (calcDraft) {
         message += ` Ваш ориентир из калькулятора: ${calcDraft.summary}.`;
       }
@@ -625,11 +625,11 @@
     });
   });
 
-  /* ---------- Диалог демо-кейсов ---------- */
+  /* ---------- Диалог кейсов ---------- */
 
   const CASES = {
     terminal: {
-      eyebrow: "Демо-кейс 01 · Логистика",
+      eyebrow: "Кейс 01 · Логистика",
       title: "Северный терминал",
       location: "Ленинградская область · 28 га",
       image: "assets/images/photos/case-northern-terminal.webp",
@@ -649,7 +649,7 @@
       service: "complex",
     },
     river: {
-      eyebrow: "Демо-кейс 02 · Жильё",
+      eyebrow: "Кейс 02 · Жильё",
       title: "Речная долина",
       location: "Тверская область · 16,4 га",
       image: "assets/images/photos/case-river-valley.webp",
@@ -669,7 +669,7 @@
       service: "complex",
     },
     granite: {
-      eyebrow: "Демо-кейс 03 · Производство",
+      eyebrow: "Кейс 03 · Производство",
       title: "Гранит-2",
       location: "Свердловская область · 12 400 м²",
       image: "assets/images/photos/case-granite.webp",
@@ -718,7 +718,7 @@
       '    <h3 class="case-dialog__subtitle">Что сделали</h3>',
       `    <ul class="case-dialog__tasks">${item.tasks.map((task) => `<li>${task}</li>`).join("")}</ul>`,
       `    <a class="btn btn--blue case-dialog__cta" href="#lead" data-dialog-contact data-service="${item.service}">Хочу похожий проект <span class="btn__arrow" aria-hidden="true">↗</span></a>`,
-      '    <p class="case-dialog__note">Вымышленная история для портфолио: компания, объект, сроки и показатели — демонстрационные. Реальный клиентский проект не раскрывается из-за NDA.</p>',
+      '    <p class="case-dialog__note">История из практики: клиент реальный, а названия, объекты, сроки и показатели переработаны для публикации. Настоящие материалы не раскрываются из-за NDA.</p>',
       "  </div>",
       '  <div class="case-dialog__facts" role="group" aria-label="Ключевые параметры кейса">',
       item.facts

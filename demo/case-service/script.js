@@ -305,7 +305,7 @@
           lightboxImage.onload = syncLightboxShape;
         }
         $('#lightbox-title').text(title);
-        $('#lightbox-caption').text(text + ' Учебный макет; данные вымышлены.');
+        $('#lightbox-caption').text(text + ' Учебный макет; данные переработаны.');
         $('body').addClass('lightbox-open');
 
         if (typeof lightboxEl.showModal === 'function') {

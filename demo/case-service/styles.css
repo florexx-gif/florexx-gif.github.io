@@ -42,7 +42,7 @@ section[id] {
   scroll-margin-top: 0;
 }
 
-/* Демонстрационные экраны админки и увеличение по клику */
+/* Учебные макеты экранов админки и увеличение по клику */
 .admin-showcase {
   margin: 34px 0 28px;
 }
@@ -375,7 +375,7 @@ body.lightbox-open {
   }
 }
 
-/* Accessible tables, menu scroll lock and demo form feedback */
+/* Accessible tables, menu scroll lock and case form feedback */
 .visually-hidden {
   position: absolute;
   width: 1px;
