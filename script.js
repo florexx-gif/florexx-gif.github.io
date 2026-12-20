@@ -231,7 +231,7 @@
   /* ---------- где объект живёт в каждом разделе ---------- */
   const FIGS = [
     { id: 'hero',       m: 'window',     side: 'hero', y: .44, s: 112 },
-    { id: 'about',      m: 'badge',      side: 'r',    y: .46, s: 60 },
+    { id: 'about',      m: 'badge',      side: 'about', y: .46, s: 60 },
     { id: 'stats',      m: 'chart',      side: 'l',    y: .52, s: 62 },
     { id: 'skills',     m: 'uikit',      side: 'r',    y: .48, s: 66 },
     { id: 'experience', m: 'briefcase',  side: 'r',    y: .50, s: 58 },
@@ -269,6 +269,13 @@
     if (side === 'l') return leftC / 2;
     if (side === 'hero') return rightC - 240;
     if (side === 'pr') return rightC - 205;
+    if (side === 'about') {
+      const h2 = document.querySelector('.about-grid h2');
+      if (h2) {
+        const r = h2.getBoundingClientRect();
+        return r.left + r.width / 2;
+      }
+    }
     return vw / 2;
   }
   function targets() {
