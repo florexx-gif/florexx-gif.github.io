@@ -6,7 +6,7 @@
   <title>Аудит скорости сайта — демонстрация подхода | Ксения</title>
   <meta name="description" content="Демонстрация подхода к реальным задачам frontend-разработки: лендинг для вымышленной студии «Быстро» и пример вёрстки страницы услуги из портфолио Ксении.">
   <link rel="canonical" href="https://florexx-gif.github.io/demo/service-card/">
-  <meta name="theme-color" content="#f2eddf">
+  <meta name="theme-color" content="#f3f9fd">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Ксения — портфолио">
@@ -22,7 +22,7 @@
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,231 +36,267 @@
       </div>
     </div>
 
-    <div class="site-header">
+    <header class="site-header">
       <div class="site-header__inner">
         <a class="logo" href="#top">быстро<span>.</span></a>
-        <div class="site-nav">
+        <nav class="site-nav" aria-label="Разделы страницы">
           <a href="#included">что входит</a>
           <a href="#steps">этапы</a>
           <a href="#price">стоимость</a>
           <a href="#faq">вопросы</a>
-        </div>
-        <a class="header-cta" href="#feedback">Обсудить задачу <span>↗</span></a>
+        </nav>
+        <a class="header-cta" href="#feedback">обсудить задачу</a>
       </div>
-    </div>
+    </header>
 
-    <div class="hero">
-      <div class="hero__content">
-        <p class="eyebrow">аудит скорости · 3–5 дней</p>
-        <h1 class="hero__title">Медленный сайт <span class="hero__title-accent">теряет клиентов.</span></h1>
-        <p class="hero__lead">Найду, что тормозит загрузку, и соберу понятный план: что чинить сразу, что подождёт и какой результат это даст.</p>
-        <div class="hero__actions">
-          <a class="button button--dark" href="#included">Что входит в аудит <span>↓</span></a>
-          <a class="arrow-link" href="#price">Сколько стоит <span>→</span></a>
-        </div>
-        <div class="hero__facts">
-          <div class="fact">
-            <span class="fact__value">3–5 дней</span>
-            <span class="fact__label">на аудит</span>
-          </div>
-          <div class="fact">
-            <span class="fact__value">15 000 ₽</span>
-            <span class="fact__label">пример стоимости</span>
-          </div>
-          <div class="fact">
-            <span class="fact__value">1 отчёт</span>
-            <span class="fact__label">с планом правок</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="report">
-        <div class="report__bar">
-          <div class="report__dots">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-          <span class="report__file">audit-report.pdf</span>
-          <span class="report__badge">демо</span>
-        </div>
-        <div class="report__body">
-          <div class="report__top">
-            <span class="report__label">замер · до / после</span>
-            <span class="report__pill">пример</span>
-          </div>
-
-          <div class="metric metric--lcp">
-            <div class="metric__head">
-              <span class="metric__name">LCP</span>
-              <span class="metric__values">4,8 с <span>→</span> <strong>1,9 с</strong></span>
+    <main>
+      <section class="hero">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <p class="eyebrow">аудит скорости · 3–5 дней</p>
+            <h1 class="hero__title">медленный сайт <span class="hero__title-accent">теряет клиентов.</span></h1>
+            <p class="hero__lead">Найду, что тормозит загрузку, и соберу понятный план: что чинить сразу, что подождёт и какой результат это даст.</p>
+            <div class="hero__actions">
+              <a class="button button--blue" href="#included">что входит в аудит</a>
+              <a class="button button--orange" href="#price">сколько стоит</a>
             </div>
-            <div class="metric__bars">
-              <span class="metric__bar metric__bar--before"></span>
-              <span class="metric__bar metric__bar--after"></span>
+            <div class="hero__facts">
+              <div class="fact">
+                <span class="fact__value">3–5 дней</span>
+                <span class="fact__label">на аудит</span>
+              </div>
+              <div class="fact">
+                <span class="fact__value">15 000 ₽</span>
+                <span class="fact__label">пример стоимости</span>
+              </div>
+              <div class="fact">
+                <span class="fact__value">1 отчёт</span>
+                <span class="fact__label">с планом правок</span>
+              </div>
             </div>
           </div>
 
-          <div class="metric metric--cls">
-            <div class="metric__head">
-              <span class="metric__name">CLS</span>
-              <span class="metric__values">0,21 <span>→</span> <strong>0,04</strong></span>
+          <div class="report">
+            <div class="report__bar">
+              <div class="report__dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="report__file">audit-report.pdf</span>
+              <span class="report__badge">демо</span>
             </div>
-            <div class="metric__bars">
-              <span class="metric__bar metric__bar--before"></span>
-              <span class="metric__bar metric__bar--after"></span>
+            <div class="report__body">
+              <div class="report__top">
+                <span class="report__label">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M4 18a8 8 0 1 1 16 0" stroke="#1f7eab" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M12 18l4.5-7.5" stroke="#c47600" stroke-width="2" stroke-linecap="round"></path>
+                    <circle cx="12" cy="18" r="1.8" fill="#1f7eab"></circle>
+                  </svg>
+                  замер · до / после
+                </span>
+                <span class="report__pill">пример</span>
+              </div>
+
+              <div class="metric metric--lcp">
+                <div class="metric__head">
+                  <span class="metric__name">lcp</span>
+                  <span class="metric__values">4,8 с <span>→</span> <strong>1,9 с</strong></span>
+                </div>
+                <div class="metric__bars">
+                  <span class="metric__bar metric__bar--before"></span>
+                  <span class="metric__bar metric__bar--after"></span>
+                </div>
+              </div>
+
+              <div class="metric metric--cls">
+                <div class="metric__head">
+                  <span class="metric__name">cls</span>
+                  <span class="metric__values">0,21 <span>→</span> <strong>0,04</strong></span>
+                </div>
+                <div class="metric__bars">
+                  <span class="metric__bar metric__bar--before"></span>
+                  <span class="metric__bar metric__bar--after"></span>
+                </div>
+              </div>
+
+              <div class="metric metric--weight">
+                <div class="metric__head">
+                  <span class="metric__name">вес страницы</span>
+                  <span class="metric__values">2,8 МБ <span>→</span> <strong>1,1 МБ</strong></span>
+                </div>
+                <div class="metric__bars">
+                  <span class="metric__bar metric__bar--before"></span>
+                  <span class="metric__bar metric__bar--after"></span>
+                </div>
+              </div>
+
+              <div class="report__result">
+                <span class="report__result-label">главное</span>
+                <p>Тяжёлые изображения и три лишних скрипта. После правок страница стала легче почти в 2,5 раза.</p>
+              </div>
+
+              <p class="report__footnote">Цифры и отчёт — выдуманный пример для демонстрации вёрстки, а не обещание результата.</p>
             </div>
           </div>
-
-          <div class="metric metric--weight">
-            <div class="metric__head">
-              <span class="metric__name">вес страницы</span>
-              <span class="metric__values">2,8 МБ <span>→</span> <strong>1,1 МБ</strong></span>
-            </div>
-            <div class="metric__bars">
-              <span class="metric__bar metric__bar--before"></span>
-              <span class="metric__bar metric__bar--after"></span>
-            </div>
-          </div>
-
-          <div class="report__result">
-            <span class="report__result-label">главное</span>
-            <p>Тяжёлые изображения и три лишних скрипта. После правок страница стала легче почти в 2,5 раза.</p>
-          </div>
-
-          <p class="report__footnote">Цифры и отчёт — выдуманный пример для демонстрации вёрстки, а не обещание результата.</p>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="wrap">
-
-      <div class="section" id="included">
-        <div class="section__head">
-          <span class="section-label">01 / что входит</span>
-          <h2 class="section-title">Не просто «ускорить», а понять, что чинить</h2>
+      <section class="section" id="included">
+        <div class="section__inner">
+          <div class="section__head">
+            <span class="section-label">01 / что входит</span>
+            <h2 class="section-title">не просто «ускорить», а понять, что чинить</h2>
+          </div>
+          <div class="features">
+            <div class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" focusable="false">
+                  <path d="M4 28.5h24" stroke="#061e2b" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"></path>
+                  <rect x="5" y="18" width="6" height="10" rx="1.5" fill="#9cc9de"></rect>
+                  <rect x="13" y="13" width="6" height="15" rx="1.5" fill="#2a8cb8"></rect>
+                  <rect x="21" y="7" width="6" height="21" rx="1.5" fill="#f5a623"></rect>
+                </svg>
+              </span>
+              <h3 class="feature-card__title">замеры до и после</h3>
+              <p class="feature-card__text">Снимаю LCP, CLS, вес страницы и время ответа. Сравниваю показатели на одном устройстве и в одинаковых условиях.</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" focusable="false">
+                  <circle cx="14" cy="14" r="8.5" stroke="#1f7eab" stroke-width="2.6"></circle>
+                  <path d="M20.5 20.5L27 27" stroke="#f5a623" stroke-width="3" stroke-linecap="round"></path>
+                  <path d="M10.5 14h7" stroke="#1f7eab" stroke-width="2.2" stroke-linecap="round"></path>
+                  <path d="M14 10.5v7" stroke="#1f7eab" stroke-width="2.2" stroke-linecap="round"></path>
+                </svg>
+              </span>
+              <h3 class="feature-card__title">карта проблем</h3>
+              <p class="feature-card__text">Смотрю изображения, шрифты, скрипты, запросы и цепочки загрузки. Объясняю простыми словами, что именно тормозит.</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" focusable="false">
+                  <path d="M4.5 8.5l3 3 5.5-6" stroke="#1f7eab" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M17.5 10.5h10" stroke="#9cc9de" stroke-width="2.6" stroke-linecap="round"></path>
+                  <path d="M4.5 20.5l3 3 5.5-6" stroke="#f5a623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M17.5 22.5h10" stroke="#9cc9de" stroke-width="2.6" stroke-linecap="round"></path>
+                </svg>
+              </span>
+              <h3 class="feature-card__title">план по приоритетам</h3>
+              <p class="feature-card__text">Разбиваю правки на «сделать сразу» и «можно позже»: что даст эффект быстро, а что потребует вложений.</p>
+            </div>
+          </div>
         </div>
-        <div class="features">
-          <div class="feature-card">
-            <span class="feature-card__num">01</span>
-            <h3 class="feature-card__title">Замеры до и после</h3>
-            <p class="feature-card__text">Снимаю LCP, CLS, вес страницы и время ответа. Сравниваю показатели на одном устройстве и в одинаковых условиях.</p>
-          </div>
-          <div class="feature-card">
-            <span class="feature-card__num">02</span>
-            <h3 class="feature-card__title">Карта проблем</h3>
-            <p class="feature-card__text">Смотрю изображения, шрифты, скрипты, запросы и цепочки загрузки. Объясняю простыми словами, что именно тормозит.</p>
-          </div>
-          <div class="feature-card">
-            <span class="feature-card__num">03</span>
-            <h3 class="feature-card__title">План по приоритетам</h3>
-            <p class="feature-card__text">Разбиваю правки на «сделать сразу» и «можно позже»: что даст эффект быстро, а что потребует вложений.</p>
-          </div>
-        </div>
-      </div>
+      </section>
 
-      <div class="section" id="steps">
-        <div class="process-panel">
-          <div class="process-panel__head">
+      <section class="section section--tint" id="steps">
+        <div class="section__inner">
+          <div class="section__head">
             <span class="section-label">02 / как проходит</span>
-            <h2 class="section-title">Четыре шага до быстрого сайта</h2>
+            <h2 class="section-title">четыре шага до быстрого сайта</h2>
           </div>
           <div class="process-list">
             <div class="process-step">
               <span class="process-step__num">01</span>
-              <h3 class="process-step__title">Знакомство</h3>
+              <h3 class="process-step__title">знакомство</h3>
               <p class="process-step__text">Обсуждаем сайт и цель: скорость загрузки, Core Web Vitals или удобство на мобильных.</p>
             </div>
             <div class="process-step">
               <span class="process-step__num">02</span>
-              <h3 class="process-step__title">Замер и разбор</h3>
+              <h3 class="process-step__title">замер и разбор</h3>
               <p class="process-step__text">Снимаю текущие показатели, проверяю страницы и ищу узкие места.</p>
             </div>
             <div class="process-step">
               <span class="process-step__num">03</span>
-              <h3 class="process-step__title">Отчёт</h3>
+              <h3 class="process-step__title">отчёт</h3>
               <p class="process-step__text">Показываю результаты, объясняю причины и отдаю план правок с приоритетами.</p>
             </div>
             <div class="process-step">
               <span class="process-step__num">04</span>
-              <h3 class="process-step__title">Проверка</h3>
+              <h3 class="process-step__title">проверка</h3>
               <p class="process-step__text">После внедрения правок делаю контрольный замер и сравниваю с исходным.</p>
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div class="section" id="price">
-        <div class="section__head">
-          <span class="section-label">03 / стоимость</span>
-          <h2 class="section-title">Один понятный пакет</h2>
-        </div>
-        <div class="price-card">
-          <div class="price-card__copy">
-            <span class="price-card__label">аудит одного сайта</span>
-            <div class="price-card__line">
-              <span class="price-card__sum">15 000 ₽</span>
-              <span class="price-card__hint">пример цены для демо</span>
+      <section class="section" id="price">
+        <div class="section__inner">
+          <div class="section__head">
+            <span class="section-label">03 / стоимость</span>
+            <h2 class="section-title">один понятный пакет</h2>
+          </div>
+          <div class="price-card">
+            <div class="price-card__copy">
+              <span class="price-card__label">аудит одного сайта</span>
+              <div class="price-card__line">
+                <span class="price-card__sum">15 000 ₽</span>
+                <span class="price-card__hint">пример цены для демо</span>
+              </div>
+              <p class="price-card__text">Цена, сроки и состав пакета придуманы для этой демонстрации подхода. Зато структура настоящая: понятно, что вы получаете и сколько это стоит.</p>
+              <a class="button button--orange" href="#feedback">обсудить задачу <span>↗</span></a>
             </div>
-            <p class="price-card__text">Цена, сроки и состав пакета придуманы для этой демонстрации подхода. Зато структура настоящая: понятно, что вы получаете и сколько это стоит.</p>
-            <a class="button button--lime" href="#feedback">Обсудить задачу <span>↗</span></a>
-          </div>
-          <ul class="price-list">
-            <li>Метрики «до» и «после»</li>
-            <li>Разбор трёх ключевых страниц</li>
-            <li>Отчёт с объяснениями</li>
-            <li>План правок по приоритетам</li>
-            <li>Созвон на 30 минут</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="section" id="faq">
-        <div class="section__head">
-          <span class="section-label">04 / вопросы</span>
-          <h2 class="section-title">Что обычно спрашивают</h2>
-        </div>
-        <div class="faq">
-          <details class="faq__item" open>
-            <summary>Это реальная студия?</summary>
-            <p>Нет. «Быстро» — выдуманный бренд для этой демонстрации подхода. Цена, сроки и показатели тоже пример.</p>
-          </details>
-          <details class="faq__item">
-            <summary>Что нужно для старта?</summary>
-            <p>Адрес сайта и одна-две страницы, которые важнее всего. Доступы к тестовой копии понадобятся, если правки делаем сразу.</p>
-          </details>
-          <details class="faq__item">
-            <summary>Сколько ждать результат?</summary>
-            <p>Аудит занимает 3–5 рабочих дней. Срок и стоимость здесь — пример для демонстрации страницы.</p>
-          </details>
-          <details class="faq__item">
-            <summary>А если сайт не на 1С-Битриксе?</summary>
-            <p>Для аудита это не важно: смотрю на реальные страницы, загрузку ресурсов и поведение на мобильных.</p>
-          </details>
-        </div>
-      </div>
-
-      <div class="section" id="feedback">
-        <div class="feedback-panel">
-          <span class="section-label">05 / финал</span>
-          <h2 class="feedback-panel__title">Такую страницу можно сделать и для твоей услуги</h2>
-          <p class="feedback-panel__text">Это демонстрация подхода к реальным задачам из портфолио Ксении: вёрстка собрана с нуля на HTML и CSS, без конструкторов. Студия «Быстро» вымышлена, а Ксения — настоящая.</p>
-          <div class="feedback-panel__actions">
-            <a class="button button--dark" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">Написать Ксении в Telegram <span>↗</span></a>
-            <a class="arrow-link arrow-link--dark" href="../../index.html#examples">Все примеры <span>←</span></a>
+            <ul class="price-list">
+              <li>Метрики «до» и «после»</li>
+              <li>Разбор трёх ключевых страниц</li>
+              <li>Отчёт с объяснениями</li>
+              <li>План правок по приоритетам</li>
+              <li>Созвон на 30 минут</li>
+            </ul>
           </div>
         </div>
-      </div>
+      </section>
 
-    </div>
+      <section class="section section--tint" id="faq">
+        <div class="section__inner">
+          <div class="section__head">
+            <span class="section-label">04 / вопросы</span>
+            <h2 class="section-title">что обычно спрашивают</h2>
+          </div>
+          <div class="faq">
+            <details class="faq__item" open>
+              <summary>Это реальная студия?</summary>
+              <p>Нет. «Быстро» — выдуманный бренд для этой демонстрации подхода. Цена, сроки и показатели тоже пример.</p>
+            </details>
+            <details class="faq__item">
+              <summary>Что нужно для старта?</summary>
+              <p>Адрес сайта и одна-две страницы, которые важнее всего. Доступы к тестовой копии понадобятся, если правки делаем сразу.</p>
+            </details>
+            <details class="faq__item">
+              <summary>Сколько ждать результат?</summary>
+              <p>Аудит занимает 3–5 рабочих дней. Срок и стоимость здесь — пример для демонстрации страницы.</p>
+            </details>
+            <details class="faq__item">
+              <summary>А если сайт не на 1С-Битриксе?</summary>
+              <p>Для аудита это не важно: смотрю на реальные страницы, загрузку ресурсов и поведение на мобильных.</p>
+            </details>
+          </div>
+        </div>
+      </section>
 
-    <div class="site-footer">
-      <span>Демонстрация подхода · студия «Быстро» и цифры вымышлены</span>
-      <div class="site-footer__links">
-        <a href="https://github.com/florexx-gif/florexx-gif.github.io/tree/main/demo/service-card" target="_blank" rel="noopener noreferrer">Исходники на GitHub ↗</a>
-        <a href="../../index.html">В портфолио</a>
+      <section class="cta-band" id="feedback">
+        <div class="cta-band__inner">
+          <span class="section-label section-label--light">05 / финал</span>
+          <h2 class="cta-band__title">такую страницу можно сделать и для твоей услуги</h2>
+          <p class="cta-band__text">Это демонстрация подхода к реальным задачам из портфолио Ксении: вёрстка собрана с нуля на HTML и CSS, без конструкторов. Студия «Быстро» вымышлена, а Ксения — настоящая.</p>
+          <div class="cta-band__actions">
+            <a class="button button--orange" href="../../index.html#examples">← вернуться в портфолио</a>
+            <a class="button button--ghost" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">написать ксении в telegram <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>Демонстрация подхода · студия «Быстро» и цифры вымышлены</span>
+        <div class="site-footer__links">
+          <a href="https://github.com/florexx-gif/florexx-gif.github.io/tree/main/demo/service-card" target="_blank" rel="noopener noreferrer">Исходники на GitHub ↗</a>
+          <a href="../../index.html">В портфолио</a>
+        </div>
       </div>
-    </div>
+    </footer>
 
   </div>
 </body>
