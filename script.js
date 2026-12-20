@@ -231,10 +231,10 @@
   /* ---------- где объект живёт в каждом разделе ---------- */
   const FIGS = [
     { id: 'hero',       m: 'window',     side: 'hero', y: .44, s: 112 },
-    { id: 'about',      m: 'badge',      side: 'about', y: .46, s: 60 },
+    { id: 'about',      m: 'badge',      side: 'about', y: .46, s: 112 },
     { id: 'stats',      m: 'chart',      side: 'l',    y: .52, s: 62 },
     { id: 'skills',     m: 'uikit',      side: 'r',    y: .48, s: 66 },
-    { id: 'experience', m: 'briefcase',  side: 'r',    y: .50, s: 112 },
+    { id: 'experience', m: 'briefcase',  side: 'r',    y: .50, s: 66 },
     { id: 'examples',   m: 'calculator', side: 'r',    y: .50, s: 58 },
     { id: 'project',    m: 'window',     side: 'pr',   y: .54, s: 90, drag: true },
     { id: 'contact',    m: 'envelope',   side: 'l',    y: .30, s: 66 }
