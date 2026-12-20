@@ -6,7 +6,7 @@
   <title>Калькулятор сметы — демонстрация подхода | Ксения</title>
   <meta name="description" content="Демонстрация подхода к реальным задачам на jQuery из портфолио Ксении: интерактивный калькулятор сметы — выбери задачу, объём и допы, стоимость пересчитается сразу.">
   <link rel="canonical" href="https://florexx-gif.github.io/demo/calculator/">
-  <meta name="theme-color" content="#070b12">
+  <meta name="theme-color" content="#f8f7f5">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Ксения — портфолио">
@@ -19,10 +19,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Портфолио Ксении — фронтенд-разработчик и специалист по 1С-Битрикс">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,19 +31,161 @@
     <div class="topbar">
       <div class="topbar__inner">
         <a class="logo" href="../../index.html">смета<span>()</span></a>
-        <span class="topbar__badge">демонстрация подхода</span>
+        <span class="topbar__badge">пульт сметы · демо-режим</span>
         <a class="topbar__back" href="../../index.html#examples">← в портфолио</a>
       </div>
     </div>
 
-    <div class="layout">
+    <div class="main">
 
-      <div class="intro">
-        <p class="eyebrow">demo 02 · интерактив</p>
-        <h1 class="intro__title">Смета за минуту. <span>Без звонка и менеджера.</span></h1>
-        <p class="intro__lead">Отметь, что нужно сделать, — калькулятор сразу пересчитает ориентировочную стоимость и срок. Это демо, а не оферта: цены и цифры условные.</p>
+      <div class="hero">
+        <p class="hero__eyebrow">demo 02 · интерактив</p>
+        <h1 class="hero__title">Смета за минуту. <span>Без звонка и менеджера.</span></h1>
+        <p class="hero__lead">Отметь, что нужно сделать, — калькулятор сразу пересчитает ориентировочную стоимость и срок. Это демо, а не оферта: цены и цифры условные.</p>
+      </div>
 
-        <div class="intro__notes">
+      <form class="deck" id="estimate-form" action="#" method="get" novalidate>
+
+        <div class="deck__steps">
+
+          <fieldset class="step">
+            <legend class="step__head"><span class="step__num">01</span><span class="step__caption">Что нужно сделать?</span></legend>
+            <div class="step__body">
+              <div class="tiles">
+                <label class="tile" for="service-page">
+                  <input type="radio" id="service-page" name="service" value="page" data-title="Собрать страницу" data-price="18000" data-days="3" checked>
+                  <span class="tile__body">
+                    <span class="tile__title">Собрать страницу</span>
+                    <span class="tile__text">новая страница или лендинг</span>
+                    <span class="tile__price">от 18 000 ₽</span>
+                  </span>
+                </label>
+                <label class="tile" for="service-template">
+                  <input type="radio" id="service-template" name="service" value="template" data-title="Шаблон для Битрикса" data-price="28000" data-days="5">
+                  <span class="tile__body">
+                    <span class="tile__title">Шаблон для Битрикса</span>
+                    <span class="tile__text">вывод через свойства, без хардкода</span>
+                    <span class="tile__price">от 28 000 ₽</span>
+                  </span>
+                </label>
+                <label class="tile" for="service-block">
+                  <input type="radio" id="service-block" name="service" value="block" data-title="Доработать блок" data-price="7000" data-days="1">
+                  <span class="tile__body">
+                    <span class="tile__title">Доработать блок</span>
+                    <span class="tile__text">правка на готовой странице</span>
+                    <span class="tile__price">от 7 000 ₽</span>
+                  </span>
+                </label>
+                <label class="tile" for="service-bug">
+                  <input type="radio" id="service-bug" name="service" value="bug" data-title="Поймать баг" data-price="5000" data-days="1">
+                  <span class="tile__body">
+                    <span class="tile__title">Поймать баг</span>
+                    <span class="tile__text">найти причину и починить</span>
+                    <span class="tile__price">от 5 000 ₽</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend class="step__head"><span class="step__num">02</span><span class="step__caption">Сколько единиц работы?</span></legend>
+            <div class="step__body">
+              <div class="qty">
+                <div class="qty__readout">
+                  <output class="qty__value" id="quantity-value" for="quantity">1</output>
+                  <span class="qty__unit">единиц</span>
+                </div>
+                <div class="qty__slider">
+                  <input class="qty__input" type="range" id="quantity" name="quantity" min="1" max="5" step="1" value="1" aria-describedby="quantity-hint">
+                  <div class="qty__scale" aria-hidden="true">
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                  </div>
+                </div>
+              </div>
+              <p class="step__hint" id="quantity-hint">Одна единица — один блок, страница, шаблон или баг. Сдвинь ползунок, если работы больше.</p>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend class="step__head"><span class="step__num">03</span><span class="step__caption">Что добавить?</span></legend>
+            <div class="step__body">
+              <div class="chips">
+                <label class="chip" for="extra-adaptive">
+                  <input type="checkbox" id="extra-adaptive" name="extra" value="adaptive" data-title="Адаптив 320–1200 px" data-price="4500" data-days="1">
+                  <span class="chip__body">
+                    <span class="chip__mark" aria-hidden="true"></span>
+                    <span class="chip__text">
+                      <span class="chip__title">Адаптив 320–1200 px</span>
+                      <span class="chip__price">+4 500 ₽ · +1 день</span>
+                    </span>
+                  </span>
+                </label>
+                <label class="chip" for="extra-form">
+                  <input type="checkbox" id="extra-form" name="extra" value="form" data-title="Форма с валидацией" data-price="5500" data-days="1">
+                  <span class="chip__body">
+                    <span class="chip__mark" aria-hidden="true"></span>
+                    <span class="chip__text">
+                      <span class="chip__title">Форма с валидацией</span>
+                      <span class="chip__price">+5 500 ₽ · +1 день</span>
+                    </span>
+                  </span>
+                </label>
+                <label class="chip" for="extra-metrics">
+                  <input type="checkbox" id="extra-metrics" name="extra" value="metrics" data-title="Аналитика и цели" data-price="3500" data-days="1">
+                  <span class="chip__body">
+                    <span class="chip__mark" aria-hidden="true"></span>
+                    <span class="chip__text">
+                      <span class="chip__title">Аналитика и цели</span>
+                      <span class="chip__price">+3 500 ₽ · +1 день</span>
+                    </span>
+                  </span>
+                </label>
+                <label class="chip" for="extra-speed">
+                  <input type="checkbox" id="extra-speed" name="extra" value="speed" data-title="Ускорить загрузку" data-price="6500" data-days="1">
+                  <span class="chip__body">
+                    <span class="chip__mark" aria-hidden="true"></span>
+                    <span class="chip__text">
+                      <span class="chip__title">Ускорить загрузку</span>
+                      <span class="chip__price">+6 500 ₽ · +1 день</span>
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+        </div>
+
+        <div class="deck__result">
+          <div class="result">
+            <div class="result__strip" aria-hidden="true"></div>
+            <div class="result__head">
+              <span class="result__label">итого за демо-проект</span>
+              <span class="result__status" aria-hidden="true">online</span>
+            </div>
+            <div class="result__total" id="total" aria-live="polite">18 000 ₽</div>
+            <div class="result__meta">
+              <span class="result__meta-label">срок</span>
+              <span class="result__days" id="days" aria-live="polite">3 рабочих дня</span>
+            </div>
+            <ul class="result__list" id="breakdown" aria-label="Состав сметы"></ul>
+            <p class="result__note">Цены, сроки и состав — демонстрационные. Это не коммерческое предложение, а пример вёрстки и логики.</p>
+            <div class="result__actions">
+              <button class="btn btn--ghost" type="button" id="reset-estimate">Сбросить</button>
+              <a class="btn btn--primary" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">Обсудить задачу <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+
+      </form>
+
+      <div class="tech">
+        <div class="tech__notes">
           <div class="note">
             <span class="note__num">01</span>
             <p><strong>Без перезагрузки.</strong> Выбрала другой объём — сумма и срок обновились мгновенно.</p>
@@ -57,113 +199,9 @@
             <p><strong>Можно проверить.</strong> Нажми «Сбросить» и собери смету заново. Исходники открыты в GitHub.</p>
           </div>
         </div>
-
         <div class="stack-note">
           <span class="stack-note__label">под капотом</span>
           <p>HTML, CSS, нативный JavaScript для расчётов и один обработчик на <code>input change</code>. jQuery выбран осознанно: он часто уже подключён в шаблонах 1С-Битрикс, поэтому пример проще встроить в легаси-проект без новых зависимостей.</p>
-        </div>
-      </div>
-
-      <div class="calculator">
-        <form class="estimate" id="estimate-form" action="#" method="get" novalidate>
-
-          <fieldset class="step">
-            <legend class="step__legend"><span class="step__num">01</span> Что нужно сделать?</legend>
-            <div class="options options--two">
-              <label class="option" for="service-page">
-                <input type="radio" id="service-page" name="service" value="page" data-title="Собрать страницу" data-price="18000" data-days="3" checked>
-                <span class="option__body">
-                  <span class="option__title">Собрать страницу</span>
-                  <span class="option__text">новая страница или лендинг</span>
-                  <span class="option__price">от 18 000 ₽</span>
-                </span>
-              </label>
-              <label class="option" for="service-template">
-                <input type="radio" id="service-template" name="service" value="template" data-title="Шаблон для Битрикса" data-price="28000" data-days="5">
-                <span class="option__body">
-                  <span class="option__title">Шаблон для Битрикса</span>
-                  <span class="option__text">вывод через свойства, без хардкода</span>
-                  <span class="option__price">от 28 000 ₽</span>
-                </span>
-              </label>
-              <label class="option" for="service-block">
-                <input type="radio" id="service-block" name="service" value="block" data-title="Доработать блок" data-price="7000" data-days="1">
-                <span class="option__body">
-                  <span class="option__title">Доработать блок</span>
-                  <span class="option__text">правка на готовой странице</span>
-                  <span class="option__price">от 7 000 ₽</span>
-                </span>
-              </label>
-              <label class="option" for="service-bug">
-                <input type="radio" id="service-bug" name="service" value="bug" data-title="Поймать баг" data-price="5000" data-days="1">
-                <span class="option__body">
-                  <span class="option__title">Поймать баг</span>
-                  <span class="option__text">найти причину и починить</span>
-                  <span class="option__price">от 5 000 ₽</span>
-                </span>
-              </label>
-            </div>
-          </fieldset>
-
-          <fieldset class="step">
-            <legend class="step__legend"><span class="step__num">02</span> Сколько единиц работы?</legend>
-            <div class="range">
-              <input class="range__input" type="range" id="quantity" name="quantity" min="1" max="5" step="1" value="1" aria-describedby="quantity-hint">
-              <output class="range__output" id="quantity-value" for="quantity">1</output>
-            </div>
-            <p class="step__hint" id="quantity-hint">Одна единица — один блок, страница, шаблон или баг. Сдвинь ползунок, если работы больше.</p>
-          </fieldset>
-
-          <fieldset class="step step--last">
-            <legend class="step__legend"><span class="step__num">03</span> Что добавить?</legend>
-            <div class="options options--two">
-              <label class="check" for="extra-adaptive">
-                <input type="checkbox" id="extra-adaptive" name="extra" value="adaptive" data-title="Адаптив 320–1200 px" data-price="4500" data-days="1">
-                <span class="check__body">
-                  <span class="check__title">Адаптив 320–1200 px</span>
-                  <span class="check__price">+4 500 ₽ · +1 день</span>
-                </span>
-              </label>
-              <label class="check" for="extra-form">
-                <input type="checkbox" id="extra-form" name="extra" value="form" data-title="Форма с валидацией" data-price="5500" data-days="1">
-                <span class="check__body">
-                  <span class="check__title">Форма с валидацией</span>
-                  <span class="check__price">+5 500 ₽ · +1 день</span>
-                </span>
-              </label>
-              <label class="check" for="extra-metrics">
-                <input type="checkbox" id="extra-metrics" name="extra" value="metrics" data-title="Аналитика и цели" data-price="3500" data-days="1">
-                <span class="check__body">
-                  <span class="check__title">Аналитика и цели</span>
-                  <span class="check__price">+3 500 ₽ · +1 день</span>
-                </span>
-              </label>
-              <label class="check" for="extra-speed">
-                <input type="checkbox" id="extra-speed" name="extra" value="speed" data-title="Ускорить загрузку" data-price="6500" data-days="1">
-                <span class="check__body">
-                  <span class="check__title">Ускорить загрузку</span>
-                  <span class="check__price">+6 500 ₽ · +1 день</span>
-                </span>
-              </label>
-            </div>
-          </fieldset>
-
-        </form>
-
-        <div class="summary">
-          <div class="summary__top">
-            <span class="summary__label">итого за демо-проект</span>
-            <div class="summary__total" id="total" aria-live="polite">18 000 ₽</div>
-            <div class="summary__days" id="days" aria-live="polite">3 рабочих дня</div>
-          </div>
-          <ul class="summary__list" id="breakdown" aria-label="Состав сметы"></ul>
-          <div class="summary__foot">
-            <p class="summary__note">Цены, сроки и состав — демонстрационные. Это не коммерческое предложение, а пример вёрстки и логики.</p>
-            <div class="summary__actions">
-              <button class="btn btn--ghost" type="button" id="reset-estimate">Сбросить</button>
-              <a class="btn btn--primary" href="https://t.me/kseniiaovcharova" target="_blank" rel="noopener noreferrer">Обсудить задачу <span>↗</span></a>
-            </div>
-          </div>
         </div>
       </div>
 
