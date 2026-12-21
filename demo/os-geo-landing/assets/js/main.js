@@ -718,7 +718,7 @@
       '    <h3 class="case-dialog__subtitle">Что сделали</h3>',
       `    <ul class="case-dialog__tasks">${item.tasks.map((task) => `<li>${task}</li>`).join("")}</ul>`,
       `    <a class="btn btn--blue case-dialog__cta" href="#lead" data-dialog-contact data-service="${item.service}">Хочу похожий проект <span class="btn__arrow" aria-hidden="true">↗</span></a>`,
-      '    <p class="case-dialog__note">История из практики: клиент реальный, а названия, объекты, сроки и показатели переработаны для публикации. Настоящие материалы не раскрываются из-за NDA.</p>',
+      '    <p class="case-dialog__note">История из практики — пример реального проекта: названия, объекты, сроки и показатели переработаны для публикации. Настоящие клиенты и материалы не раскрываются из-за NDA.</p>',
       "  </div>",
       '  <div class="case-dialog__facts" role="group" aria-label="Ключевые параметры кейса">',
       item.facts
