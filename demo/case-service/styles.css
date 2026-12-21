@@ -3043,3 +3043,52 @@ section[id] {
     font-size: 11.5px;
   }
 }
+
+/* Задача кейса */
+.hero__task {
+  max-width: 620px;
+  margin: 22px 0 24px;
+}
+
+.case-task {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-left: 3px solid #2E90EA;
+  border-radius: 0 12px 12px 0;
+  background: #F1F8FF;
+}
+
+.case-task__label {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #1768AE;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.case-task__text {
+  color: #31495F;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .hero__task {
+    margin: 18px 0 20px;
+  }
+
+  .case-task {
+    display: block;
+    padding: 12px 15px;
+  }
+
+  .case-task__label {
+    display: block;
+    margin-bottom: 6px;
+  }
+}
