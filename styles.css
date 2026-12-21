@@ -1624,3 +1624,53 @@ h2 {
     font-size: 1.7rem;
   }
 }
+
+/* ---------- задача в карточке кейса ---------- */
+
+.demo-task {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 14px;
+  padding: 11px 13px;
+  border-left: 2px solid var(--acc);
+  background: color-mix(in srgb, var(--acc) 6%, transparent);
+  color: #d6dde0;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.demo-task__label {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--acc);
+  font: 700 10px/1.5 var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.demo-task__text {
+  max-width: 45em;
+}
+
+.demo-card--featured {
+  align-items: start;
+}
+
+.demo-card--featured > .demo-task {
+  grid-column: 1 / -1;
+  max-width: none;
+  margin-top: calc(14px - clamp(20px, 3vw, 42px));
+}
+
+@media (max-width: 560px) {
+  .demo-task {
+    display: block;
+    padding: 10px 12px;
+  }
+
+  .demo-task__label {
+    display: block;
+    margin-bottom: 4px;
+  }
+}
