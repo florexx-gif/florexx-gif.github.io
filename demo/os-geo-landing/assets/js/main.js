@@ -707,7 +707,7 @@
 
     caseDialogContent.innerHTML = [
       '<div class="case-dialog__media">',
-      `  <img src="${item.image}" alt="${item.alt}" width="1200" height="760">`,
+      `  <img src="${item.image}" alt="${item.alt}" width="1000" height="633">`,
       "</div>",
       '<div class="case-dialog__body">',
       "  <div>",
